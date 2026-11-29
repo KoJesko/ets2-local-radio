@@ -188,4 +188,4 @@ _The interface on the mobile app/website_
 
 
 # Think before you mod:
-I can answer any question you may have about the workings of the code, why it was coded the way it was, and why it needs to run the way it does. This includes longevity concerns. You may ask in the issues section of GitHub. I am open to constructive criticism and forks (according to license). Bring it on!
+I can answer any question you may have about the workings of the code, why it was coded the way it was, and why it needs to run the way it does. This includes longevity concerns. You may ask in the issues section of GitHub. I am open to constructive criticism and forks (according to license). Bring it on! (Questions for the original code should go to the original author, please only bring me questions about the fork)
