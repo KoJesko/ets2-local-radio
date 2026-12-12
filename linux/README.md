@@ -93,7 +93,7 @@ Easiest: use the **Keyboard**, **Controller** and **Options** tabs in the server
 - **`custom.js`**: put your custom stations and settings in `~/.config/ets2-local-radio/custom.js` instead of `web/custom.js`, so `git pull` never conflicts with them. See `web/custom.example.js`.
 - **`udpPort`**: if you change it, also set `LOCAL_RADIO_UDP_PORT=<port>` in the game's environment (Steam launch options: `LOCAL_RADIO_UDP_PORT=9000 %command%`).
 
-## In-game screen: CoachNowPlaying
+## In-game screen: CoachNowPlaying and EtsNowPlaying
 
 The [Linux build of CoachNowPlaying](https://github.com/KoJesko/CoachNowPlaying/tree/linux) (the plugin for the
 "CarPlay-Style Infotainment for Coaches" mod) shows Local Radio on the coach's screen. It asks this server which
@@ -102,6 +102,21 @@ station doesn't send one. The screen then alternates between the song and "%COUN
 next/previous buttons switch stations through `/control/`.
 
 There are some special Easter Eggs for certain stations, typically found in map mods, but some are in the base game areas.
+
+The [Linux build of EtsNowPlaying](https://github.com/KoJesko/EtsNowPlaying/tree/linux) does the same on a truck's
+GPS screen, in ETS2 and ATS (where the source reads "ATS Local Radio").
+
+Both plugins get this through **`coach-mpris-bridge`** in [`linux/bridge/`](bridge/), a small helper that reads
+your desktop's "now playing" (MPRIS: Local Radio in the browser, Spotify, VLC, ...) and serves it to the game on
+`127.0.0.1:8332`. This folder is its one home. The plugins' installers use it from a clone of this repo (or download it
+from this repo's release, checked against a pinned SHA-256). To install or refresh it by hand:
+
+```bash
+./linux/bridge/install.sh       # systemd user service; NO_YAMNET=1 skips talk detection; --uninstall removes it
+```
+
+It only fetches stream titles and artwork from public internet hosts, and treats a browser tab as Local Radio only when
+it is this server's own page.
 
 `GET /nowplaying/` returns `{"station", "logo", "signal", "since", "game"}` for the station the page last switched to.
 
