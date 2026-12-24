@@ -1,7 +1,7 @@
 name: Windows build
 
-# Builds the Windows desktop server (ETS2 Local Radio server.exe) from this
-# branch so a patched exe can be dropped into the upstream release package.
+# Builds the Windows desktop server from this branch; its output replaces the
+# matching files in upstream's release package.
 on:
   push:
     branches: ["windows", "linux"]
@@ -38,8 +38,11 @@ jobs:
           $exe = Get-ChildItem -Recurse -Path "server\ETS2 Local Radio desktop\bin" -Filter "ETS2 Local Radio server.exe" | Select-Object -First 1
           if (-not $exe) { throw "server exe not produced" }
           New-Item -ItemType Directory -Force out | Out-Null
-          Copy-Item "$($exe.DirectoryName)\ETS2 Local Radio server.*" out
-          Get-FileHash out\* -Algorithm SHA256 | Format-Table -AutoSize | Out-String -Width 200 | Tee-Object out\SHA256.txt
+          # The whole build output: the server exe was built against newer library versions
+          # than upstream's v4.1.0 package. EasyHook's service exes are only placeholders here.
+          Copy-Item "$($exe.DirectoryName)\*" out -Recurse
+          Get-ChildItem out -Recurse -Filter "EasyHook*Svc.exe" | Remove-Item
+          Get-FileHash (Get-ChildItem out -Recurse -File).FullName -Algorithm SHA256 | Format-Table -AutoSize | Out-String -Width 200 | Tee-Object out\SHA256.txt
 
       - uses: actions/upload-artifact@v4
         with:
