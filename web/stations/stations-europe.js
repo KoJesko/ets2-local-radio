@@ -1,4 +1,4 @@
-var stations = {/*
+var stations = {
     "christmas": [
         {
             name: "Christmas Channel",
@@ -31,19 +31,14 @@ var stations = {/*
             url: "https://relay.julradio.se/julradio"
         },
         {
-            name: "Radio Natale",
-            logo: "stations/images-europe/0_christmas/Radio Natale.png",
-            url: "https://streaming.radiostreamlive.com/radionatale_devices"
-        },
-        {
             name: "Radio Noël",
             logo: "stations/images-europe/0_christmas/Radio Noël.png",
-            url: "https://www.radioking.com/play/radio-noel/298042"
+            url: "https://listen.radioking.com/radio/105919/stream/144850"
         },
         {
             name: "Snowy Radio",
             logo: "stations/images-europe/0_christmas/Snowy Radio.png",
-            url: "http://gemini.shoutca.st:8036/stream"
+            url: "https://streaming.live365.com/a70189"
         },
         {
             name: "Weihnachtsmusik FM",
@@ -100,7 +95,7 @@ var stations = {/*
             logo: "stations/images-europe/0_christmas/181.fm.png",
             url: "http://listen.livestreamingservice.com/181-beat_64k.aac"
         },
-    ],*/
+    ],
     "halloween": [
         {
             name: "Halloween Radio",
