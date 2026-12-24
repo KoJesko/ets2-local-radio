@@ -178,6 +178,22 @@ namespace ETS2_Local_Radio_server
             context.Response.AddHeader("Cache-Control", "no-store, must-revalidate");
             context.Response.AddHeader("Access-Control-Allow-Origin", "http://localradio.koenvh.nl");
 
+            string requestPath = context.Request.Url.AbsolutePath;
+            if (!HostAllowed(context.Request.Headers["Host"]))
+            {
+                SendText(context, 421, "text/plain", "Misdirected request");
+                return;
+            }
+            // The page uses plain GETs for state changes, so block what browsers label as
+            // cross-site instead (CSRF from other websites), except upstream's own page.
+            if ((requestPath.StartsWith("/favourite/") || requestPath.StartsWith("/station/") ||
+                 requestPath.StartsWith("/control/")) &&
+                !WriteAllowed(context.Request))
+            {
+                SendText(context, 403, "application/json", "{\"Success\": false}");
+                return;
+            }
+
             string filename = context.Request.Url.AbsolutePath;
             //Console.WriteLine(filename);
             if (filename.Contains("?"))
@@ -219,7 +235,12 @@ namespace ETS2_Local_Radio_server
                     }
                     else if (favouriteArray.Length == 1)
                     {
-                        text = "{\"Name\": \"" + Favourites.Get(favourite) + "\"}";
+                        text = Newtonsoft.Json.JsonConvert.SerializeObject(new { Name = Favourites.Get(favourite) ?? "" });
+                    }
+                    else if (!Regex.IsMatch(favouriteArray[0], @"^[\w\-]{1,64}$") || favouriteArray[1].Length > 200)
+                    {
+                        SendText(context, 400, "application/json", "{\"Success\": false}");
+                        return;
                     }
                     else
                     {
@@ -246,6 +267,7 @@ namespace ETS2_Local_Radio_server
                 station = WebUtility.UrlDecode(station);
                 station = station.Split(new string[] { "/station/" }, StringSplitOptions.None)[1];
                 Console.WriteLine(station);
+                RememberStation(context.Request.Url);
                 try
                 {
                     Station.SetStation(station.Split("/".ToCharArray())[0], station.Split("/".ToCharArray())[1], station.Split("?".ToCharArray())[1]);
@@ -262,6 +284,46 @@ namespace ETS2_Local_Radio_server
                 context.Response.StatusCode = (int)HttpStatusCode.OK;
                 context.Response.OutputStream.Write(Encoding.UTF8.GetBytes(text), 0, Encoding.UTF8.GetBytes(text).Length);
                 context.Response.OutputStream.Flush();
+            }
+            else if (context.Request.Url.AbsolutePath.StartsWith("/control/"))
+            {
+                // /control/next|previous|stop|volume-up|volume-down|favourite|go-to-favourite:
+                // the same commands as the hotkeys, for remotes and in-game screens (CoachNowPlaying, EtsNowPlaying).
+                string action = context.Request.Url.AbsolutePath.Substring("/control/".Length).Trim('/');
+                string[] command;
+                if (_controlActions.TryGetValue(action, out command))
+                {
+                    Main.commandsData = new Commands(Guid.NewGuid().ToString("n"), command[0], command[1], Settings.Language);
+                    Log.Write("Control: " + action);
+                    SendText(context, 200, "application/json", "{\"Success\": true}");
+                }
+                else
+                {
+                    SendText(context, 404, "application/json", Newtonsoft.Json.JsonConvert.SerializeObject(new
+                    {
+                        Success = false,
+                        Actions = _controlActions.Keys.OrderBy(k => k, StringComparer.Ordinal).ToArray()
+                    }));
+                }
+                return;
+            }
+            else if (context.Request.Url.AbsolutePath == "/nowplaying/")
+            {
+                // The station the page last switched to (for CoachNowPlaying / EtsNowPlaying), same shape as the Linux server.
+                string text;
+                lock (_nowPlayingLock)
+                {
+                    text = Newtonsoft.Json.JsonConvert.SerializeObject(new
+                    {
+                        station = _nowPlayingStation,
+                        logo = _nowPlayingLogo,
+                        signal = _nowPlayingSignal,
+                        since = _nowPlayingSince,
+                        game = Main.lastGame
+                    });
+                }
+                SendText(context, 200, "application/json", text);
+                return;
             }
             else if (context.Request.Url.AbsolutePath == "/api/")
             {
@@ -370,6 +432,117 @@ namespace ETS2_Local_Radio_server
             catch (Exception)
             {
                 return false;
+            }
+        }
+
+        private const string TrustedOrigin = "http://localradio.koenvh.nl"; // upstream's hosted page may drive a local server via ?api=
+
+        // /control/<name> -> command action and amount, the same as the hotkeys.
+        private static readonly Dictionary<string, string[]> _controlActions = new Dictionary<string, string[]>
+        {
+            {"next", new[] {"next", "1"}},
+            {"previous", new[] {"next", "-1"}},
+            {"stop", new[] {"stop", "0"}},
+            {"volume-up", new[] {"volume", "5"}},
+            {"volume-down", new[] {"volume", "-5"}},
+            {"favourite", new[] {"favourite", "0"}},
+            {"go-to-favourite", new[] {"goToFavourite", "0"}},
+        };
+
+        // Current station as last reported by the page (/station/...), read by /nowplaying/.
+        private static readonly object _nowPlayingLock = new object();
+        private static string _nowPlayingStation = "";
+        private static string _nowPlayingLogo = "";
+        private static string _nowPlayingSignal = "";
+        private static long _nowPlayingSince = 0;
+
+        // /station/<name>/<signal>?<logo>
+        private static void RememberStation(Uri url)
+        {
+            string[] parts = url.AbsolutePath.Substring("/station/".Length).Split('/');
+            string name = Uri.UnescapeDataString(parts[0]);
+            string signal = parts.Length > 1 ? Uri.UnescapeDataString(parts[1]) : "";
+            string logo = url.Query.Length > 1 ? Uri.UnescapeDataString(url.Query.Substring(1)) : "";
+            lock (_nowPlayingLock)
+            {
+                if (name != "" && name != _nowPlayingStation)
+                {
+                    _nowPlayingSince = DateTimeOffset.UtcNow.ToUnixTimeSeconds();
+                }
+                _nowPlayingStation = name;
+                _nowPlayingSignal = signal;
+                _nowPlayingLogo = logo;
+            }
+        }
+
+        /// <summary>
+        /// DNS-rebinding guard: only accept requests addressed to an IP or a local name.
+        /// </summary>
+        private static bool HostAllowed(string hostHeader)
+        {
+            if (string.IsNullOrEmpty(hostHeader))
+            {
+                return true; // HTTP/1.0 clients; browsers always send Host
+            }
+            string host = hostHeader.Trim().ToLowerInvariant();
+            if (host.StartsWith("[") && host.Contains("]"))
+            {
+                host = host.Substring(1, host.IndexOf(']') - 1);
+            }
+            else if (host.Contains(":"))
+            {
+                host = host.Substring(0, host.LastIndexOf(':'));
+            }
+            if (host == "localhost" || host == Dns.GetHostName().ToLowerInvariant() ||
+                host.EndsWith(".local") || host.EndsWith(".localhost") || host.EndsWith(".lan") || host.EndsWith(".home.arpa"))
+            {
+                return true;
+            }
+            IPAddress address;
+            return IPAddress.TryParse(host, out address);
+        }
+
+        /// <summary>
+        /// Fail-closed CSRF check for state-changing GETs (the page can't send tokens).
+        /// </summary>
+        private static bool WriteAllowed(HttpListenerRequest request)
+        {
+            string fetchSite = (request.Headers["Sec-Fetch-Site"] ?? "").ToLowerInvariant();
+            if (fetchSite == "same-origin" || fetchSite == "none")
+            {
+                return true;
+            }
+            string source = request.Headers["Origin"] ?? request.Headers["Referer"] ?? "";
+            if (source != "")
+            {
+                Uri sourceUri;
+                if (!Uri.TryCreate(source, UriKind.Absolute, out sourceUri))
+                {
+                    return false;
+                }
+                string origin = (sourceUri.Scheme + "://" + sourceUri.Authority).ToLowerInvariant();
+                string own = "http://" + (request.Headers["Host"] ?? "").ToLowerInvariant();
+                return origin == own || origin == TrustedOrigin;
+            }
+            // No browser headers at all: a non-browser client (curl, apps, in-game screens).
+            return fetchSite == "";
+        }
+
+        private static void SendText(HttpListenerContext context, int statusCode, string contentType, string text)
+        {
+            try
+            {
+                byte[] bytes = Encoding.UTF8.GetBytes(text);
+                context.Response.StatusCode = statusCode;
+                context.Response.ContentType = contentType;
+                context.Response.ContentLength64 = bytes.Length;
+                context.Response.OutputStream.Write(bytes, 0, bytes.Length);
+                context.Response.OutputStream.Flush();
+                context.Response.OutputStream.Close();
+            }
+            catch (Exception ex)
+            {
+                Log.Write(ex.ToString());
             }
         }
 

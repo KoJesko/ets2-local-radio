@@ -118,6 +118,22 @@ from this repo's release, checked against a pinned SHA-256). To install or refre
 It only fetches stream titles and artwork from public internet hosts, and treats a browser tab as Local Radio only when
 it is this server's own page.
 
+`CNP_ROTATE_SECONDS=0` keeps a known song on screen instead of alternating with the station name every 15 s.
+
+**Windows:** the same bridge gives the Windows builds of both plugins the song for Local Radio in a browser tab (they
+use it while it reports a player, else they read the Windows media controls themselves). On Windows it reads the media
+controls instead of MPRIS, records only the browser's audio (WASAPI process loopback, Windows 10 2004+; the game is not
+recorded) and recognises songs with [shazamio](https://github.com/shazamio/ShazamIO) instead of SongRec
+(`bridge_windows.py`). Needs 64-bit Python 3.9+ from python.org; the script makes its own venv under
+`%LOCALAPPDATA%\coach-mpris-bridge` and starts the bridge at logon (Startup folder, no console window):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File linux\bridge\install-windows.ps1   # -SongOnly, -NoYamnet, -Uninstall
+```
+
+Log: `%LOCALAPPDATA%\coach-mpris-bridge\bridge.log`. Station lists and logos come from this repo's `web/` folder (the
+installed Windows server loads them from the internet), so keep the clone where it was installed from.
+
 `GET /nowplaying/` returns `{"station", "logo", "signal", "since", "game"}` for the station the page last switched to.
 
 ## How it works

@@ -14,7 +14,7 @@ helper instead. This file (in the Linux port of ETS2/ATS Local Radio, linux/brid
   Local Radio server which station plays, then gets the song
     1. from the stream itself (ICY "StreamTitle"), when the station sends a real "Artist - Title", otherwise
     2. by recognising ~12 s of the browser's audio with SongRec (Shazam), every 30 s while needed.
-  The screen alternates every 15 s between the song and the station name.
+  The screen alternates every 15 s between the song and the station name (CNP_ROTATE_SECONDS=0: song only).
 
 Serves plain HTTP on 127.0.0.1 only (port: env CNP_BRIDGE_PORT or 8332):
   GET /nowplaying?filter=<text>  key=value lines (has, app, title, artist, album, playing, duration, position, cover)
@@ -23,6 +23,12 @@ Serves plain HTTP on 127.0.0.1 only (port: env CNP_BRIDGE_PORT or 8332):
   GET /seek?s=<seconds>
 Needs PyGObject (python-gobject / python3-gi). Optional: songrec + pw-record (PipeWire) for song recognition,
 rsvg-convert for SVG station logos.
+
+Windows: the same script, for the Windows builds of the plugins (they use it while it reports a player, else they read
+the media controls themselves). The platform layer is bridge_windows.py next to this file: players come from the
+Windows media controls instead of MPRIS, the browser's audio is recorded with WASAPI process loopback instead of
+pw-record, and songs are recognised with shazamio instead of SongRec. Needs the winrt-* packages; optional: shazamio
+(song recognition), onnxruntime + numpy (YAMNet). Install/autostart: linux/bridge/install-windows.ps1.
 """
 
 import base64
@@ -45,9 +51,11 @@ import urllib.parse
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-from gi.repository import Gio, GLib
+IS_WINDOWS = sys.platform == "win32"
+if not IS_WINDOWS:
+    from gi.repository import Gio, GLib
 
-sys.path.insert(0, os.path.dirname(os.path.realpath(__file__)))  # yamnet_cls.py next to this file
+sys.path.insert(0, os.path.dirname(os.path.realpath(__file__)))  # yamnet_cls.py (and bridge_windows.py) next to this file
 
 MPRIS_PREFIX = "org.mpris.MediaPlayer2."
 PLAYER_IFACE = "org.mpris.MediaPlayer2.Player"
@@ -55,7 +63,8 @@ ROOT_IFACE = "org.mpris.MediaPlayer2"
 SKIP_NAMES = ("playerctld",)  # playerctl's aggregator mirrors other players
 MAX_COVER = 8 * 1024 * 1024
 
-ROTATE_SECONDS = 15        # song <-> station name
+# song <-> station name; env CNP_ROTATE_SECONDS=0: the song stays (the station shows only while no song is known)
+ROTATE_SECONDS = max(int(os.environ.get("CNP_ROTATE_SECONDS") or 15), 0)
 ICY_INTERVAL = 20          # seconds between stream-title checks
 RECOGNIZE_INTERVAL = 30    # seconds between SongRec attempts while no stream title
 RECORD_SECONDS = 12
@@ -66,14 +75,20 @@ TALK_INTERVAL = 120        # once a station is known to be talk, check less ofte
 COVER_FIRST_DELAY = 10     # stations with their own song titles: Shazam this long after a new title, for the cover...
 COVER_RETRY = 20           # ...again after this long if it heard something else (ad, DJ)...
 COVER_TRIES = 3            # ...at most this many times per song
-MODEL_DIR = os.environ.get("CNP_MODEL_DIR") or os.path.expanduser("~/.local/share/coach-mpris-bridge/model/yamnet-onnx-float")
+DATA_DIR = (os.path.join(os.environ.get("LOCALAPPDATA") or os.path.expanduser("~\\AppData\\Local"), "coach-mpris-bridge")
+            if IS_WINDOWS else os.path.expanduser("~/.local/share/coach-mpris-bridge"))
+MODEL_DIR = os.environ.get("CNP_MODEL_DIR") or os.path.join(DATA_DIR, "model", "yamnet-onnx-float")
 
 LOCAL_RADIO = (os.environ.get("LOCAL_RADIO_URL") or "http://127.0.0.1:8330").rstrip("/")
 LOCAL_RADIO_WEB = os.environ.get("LOCAL_RADIO_WEB") or ""  # web/ folder for station lists + logos (auto-detected)
 
-bus = Gio.bus_get_sync(Gio.BusType.SESSION, None)
+bus = None if IS_WINDOWS else Gio.bus_get_sync(Gio.BusType.SESSION, None)
 lock = threading.Lock()
 state = {"chosen": None, "identity": {}, "cover_key": None, "cover_bytes": None, "cover_src": None}
+
+if sys.stderr is None:  # pythonw.exe (the Windows autostart) has no console: log to a file instead
+    os.makedirs(DATA_DIR, exist_ok=True)
+    sys.stderr = open(os.path.join(DATA_DIR, "bridge.log"), "w", encoding="utf-8", buffering=1)
 
 
 def log(*a):
@@ -156,6 +171,50 @@ def clean(s):
     return re.sub(r"[\x00-\x1f\x7f-\x9f]", " ", str(s or "")).strip()
 
 
+def player_props(name):
+    return get_all(name, PLAYER_IFACE)
+
+
+def player_position(name):
+    try:  # Position is not part of PropertiesChanged; ask for it directly
+        return call(name, "/org/mpris/MediaPlayer2", "org.freedesktop.DBus.Properties", "Get",
+                    GLib.Variant("(ss)", (PLAYER_IFACE, "Position")), "(v)").unpack()[0] / 1e6
+    except (GLib.Error, TypeError):
+        return 0.0
+
+
+def player_command(name, action):
+    method = {"previous": "Previous", "playpause": "PlayPause", "next": "Next"}[action]
+    try:
+        call(name, "/org/mpris/MediaPlayer2", PLAYER_IFACE, method)
+        return True
+    except GLib.Error as e:
+        log(f"{method}: {e.message}")
+        return False
+
+
+def player_seek(name, p, seconds):
+    track = (p.get("Metadata") or {}).get("mpris:trackid")
+    us = int(max(seconds, 0) * 1e6)
+    try:
+        if track:
+            call(name, "/org/mpris/MediaPlayer2", PLAYER_IFACE, "SetPosition", GLib.Variant("(ox)", (track, us)))
+        else:
+            call(name, "/org/mpris/MediaPlayer2", PLAYER_IFACE, "Seek",
+                 GLib.Variant("(x)", (us - (p.get("Position") or 0),)))
+        return True
+    except GLib.Error as e:
+        log(f"seek: {e.message}")
+        return False
+
+
+if IS_WINDOWS:  # Windows media controls instead of MPRIS, with the same player model (bridge_windows.py)
+    import bridge_windows as win
+    win.log = log
+    players, identity, player_props = win.players, win.identity, win.get_props
+    player_position, player_command, player_seek = win.position, win.command, win.seek
+
+
 # --------------------------------------------------------------------------- Local Radio
 
 def find_web_dir():
@@ -166,6 +225,15 @@ def find_web_dir():
         web = os.path.realpath(os.path.join(os.path.dirname(os.path.realpath(link)), "..", "..", "web"))
         if os.path.isdir(web):
             return web
+    if IS_WINDOWS:
+        # The installed server's web folder loads the station lists from the internet; this file's own checkout
+        # (<repo>/linux/bridge -> <repo>/web) has them.
+        here = os.path.dirname(os.path.realpath(__file__))
+        for web in (os.path.join(os.environ.get("ProgramFiles(x86)") or "C:\\Program Files (x86)", "Local Radio", "web"),
+                    os.path.join(here, "..", "..", "web")):
+            if os.path.isfile(os.path.join(web, "stations", "stations-europe.js")):
+                return os.path.realpath(web)
+        return None
     for guess in ("~/ets2-local-radio/web", "~/GitHub/ets2-local-radio/web"):
         if os.path.isdir(os.path.expanduser(guess)):
             return os.path.expanduser(guess)
@@ -174,6 +242,7 @@ def find_web_dir():
 
 WEB_DIR = find_web_dir()
 _index = None
+_entry_url = {}  # station entry -> its stream address (Windows: the media controls don't tell the stream)
 
 
 def station_index():
@@ -196,6 +265,7 @@ def station_index():
                     key = m.group(1)
                     continue
                 entry = (m.group(2), m.group(3), key, region)
+                _entry_url.setdefault(entry, m.group(4))
                 by_url.setdefault(m.group(4).rstrip("/"), []).append(entry)
                 by_name_logo.setdefault((m.group(2), m.group(3)), []).append(entry)
                 by_name.setdefault(m.group(2), []).append(entry)
@@ -290,7 +360,8 @@ def local_radio_station(stream_url):
         name, logo = entry[0], entry[1]
     key = entry[2] if entry else ""
     return {"name": name, "logo": logo or (entry[1] if entry else ""), "key": key,
-            "country": country_name(key, logo), "region": entry[3] if entry else ""}
+            "country": country_name(key, logo), "region": entry[3] if entry else "",
+            "url": _entry_url.get(entry, "") if entry else ""}
 
 
 def local_radio_control(action):
@@ -641,26 +712,20 @@ class LocalRadioSong:
 
     def recognize(self, pid):
         """(song or None, speech True/False/None). speech is ... (Ellipsis) when nothing could be recorded."""
-        if not (shutil.which("songrec") and shutil.which("pw-record")):
+        if not rec_ready():
             if "tools" not in self.warned:
                 self.warned.add("tools")
-                log("songrec/pw-record not installed - only stream titles are available")
-            return None, ...
-        target = browser_stream(pid)
-        if not target:
+                log(REC_MISSING)
             return None, ...
         speech = None
         with tempfile.TemporaryDirectory(prefix="cnp-rec-") as d:
             wav = os.path.join(d, "a.wav")
             try:
-                # 16 kHz mono: what Shazam fingerprints use internally and what YAMNet expects.
-                subprocess.run(["timeout", str(RECORD_SECONDS), "pw-record", "--target", str(target),
-                                "--rate", "16000", "--channels", "1", "--format", "s16", wav],
-                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=RECORD_SECONDS + 5)
+                if not record_clip(pid, wav, RECORD_SECONDS):
+                    return None, ...
                 if not os.path.exists(wav) or os.path.getsize(wav) < 16000:
                     return None, ...
-                out = subprocess.run(["songrec", "recognize", "-j", wav], capture_output=True, text=True, timeout=30)
-                track = (json.loads(out.stdout or "{}").get("track") or {})
+                track = identify_clip(wav)
                 if not track.get("title") and self.model is not None:
                     speech = self.speech(wav)
             except (subprocess.SubprocessError, ValueError, OSError) as e:
@@ -683,6 +748,37 @@ class LocalRadioSong:
         except Exception as e:
             log(f"yamnet: {e!r}")
             return None
+
+
+REC_NAME = "songrec"
+REC_MISSING = "songrec/pw-record not installed - only stream titles are available"
+
+
+def rec_ready():
+    return bool(shutil.which("songrec") and shutil.which("pw-record"))
+
+
+def record_clip(pid, wav, seconds):
+    """Record the browser's audio into `wav`. False if there's no browser stream to record."""
+    target = browser_stream(pid)
+    if not target:
+        return False
+    # 16 kHz mono: what Shazam fingerprints use internally and what YAMNet expects.
+    subprocess.run(["timeout", str(seconds), "pw-record", "--target", str(target),
+                    "--rate", "16000", "--channels", "1", "--format", "s16", wav],
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=seconds + 5)
+    return True
+
+
+def identify_clip(wav):
+    """Shazam's "track" for the clip, {} if no match."""
+    out = subprocess.run(["songrec", "recognize", "-j", wav], capture_output=True, text=True, timeout=30)
+    return json.loads(out.stdout or "{}").get("track") or {}
+
+
+if IS_WINDOWS:  # WASAPI process loopback + shazamio
+    REC_NAME, REC_MISSING = win.REC_NAME, "shazamio not installed - only stream titles are available"
+    rec_ready, record_clip, identify_clip = win.rec_ready, win.record_clip, win.identify_clip
 
 
 def browser_stream(pid):
@@ -736,6 +832,9 @@ def _load_image(src):
     if not src:
         return None
     try:
+        if IS_WINDOWS and src.startswith("smtc:"):  # a media session's thumbnail (bridge_windows.players)
+            data = win.thumbnail(src)
+            return data if data and len(data) <= MAX_COVER else None
         if src.startswith("file://"):
             path = urllib.parse.unquote(urllib.parse.urlparse(src).path)
         elif src.startswith("data:"):
@@ -827,13 +926,16 @@ def snapshot(filter_text):
         stream = str(md.get("kde:mediaSrc") or "")
         st = local_radio_station(stream)
         station, logo = st["name"], st["logo"]
+        if IS_WINDOWS and not stream:  # the media controls don't tell the stream: the station list's address
+            stream = st["url"]
         if playing and (stream or station):
             # Without Plasma's browser integration there's no stream address: key on the station, SongRec only.
-            lr_song.want(stream or f"station:{station}", station, md.get("kde:pid"))
+            # Windows: the browser's app id instead of a pid (bridge_windows finds its process).
+            lr_song.want(stream or f"station:{station}", station, md.get("kde:pid") or md.get("bridge:app"))
         kind = lr_song.kind(station)
         title, artist, cover = station_phase(st, kind, lr_song.genre(station))
         song = song_phase(kind, lr_song.song() if playing else None)
-        if song and int(time.time() // ROTATE_SECONDS) % 2 == 0:
+        if song and (not ROTATE_SECONDS or int(time.time() // ROTATE_SECONDS) % 2 == 0):
             artist, title, cover_url = song
             cover = cover_url or logo
         # The plugins print this name on the screen: say ATS in ATS (game from Local Radio's telemetry, cached 2 s).
@@ -842,11 +944,7 @@ def snapshot(filter_text):
                  "duration": "0", "position": "0"}
     else:
         length = (md.get("mpris:length") or 0) / 1e6
-        try:  # Position is not part of PropertiesChanged; ask for it directly
-            pos = call(name, "/org/mpris/MediaPlayer2", "org.freedesktop.DBus.Properties", "Get",
-                       GLib.Variant("(ss)", (PLAYER_IFACE, "Position")), "(v)").unpack()[0] / 1e6
-        except (GLib.Error, TypeError):
-            pos = 0.0
+        pos = player_position(name)
         cover = md.get("mpris:artUrl") or ""
         lines = {"app": identity(name), "title": md.get("xesam:title"), "artist": md.get("xesam:artist"),
                  "album": md.get("xesam:album"), "duration": f"{max(length, 0):.3f}", "position": f"{max(pos, 0):.3f}"}
@@ -864,7 +962,7 @@ def snapshot(filter_text):
 
 def chosen_props():
     name = state["chosen"]
-    return name, (get_all(name, PLAYER_IFACE) or {}) if name else {}
+    return name, (player_props(name) or {}) if name else {}
 
 
 def command(action):
@@ -873,31 +971,14 @@ def command(action):
         return False
     if is_local_radio(p) and action in ("next", "previous"):
         return local_radio_control(action)  # next/previous station in Local Radio
-    method = {"previous": "Previous", "playpause": "PlayPause", "next": "Next"}[action]
-    try:
-        call(name, "/org/mpris/MediaPlayer2", PLAYER_IFACE, method)
-        return True
-    except GLib.Error as e:
-        log(f"{method}: {e.message}")
-        return False
+    return player_command(name, action)
 
 
 def seek(seconds):
     name, p = chosen_props()
     if not name or is_local_radio(p):
         return False
-    track = (p.get("Metadata") or {}).get("mpris:trackid")
-    us = int(max(seconds, 0) * 1e6)
-    try:
-        if track:
-            call(name, "/org/mpris/MediaPlayer2", PLAYER_IFACE, "SetPosition", GLib.Variant("(ox)", (track, us)))
-        else:
-            call(name, "/org/mpris/MediaPlayer2", PLAYER_IFACE, "Seek",
-                 GLib.Variant("(x)", (us - (p.get("Position") or 0),)))
-        return True
-    except GLib.Error as e:
-        log(f"seek: {e.message}")
-        return False
+    return player_seek(name, p, seconds)
 
 
 # --------------------------------------------------------------------------- HTTP
@@ -967,7 +1048,7 @@ def main():
     log(f"coach-mpris-bridge on http://127.0.0.1:{port}/nowplaying - players: "
         + (", ".join(identity(n) for n, _ in players()) or "none")
         + f" - Local Radio: {LOCAL_RADIO} (web: {WEB_DIR or 'not found'})"
-        + (" - songrec ready" if shutil.which("songrec") and shutil.which("pw-record") else " - songrec missing"))
+        + (f" - {REC_NAME} ready" if rec_ready() else f" - {REC_NAME} missing"))
     srv.serve_forever()
 
 
