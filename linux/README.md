@@ -118,6 +118,19 @@ from this repo's release, checked against a pinned SHA-256). To install or refre
 It only fetches stream titles and artwork from public internet hosts, and treats a browser tab as Local Radio only when
 it is this server's own page.
 
+**"Something keeps turning my microphone on and off" (Linux):** that was this bridge, and it never used the microphone.
+To recognise songs it records the *browser's* sound output, but desktops may show their microphone notice for any
+recording. Older versions started a new recording for every song check, so the notice blinked. Now one recording
+(`coach-mpris-bridge`) stays open while the browser's audio stream exists, with its volume at zero (-inf dB) except
+during the ~12 s of a song check. It is told not to fall back to another source, such as a microphone, when the browser's
+stream ends. The notice may still appear once when the recording opens. To hide it for this app only in Noctalia, add
+this to `~/.config/noctalia/config.toml`:
+
+```toml
+[shell.privacy]
+mic_filter_regex = "^coach-mpris-bridge$"
+```
+
 `CNP_ROTATE_SECONDS=0` keeps a known song on screen instead of alternating with the station name every 15 s.
 
 **Windows:** the same bridge gives the Windows builds of both plugins the song for Local Radio in a browser tab (they
