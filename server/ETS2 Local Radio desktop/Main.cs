@@ -54,6 +54,8 @@ namespace ETS2_Local_Radio_server
             "Do you want to remove the in-game overlay?\n(This will remove any existing d3d9.dll)";
 
         public static string currentGame = "none";
+        // Last game seen ("ets2" or "ats"); unlike currentGame it never goes back to "none". Read by /nowplaying/.
+        public static string lastGame = "ets2";
 
         public Main()
         {
@@ -786,6 +788,7 @@ namespace ETS2_Local_Radio_server
                 if (currentGame != "ets2")
                 {
                     currentGame = "ets2";
+                    lastGame = "ets2";
                     gameLabel.Text = "Euro Truck Simulator 2";
                     writeFile("game", "0", "0");
                     //Station.AttachProcess("eurotrucks2");
@@ -797,6 +800,7 @@ namespace ETS2_Local_Radio_server
                 if (currentGame != "ats")
                 {
                     currentGame = "ats";
+                    lastGame = "ats";
                     gameLabel.Text = "American Truck Simulator";
                     writeFile("game", "0", "0");
                     //Station.AttachProcess("amtrucks");

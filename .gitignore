@@ -45,3 +45,5 @@ server/packages/**
 *.exe
 web/stations/16.11..txt
 sync.cmd
+__pycache__/
+*.pyc

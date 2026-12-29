@@ -1,0 +1,51 @@
+name: Windows build
+
+# Builds the Windows desktop server from this branch; its output replaces the
+# matching files in upstream's release package.
+on:
+  push:
+    branches: ["windows", "linux"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Build solution (Release|x86)
+        shell: pwsh
+        run: |
+          # Capture.csproj copies EasyHook's service exes as content, but *.exe is git-ignored
+          # upstream. Only the server exe is shipped from this build (the release package keeps
+          # upstream's EasyHook binaries), so empty placeholders are enough to satisfy the copy.
+          foreach ($f in "EasyHook32Svc.exe", "EasyHook64Svc.exe") {
+            if (-not (Test-Path "server\Capture\$f")) { New-Item -ItemType File "server\Capture\$f" | Out-Null }
+          }
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+          $msbuild = & $vswhere -latest -requires Microsoft.Component.MSBuild -find 'MSBuild\**\Bin\MSBuild.exe' | Select-Object -First 1
+          if (-not $msbuild) { throw "MSBuild not found" }
+          & $msbuild "server\ETS2 Local Radio desktop.sln" -restore -p:RestorePackagesConfig=true `
+            -p:Configuration=Release -p:Platform=x86 -m -nologo -v:minimal
+          if ($LASTEXITCODE -ne 0) { throw "MSBuild failed ($LASTEXITCODE)" }
+
+      - name: Collect output
+        shell: pwsh
+        run: |
+          $exe = Get-ChildItem -Recurse -Path "server\ETS2 Local Radio desktop\bin" -Filter "ETS2 Local Radio server.exe" | Select-Object -First 1
+          if (-not $exe) { throw "server exe not produced" }
+          New-Item -ItemType Directory -Force out | Out-Null
+          # The whole build output: the server exe was built against newer library versions
+          # than upstream's v4.1.0 package. EasyHook's service exes are only placeholders here.
+          Copy-Item "$($exe.DirectoryName)\*" out -Recurse
+          Get-ChildItem out -Recurse -Filter "EasyHook*Svc.exe" | Remove-Item
+          Get-FileHash (Get-ChildItem out -Recurse -File).FullName -Algorithm SHA256 | Format-Table -AutoSize | Out-String -Width 200 | Tee-Object out\SHA256.txt
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ets2-local-radio-server-windows
+          path: out/
+          if-no-files-found: error

@@ -93,7 +93,7 @@ Easiest: use the **Keyboard**, **Controller** and **Options** tabs in the server
 - **`custom.js`**: put your custom stations and settings in `~/.config/ets2-local-radio/custom.js` instead of `web/custom.js`, so `git pull` never conflicts with them. See `web/custom.example.js`.
 - **`udpPort`**: if you change it, also set `LOCAL_RADIO_UDP_PORT=<port>` in the game's environment (Steam launch options: `LOCAL_RADIO_UDP_PORT=9000 %command%`).
 
-## In-game screen: CoachNowPlaying
+## In-game screen: CoachNowPlaying and EtsNowPlaying
 
 The [Linux build of CoachNowPlaying](https://github.com/KoJesko/CoachNowPlaying/tree/linux) (the plugin for the
 "CarPlay-Style Infotainment for Coaches" mod) shows Local Radio on the coach's screen. It asks this server which
@@ -102,6 +102,37 @@ station doesn't send one. The screen then alternates between the song and "%COUN
 next/previous buttons switch stations through `/control/`.
 
 There are some special Easter Eggs for certain stations, typically found in map mods, but some are in the base game areas.
+
+The [Linux build of EtsNowPlaying](https://github.com/KoJesko/EtsNowPlaying/tree/linux) does the same on a truck's
+GPS screen, in ETS2 and ATS (where the source reads "ATS Local Radio").
+
+Both plugins get this through **`coach-mpris-bridge`** in [`linux/bridge/`](bridge/), a small helper that reads
+your desktop's "now playing" (MPRIS: Local Radio in the browser, Spotify, VLC, ...) and serves it to the game on
+`127.0.0.1:8332`. This folder is its one home. The plugins' installers use it from a clone of this repo (or download it
+from this repo's release, checked against a pinned SHA-256). To install or refresh it by hand:
+
+```bash
+./linux/bridge/install.sh       # systemd user service; NO_YAMNET=1 skips talk detection; --uninstall removes it
+```
+
+It only fetches stream titles and artwork from public internet hosts, and treats a browser tab as Local Radio only when
+it is this server's own page.
+
+`CNP_ROTATE_SECONDS=0` keeps a known song on screen instead of alternating with the station name every 15 s.
+
+**Windows:** the same bridge gives the Windows builds of both plugins the song for Local Radio in a browser tab (they
+use it while it reports a player, else they read the Windows media controls themselves). On Windows it reads the media
+controls instead of MPRIS, records only the browser's audio (WASAPI process loopback, Windows 10 2004+; the game is not
+recorded) and recognises songs with [shazamio](https://github.com/shazamio/ShazamIO) instead of SongRec
+(`bridge_windows.py`). Needs 64-bit Python 3.9+ from python.org; the script makes its own venv under
+`%LOCALAPPDATA%\coach-mpris-bridge` and starts the bridge at logon (Startup folder, no console window):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File linux\bridge\install-windows.ps1   # -SongOnly, -NoYamnet, -Uninstall
+```
+
+Log: `%LOCALAPPDATA%\coach-mpris-bridge\bridge.log`. Station lists and logos come from this repo's `web/` folder (the
+installed Windows server loads them from the internet), so keep the clone where it was installed from.
 
 `GET /nowplaying/` returns `{"station", "logo", "signal", "since", "game"}` for the station the page last switched to.
 

@@ -47,23 +47,11 @@ var country_properties = {
         code: "us-nm",
         relative_radius: 0.9
     },
-    "albuquerque_south": {
-        name: "Albuquerque",
-        name_english: "Albuquerque",
-        code: "us-nm",
-        relative_radius: 0.9
-    },
     "alexandria_la": {
         name: "Alexandria",
         name_english: "Alexandria",
         code: "us-la",
         relative_radius: 0.6
-    },
-    "alexandria_q93": {
-        name: "Alexandria",
-        name_english: "Alexandria",
-        code: "us-la",
-        relative_radius: 0.9
     },
     "algona": {
         name: "Algona",
@@ -107,12 +95,6 @@ var country_properties = {
         code: "us-tx",
         relative_radius: 0.9
     },
-    "baker": {
-        name: "Baker",
-        name_english: "Baker",
-        code: "us-ca",
-        relative_radius: 0.8
-    },
     "baker_city": {
         name: "Baker City",
         name_english: "Baker City",
@@ -129,19 +111,7 @@ var country_properties = {
         name: "Barstow",
         name_english: "Barstow",
         code: "us-ca",
-        relative_radius: 0.7
-    },
-    "barstow_east": {
-        name: "Barstow",
-        name_english: "Barstow",
-        code: "us-ca",
-        relative_radius: 0.7
-    },
-    "barstow_west": {
-        name: "Barstow",
-        name_english: "Barstow",
-        code: "us-ca",
-        relative_radius: 0.7
+        relative_radius: 0.9
     },
     "bartlett": {
         name: "Bartlett",
@@ -160,6 +130,12 @@ var country_properties = {
         name_english: "Baton Rouge",
         code: "us-la",
         relative_radius: 0.85
+    },
+    "bay_city": {
+        name: "Bay City",
+        name_english: "Bay City",
+        code: "us-tx",
+        relative_radius: 0.7
     },
     "beatrice": {
         name: "Beatrice",
@@ -195,12 +171,6 @@ var country_properties = {
         name: "Bethany",
         name_english: "Bethany",
         code: "us-mo",
-        relative_radius: 0.5
-    },
-    "big_piney": {
-        name: "Big Piney",
-        name_english: "Big Piney",
-        code: "us-wy",
         relative_radius: 0.5
     },
     "big_spring": {
@@ -251,12 +221,6 @@ var country_properties = {
         code: "us-ok",
         relative_radius: 0.5
     },
-    "boron": {
-        name: "Boron",
-        name_english: "Boron",
-        code: "us-ca",
-        relative_radius: 0.7
-    },
     "bozeman": {
         name: "Bozeman",
         name_english: "Bozeman",
@@ -269,6 +233,12 @@ var country_properties = {
         code: "us-ca",
         relative_radius: 0.5
     },
+    "brewster_wa": {
+        name: "Brewster",
+        name_english: "Brewster",
+        code: "us-wa",
+        relative_radius: 0.65
+    },
     "broadus": {
         name: "Broadus",
         name_english: "Broadus",
@@ -280,6 +250,12 @@ var country_properties = {
         name_english: "Brookings",
         code: "us-sd",
         relative_radius: 0.55
+    },
+    "brownsville": {
+        name: "Brownsville",
+        name_english: "Brownsville",
+        code: "us-tx",
+        relative_radius: 1.2
     },
     "brownwood": {
         name: "Brownwood",
@@ -353,6 +329,12 @@ var country_properties = {
         code: "us-nm",
         relative_radius: 0.6
     },
+    "carson_city": {
+        name: "Carson City",
+        name_english: "Carson City",
+        code: "us-nv",
+        relative_radius: 0.8
+    },
     "casper": {
         name: "Casper",
         name_english: "Casper",
@@ -400,6 +382,12 @@ var country_properties = {
         name_english: "Chicago",
         code: "us-il",
         relative_radius: 1.0
+    },
+    "chico": {
+        name: "Chico",
+        name_english: "Chico",
+        code: "us-ca",
+        relative_radius: 0.7
     },
     "childress": {
         name: "Childress",
@@ -533,29 +521,17 @@ var country_properties = {
         code: "us-tx",
         relative_radius: 1.1
     },
-    "dallas_fort_worth": {
-        name: "Dallas/Fort Worth",
-        name_english: "Dallas/Fort Worth",
+    "dallas": {
+        name: "Dallas",
+        name_english: "Dallas",
         code: "us-tx",
-        relative_radius: 1.0
-    },
-    "dateland": {
-        name: "Dateland",
-        name_english: "Dateland",
-        code: "us-az",
-        relative_radius: 0.5
+        relative_radius: 1
     },
     "davenport": {
         name: "Davenport",
         name_english: "Davenport",
         code: "us-ia",
         relative_radius: 0.8
-    },
-    "dayville": {
-        name: "Dayville",
-        name_english: "Dayville",
-        code: "us-or",
-        relative_radius: 0.4
     },
     "de_queen": {
         name: "De Queen",
@@ -570,8 +546,8 @@ var country_properties = {
         relative_radius: 0.5
     },
     "del_rio": {
-        name: "Del Rio/Cd. Acuña",
-        name_english: "Del Rio/Cd. Acuña",
+        name: "Del Rio",
+        name_english: "Del Rio",
         code: "us-tx",
         relative_radius: 0.6
     },
@@ -611,12 +587,6 @@ var country_properties = {
         code: "us-ca",
         relative_radius: 0.3
     },
-    "diablo": {
-        name: "Diablo",
-        name_english: "Diablo",
-        code: "us-wa",
-        relative_radius: 0.5
-    },
     "dodge_city": {
         name: "Dodge City",
         name_english: "Dodge City",
@@ -648,8 +618,8 @@ var country_properties = {
         relative_radius: 0.5
     },
     "eagle_pass": {
-        name: "Eagle Pass/Piedras Negras",
-        name_english: "Eagle Pass/Piedras Negras",
+        name: "Eagle Pass",
+        name_english: "Eagle Pass",
         code: "us-tx",
         relative_radius: 0.6
     },
@@ -659,6 +629,12 @@ var country_properties = {
         code: "us-il",
         relative_radius: 0.6
     },
+    "el_centro": {
+        name: "El Centro",
+        name_english: "El Centro",
+        code: "us-ca",
+        relative_radius: 1
+    },
     "el_dorado": {
         name: "El Dorado",
         name_english: "El Dorado",
@@ -666,8 +642,8 @@ var country_properties = {
         relative_radius: 0.6
     },
     "el_paso": {
-        name: "El Paso/Cd. Juárez",
-        name_english: "El Paso/Cd. Juárez",
+        name: "El Paso",
+        name_english: "El Paso",
         code: "us-tx",
         relative_radius: 0.9
     },
@@ -688,12 +664,6 @@ var country_properties = {
         name_english: "Ely",
         code: "us-nv",
         relative_radius: 0.8
-    },
-    "embarcadero_ca": {
-        name: "Embarcadero",
-        name_english: "Embarcadero",
-        code: "us-ca",
-        relative_radius: 1.1
     },
     "emporia": {
         name: "Emporia",
@@ -730,6 +700,18 @@ var country_properties = {
         name_english: "Evanston",
         code: "us-wy",
         relative_radius: 0.5
+    },
+    "everett": {
+        name: "Everett",
+        name_english: "Everett",
+        code: "us-wa",
+        relative_radius: 1
+    },
+    "fairfield_tx": {
+        name: "Fairfield",
+        name_english: "Fairfield",
+        code: "us-tx",
+        relative_radius: 0.65
     },
     "faith": {
         name: "Faith",
@@ -779,6 +761,12 @@ var country_properties = {
         code: "us-tx",
         relative_radius: 0.6
     },
+    "fort_worth": {
+        name: "Fort Worth",
+        name_english: "Fort Worth",
+        code: "us-tx",
+        relative_radius: 1
+    },
     "freedom": {
         name: "Freedom",
         name_english: "Freedom",
@@ -826,12 +814,6 @@ var country_properties = {
         name_english: "Garden City",
         code: "us-ks",
         relative_radius: 0.7
-    },
-    "gila_bend": {
-        name: "Gila Bend",
-        name_english: "Gila Bend",
-        code: "us-az",
-        relative_radius: 1.0
     },
     "gillette": {
         name: "Gillette",
@@ -893,12 +875,6 @@ var country_properties = {
         code: "us-ok",
         relative_radius: 1.0
     },
-    "grasmere": {
-        name: "Grasmere",
-        name_english: "Grasmere",
-        code: "us-id",
-        relative_radius: 0.5
-    },
     "grayville": {
         name: "Grayville",
         name_english: "Grayville",
@@ -909,12 +885,6 @@ var country_properties = {
         name: "Great Falls",
         name_english: "Great Falls",
         code: "us-mt",
-        relative_radius: 0.6
-    },
-    "greybull": {
-        name: "Greybull",
-        name_english: "Greybull",
-        code: "us-wy",
         relative_radius: 0.6
     },
     "guthrie": {
@@ -953,12 +923,6 @@ var country_properties = {
         code: "us-ar",
         relative_radius: 0.6
     },
-    "harrison_khbz": {
-        name: "Harrison",
-        name_english: "Harrison",
-        code: "us-ar",
-        relative_radius: 0.7
-    },
     "havre": {
         name: "Havre",
         name_english: "Havre",
@@ -969,12 +933,6 @@ var country_properties = {
         name: "Hays",
         name_english: "Hays",
         code: "us-ks",
-        relative_radius: 0.6
-    },
-    "hebron": {
-        name: "Hebron",
-        name_english: "Hebron",
-        code: "us-ne",
         relative_radius: 0.6
     },
     "helena": {
@@ -989,12 +947,6 @@ var country_properties = {
         code: "us-ca",
         relative_radius: 0.6
     },
-    "hilt": {
-        name: "Hilt",
-        name_english: "Hilt",
-        code: "us-ca",
-        relative_radius: 0.7
-    },
     "hobbs": {
         name: "Hobbs",
         name_english: "Hobbs",
@@ -1007,6 +959,12 @@ var country_properties = {
         code: "us-ar",
         relative_radius: 0.8
     },
+    "houma": {
+        name: "Houma",
+        name_english: "Houma",
+        code: "us-la",
+        relative_radius: 1
+    },
     "houston": {
         name: "Houston",
         name_english: "Houston",
@@ -1018,12 +976,6 @@ var country_properties = {
         name_english: "Huntsville",
         code: "us-tx",
         relative_radius: 0.5
-    },
-    "huron": {
-        name: "Huron",
-        name_english: "Huron",
-        code: "us-ca",
-        relative_radius: 0.8
     },
     "huron_sd": {
         name: "Huron",
@@ -1097,12 +1049,6 @@ var country_properties = {
         code: "us-mo",
         relative_radius: 0.7
     },
-    "jordan": {
-        name: "Jordan",
-        name_english: "Jordan",
-        code: "us-mt",
-        relative_radius: 0.6
-    },
     "junction": {
         name: "Junction",
         name_english: "Junction",
@@ -1139,15 +1085,9 @@ var country_properties = {
         code: "us-mo",
         relative_radius: 0.9
     },
-    "kayenta": {
-        name: "Kayenta",
-        name_english: "Kayenta",
-        code: "us-az",
-        relative_radius: 0.5
-    },
-    "kennewick_pendleton": {
-        name: "Kennewick/Pendleton",
-        name_english: "Kennewick/Pendleton",
+    "kennewick": {
+        name: "Kennewick",
+        name_english: "Kennewick",
         code: "us-wa",
         relative_radius: 0.7
     },
@@ -1163,17 +1103,17 @@ var country_properties = {
         code: "us-id",
         relative_radius: 0.6
     },
+    "killeen": {
+        name: "Killeen",
+        name_english: "Killeen",
+        code: "us-tx",
+        relative_radius: 0.7
+    },
     "kingman": {
         name: "Kingman",
         name_english: "Kingman",
         code: "us-az",
         relative_radius: 0.7
-    },
-    "kingman_lake_havasu_city": {
-        name: "Kingman/Lake Havasu City",
-        name_english: "Kingman/Lake Havasu City",
-        code: "us-az",
-        relative_radius: 0.9
     },
     "kirksville": {
         name: "Kirksville",
@@ -1229,17 +1169,11 @@ var country_properties = {
         code: "us-co",
         relative_radius: 0.8
     },
-    "lancaster_mo": {
+    "lancaster_ca": {
         name: "Lancaster",
         name_english: "Lancaster",
-        code: "us-mo",
-        relative_radius: 0.9
-    },
-    "langtry": {
-        name: "Langtry",
-        name_english: "Langtry",
-        code: "us-tx",
-        relative_radius: 0.4
+        code: "us-ca",
+        relative_radius: 0.7
     },
     "laramie": {
         name: "Laramie",
@@ -1251,27 +1185,9 @@ var country_properties = {
         name: "Laredo/Nvo. Laredo",
         name_english: "Laredo/Nvo. Laredo",
         code: "us-tx",
-        relative_radius: 0.7
+        relative_radius: 0.85
     },
     "las_cruces": {
-        name: "Las Cruces",
-        name_english: "Las Cruces",
-        code: "us-nm",
-        relative_radius: 0.9
-    },
-    "las_cruces_south": {
-        name: "Las Cruces",
-        name_english: "Las Cruces",
-        code: "us-nm",
-        relative_radius: 0.9
-    },
-    "las_cruces_south_2": {
-        name: "Las Cruces",
-        name_english: "Las Cruces",
-        code: "us-nm",
-        relative_radius: 0.9
-    },
-    "las_cruces_west": {
         name: "Las Cruces",
         name_english: "Las Cruces",
         code: "us-nm",
@@ -1307,12 +1223,6 @@ var country_properties = {
         code: "us-mt",
         relative_radius: 0.8
     },
-    "lincoln_mt": {
-        name: "Lincoln",
-        name_english: "Lincoln",
-        code: "us-mt",
-        relative_radius: 0.7
-    },
     "lincoln_ne": {
         name: "Lincoln",
         name_english: "Lincoln",
@@ -1337,6 +1247,12 @@ var country_properties = {
         code: "us-wa",
         relative_radius: 0.8
     },
+    "longview_tx": {
+        name: "Longview",
+        name_english: "Longview",
+        code: "us-tx",
+        relative_radius: 1
+    },
     "los_angeles": {
         name: "Los Angeles",
         name_english: "Los Angeles",
@@ -1356,12 +1272,6 @@ var country_properties = {
         relative_radius: 0.9
     },
     "ludlow": {
-        name: "Ludlow",
-        name_english: "Ludlow",
-        code: "us-ca",
-        relative_radius: 0.4
-    },
-    "ludlow_west": {
         name: "Ludlow",
         name_english: "Ludlow",
         code: "us-ca",
@@ -1439,9 +1349,9 @@ var country_properties = {
         code: "us-ok",
         relative_radius: 0.5
     },
-    "mcallen_brownsville": {
-        name: "Rio Grande Valley",
-        name_english: "Rio Grande Valley",
+    "mcallen": {
+        name: "McAllen",
+        name_english: "McAllen",
         code: "us-tx",
         relative_radius: 1.2
     },
@@ -1450,12 +1360,6 @@ var country_properties = {
         name_english: "McCall",
         code: "us-id",
         relative_radius: 0.7
-    },
-    "mccamey": {
-        name: "McCamey",
-        name_english: "McCamey",
-        code: "us-tx",
-        relative_radius: 0.6
     },
     "mccook": {
         name: "McCook",
@@ -1473,6 +1377,12 @@ var country_properties = {
         name: "Medford",
         name_english: "Medford",
         code: "us-or",
+        relative_radius: 0.7
+    },
+    "merced": {
+        name: "Merced",
+        name_english: "Merced",
+        code: "us-ca",
         relative_radius: 0.7
     },
     "midland_odessa": {
@@ -1571,6 +1481,12 @@ var country_properties = {
         code: "us-ar",
         relative_radius: 0.7
     },
+    "nampa": {
+        name: "Nampa",
+        name_english: "Nampa",
+        code: "us-id",
+        relative_radius: 1
+    },
     "natchitoches": {
         name: "Natchitoches",
         name_english: "Natchitoches",
@@ -1607,23 +1523,11 @@ var country_properties = {
         code: "us-ne",
         relative_radius: 0.5
     },
-    "norfolk_va": {
-        name: "Norfolk",
-        name_english: "Norfolk",
-        code: "us-va",
-        relative_radius: 0.7
-    },
     "north_platte": {
         name: "North Platte",
         name_english: "North Platte",
         code: "us-ne",
         relative_radius: 0.6
-    },
-    "oberlin_la": {
-        name: "Oberlin",
-        name_english: "Oberlin",
-        code: "us-la",
-        relative_radius: 0.8
     },
     "odessa": {
         name: "Odessa",
@@ -1661,6 +1565,12 @@ var country_properties = {
         code: "us-ne",
         relative_radius: 0.6
     },
+    "oroville_wa": {
+        name: "Oroville",
+        name_english: "Oroville",
+        code: "us-wa",
+        relative_radius: 0.7
+    },
     "osage_beach": {
         name: "Osage Beach",
         name_english: "Osage Beach",
@@ -1678,12 +1588,6 @@ var country_properties = {
         name_english: "Ottumwa",
         code: "us-ia",
         relative_radius: 0.5
-    },
-    "ouray": {
-        name: "Ouray",
-        name_english: "Ouray",
-        code: "us-co",
-        relative_radius: 0.7
     },
     "oxnard": {
         name: "Oxnard",
@@ -1709,11 +1613,23 @@ var country_properties = {
         code: "us-tx",
         relative_radius: 0.5
     },
+    "palestine": {
+        name: "Palestine",
+        name_english: "Palestine",
+        code: "us-tx",
+        relative_radius: 0.7
+    },
     "palm_springs": {
         name: "Palm Springs",
         name_english: "Palm Springs",
         code: "us-ca",
         relative_radius: 0.5
+    },
+    "pampa": {
+        name: "Pampa",
+        name_english: "Pampa",
+        code: "us-tx",
+        relative_radius: 0.7
     },
     "paris": {
         name: "Paris",
@@ -1727,11 +1643,23 @@ var country_properties = {
         code: "us-tx",
         relative_radius: 0.6
     },
+    "pendleton": {
+        name: "Pendleton",
+        name_english: "Pendleton",
+        code: "us-or",
+        relative_radius: 0.7
+    },
     "peoria": {
         name: "Peoria",
         name_english: "Peoria",
         code: "us-il",
         relative_radius: 0.6
+    },
+    "perryton": {
+        name: "Perryton",
+        name_english: "Perryton",
+        code: "us-tx",
+        relative_radius: 0.65
     },
     "phillipsburg": {
         name: "Phillipsburg",
@@ -1755,7 +1683,7 @@ var country_properties = {
         name: "Pine Bluff",
         name_english: "Pine Bluff",
         code: "us-ar",
-        relative_radius: 0.9
+        relative_radius: 0.7
     },
     "pioche": {
         name: "Pioche",
@@ -1805,41 +1733,11 @@ var country_properties = {
         code: "us-az",
 		relative_radius: 0.7,
     },
-    "prescott_ar": {
-        name: "Prescott",
-        name_english: "Prescott",
-        code: "us-ar",
-		relative_radius: 0.7,
-    },
-    "prescott_flagstaff": {
-        name: "Prescott",
-        name_english: "Prescott",
-        code: "us-az",
-		relative_radius: 0.7,
-    },
-    "prescott_phoenix": {
-        name: "Phoenix",
-        name_english: "Phoenix",
-        code: "us-az",
-		relative_radius: 0.7,
-    },
-    "presidio": {
-        name: "Presidio",
-        name_english: "Presidio",
-        code: "us-tx",
-        relative_radius: 0.6
-    },
     "price": {
         name: "Price",
         name_english: "Price",
         code: "us-ut",
         relative_radius: 0.7
-    },
-    "princeton": {
-        name: "Princeton",
-        name_english: "Princeton",
-        code: "us-mo",
-        relative_radius: 0.5
     },
     "provo": {
         name: "Provo",
@@ -1859,23 +1757,11 @@ var country_properties = {
         code: "us-az",
         relative_radius: 0.5
     },
-    "quemado": {
-        name: "Quemado",
-        name_english: "Quemado",
-        code: "us-nm",
-        relative_radius: 0.6
-    },
     "quincy_il": {
         name: "Quincy",
         name_english: "Quincy",
         code: "us-il",
         relative_radius: 0.7
-    },
-    "rachel": {
-        name: "Rachel",
-        name_english: "Rachel",
-        code: "us-nv",
-        relative_radius: 0.6
     },
     "rangely": {
         name: "Rangely",
@@ -1899,12 +1785,6 @@ var country_properties = {
         name: "Rawlins",
         name_english: "Rawlins",
         code: "us-wy",
-        relative_radius: 0.6
-    },
-    "redbluff": {
-        name: "Red Bluff",
-        name_english: "Red Bluff",
-        code: "us-ca",
         relative_radius: 0.6
     },
     "redding": {
@@ -2003,18 +1883,6 @@ var country_properties = {
         code: "us-ca",
         relative_radius: 0.6
     },
-    "sacramento_i80": {
-        name: "Sacramento",
-        name_english: "Sacramento",
-        code: "us-ca",
-        relative_radius: 0.6
-    },
-    "sacramento_south": {
-        name: "Sacramento",
-        name_english: "Sacramento",
-        code: "us-ca",
-        relative_radius: 0.6
-    },
     "salida": {
         name: "Salida",
         name_english: "Salida",
@@ -2063,15 +1931,9 @@ var country_properties = {
         code: "us-tx",
         relative_radius: 0.9
     },
-    "san_antonio_asuma": {
-        name: "San Antonio",
-        name_english: "San Antonio",
-        code: "us-tx",
-        relative_radius: 0.9
-    },
     "san_diego": {
-        name: "San Diego/Tijuana",
-        name_english: "San Diego/Tijuana",
+        name: "San Diego",
+        name_english: "San Diego",
         code: "us-ca",
         relative_radius: 0.7
     },
@@ -2087,6 +1949,12 @@ var country_properties = {
         code: "us-ca",
         relative_radius: 1.1
     },
+    "san_luis_obispo": {
+        name: "San Luis Obispo",
+        name_english: "San Luis Obispo",
+        code: "us-ca",
+        relative_radius: 0.7
+    },
     "san_simon": {
         name: "San Simon",
         name_english: "San Simon",
@@ -2098,6 +1966,18 @@ var country_properties = {
         name_english: "Sandpoint",
         code: "us-id",
         relative_radius: 0.8
+    },
+    "santa_barbara": {
+        name: "Santa Barbara",
+        name_english: "Santa Barbara",
+        code: "us-ca",
+        relative_radius: 0.7
+    },
+    "santa_cruz": {
+        name: "Santa Cruz",
+        name_english: "Santa Cruz",
+        code: "us-ca",
+        relative_radius: 1
     },
     "santa_fe": {
         name: "Santa Fe",
@@ -2213,18 +2093,6 @@ var country_properties = {
         code: "us-nm",
         relative_radius: 0.8
     },
-    "soldotna": {
-        name: "Soldotna",
-        name_english: "Soldotna",
-        code: "us-ak",
-        relative_radius: 0.6
-    },
-    "south_las_vegas": {
-        name: "South Las Vegas",
-        name_english: "South Las Vegas",
-        code: "us-nv",
-        relative_radius: 0.8
-    },
     "spearfish": {
         name: "Spearfish",
         name_english: "Spearfish",
@@ -2242,6 +2110,12 @@ var country_properties = {
         name_english: "Spokane",
         code: "us-wa",
         relative_radius: 0.8
+    },
+    "springdale": {
+        name: "Springdale",
+        name_english: "Springdale",
+        code: "us-ar",
+        relative_radius: 1
     },
     "springfield_il": {
         name: "Springfield",
@@ -2307,12 +2181,24 @@ var country_properties = {
         name: "Sweetwater",
         name_english: "Sweetwater",
         code: "us-tx",
-        relative_radius: 1.0
+        relative_radius: 0.8
     },
     "tacoma": {
         name: "Tacoma",
         name_english: "Tacoma",
         code: "us-wa",
+        relative_radius: 0.7
+    },
+    "taos": {
+        name: "Taos",
+        name_english: "Taos",
+        code: "us-nm",
+        relative_radius: 0.7
+    },
+    "temple": {
+        name: "Temple",
+        name_english: "Temple",
+        code: "us-tx",
         relative_radius: 0.7
     },
     "texarkana": {
@@ -2356,12 +2242,6 @@ var country_properties = {
         name_english: "Truth or Consequences",
         code: "us-nm",
         relative_radius: 0.5
-    },
-    "tuba_city": {
-        name: "Tuba City",
-        name_english: "Tuba City",
-        code: "us-az",
-        relative_radius: 0.4
     },
     "tucson": {
         name: "Tucson",
@@ -2429,16 +2309,16 @@ var country_properties = {
         code: "us-ca",
 		relative_radius: 0.7
     },
+    "visalia": {
+        name: "Visalia",
+        name_english: "Visalia",
+        code: "us-ca",
+        relative_radius: 0.7
+    },
     "waco": {
         name: "Waco",
         name_english: "Waco",
         code: "us-tx",
-        relative_radius: 0.7
-    },
-    "wallace": {
-        name: "Wallace",
-        name_english: "Wallace",
-        code: "us-id",
         relative_radius: 0.7
     },
     "waterloo": {
@@ -2525,6 +2405,18 @@ var country_properties = {
         code: "us-sd",
         relative_radius: 0.6
     },
+    "yuba_city": {
+        name: "Yuba City",
+        name_english: "Yuba City",
+        code: "us-ca",
+        relative_radius: 0.7
+    },
+    "yucca_valley": {
+        name: "Yucca Valley",
+        name_english: "Yucca Valley",
+        code: "us-ca",
+        relative_radius: 0.65
+    },
     "yuma": {
         name: "Yuma",
         name_english: "Yuma",
@@ -2536,7 +2428,7 @@ var country_properties = {
         name_english: "Zapata",
         code: "us-tx",
         relative_radius: 0.5
-    },
+    }
 };
 
 var city_properties = {
@@ -2564,28 +2456,23 @@ var city_properties = {
     "albuquerque": {
         relative_whitenoise: 0.95
     },
-    "albuquerque_south": {
-		relative_radius: 0.3,
-        relative_whitenoise: 0.85
-    },
     "alexandria_la": {
         relative_radius: 0.8,
         relative_whitenoise: 0.95
-    },
-    "alexandria_q93": {
-        relative_whitenoise: 0.85
     },
     "algona": {
         relative_whitenoise: 0.95
     },
     "alliance": {
-        relative_radius: 0.7,
         relative_whitenoise: 0.95
     },
     "amarillo": {
         relative_whitenoise: 0.95
     },
     "ardmore": {
+        relative_whitenoise: 0.95
+    },
+    "artesia": {
         relative_whitenoise: 0.95
     },
     "astoria": {
@@ -2597,10 +2484,6 @@ var city_properties = {
     "austin": {
         relative_whitenoise: 0.95
     },
-    "baker": {
-        relative_radius: 0.5,
-        relative_whitenoise: 0.85
-    },
     "baker_city": {
         relative_whitenoise: 0.85
     },
@@ -2608,29 +2491,21 @@ var city_properties = {
         relative_whitenoise: 0.85
     },
     "barstow": {
-        relative_radius: 0.6,
         relative_whitenoise: 0.95
-    },
-    "barstow_east": {
-        relative_radius: 0.3,
-        relative_whitenoise: 0.85
-    },
-    "barstow_west": {
-        relative_radius: 0.5,
-        relative_whitenoise: 0.85
     },
     "bartlett": {
         relative_whitenoise: 0.95
     },
     "bassett": {
-        relative_radius: 0.4,
         relative_whitenoise: 0.95
     },
     "baton_rouge": {
         relative_whitenoise: 0.95
     },
+    "bay_city": {
+        relative_whitenoise: 0.85
+    },
     "beatrice": {
-        relative_radius: 0.4,
         relative_whitenoise: 0.95
     },
     "beatty": {
@@ -2648,11 +2523,8 @@ var city_properties = {
     "bethany": {
         relative_whitenoise: 0.95
     },
-    "big_piney": {
-        relative_whitenoise: 0.85
-    },
     "big_spring": {
-		relative_radius: 0.5,
+        relative_radius: 0.5,
         relative_whitenoise: 0.95
     },
     "billings": {
@@ -2676,30 +2548,33 @@ var city_properties = {
     "boise_city": {
         relative_whitenoise: 0.95
     },
-    "boron": {
-        relative_radius: 0.6,
-        relative_whitenoise: 0.95
-    },
     "bozeman": {
-        relative_radius: 0.6,
         relative_whitenoise: 0.95
     },
     "brawley": {
 		relative_radius: 0.8,
         relative_whitenoise: 0.95
     },
+    "brewster_wa": {
+        relative_whitenoise: 0.85
+    },
     "broadus": {
-		relative_radius: 0.9,
         relative_whitenoise: 0.85
     },
     "brookings": {
         relative_whitenoise: 0.95
+    },
+    "brownsville": {
+        relative_whitenoise: 0.85
     },
     "brownwood": {
         relative_whitenoise: 0.95
     },
     "bryce_escalante": {
         relative_whitenoise: 0.9
+    },
+    "buffalo_sd": {
+        relative_whitenoise: 1
     },
     "buffalo_tx": {
         relative_whitenoise: 0.95
@@ -2711,7 +2586,6 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "burlington_ia": {
-        relative_radius: 0.5,
         relative_whitenoise: 0.95
     },
     "burns": {
@@ -2719,6 +2593,9 @@ var city_properties = {
     },
     "butte": {
         relative_whitenoise: 0.9
+    },
+    "camp_verde": {
+        relative_whitenoise: 0.95
     },
     "canadian": {
         relative_whitenoise: 0.95
@@ -2733,22 +2610,18 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "carson_city": {
-        relative_radius: 0.6,
-        relative_whitenoise: 0.85
+        relative_whitenoise: 1
     },
     "casper": {
         relative_whitenoise: 0.85
     },
-    "cda": {	
-        relative_radius: 0.4,
+    "cda": {
         relative_whitenoise: 0.95
     },
     "cedar_city": {
-        relative_radius: 0.8,
         relative_whitenoise: 0.85
     },
     "cedar_rapids": {
-        relative_radius: 0.5,
         relative_whitenoise: 0.95
     },
     "chadron": {
@@ -2762,6 +2635,9 @@ var city_properties = {
     },
     "chicago": {
         relative_whitenoise: 0.95
+    },
+    "chico": {
+        relative_whitenoise: 0.85
     },
     "childress": {
         relative_radius: 0.7,
@@ -2780,11 +2656,10 @@ var city_properties = {
         relative_whitenoise: 0.85
     },
     "clinton": {
-        relative_radius: 0.8,
         relative_whitenoise: 0.95
     },
     "clovis": {
-        relative_whitenoise: 0.90
+        relative_whitenoise: 0.9
     },
     "cody": {
         relative_whitenoise: 0.85
@@ -2799,8 +2674,8 @@ var city_properties = {
         relative_whitenoise: 1
     },
     "columbia": {
-		relative_whitenoise: 1
-	},
+        relative_whitenoise: 1
+    },
     "columbus": {
         relative_whitenoise: 0.95
     },
@@ -2814,37 +2689,28 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "corsicana": {
-		relative_radius: 0.4,
-        relative_whitenoise: 0.95
+        relative_whitenoise: 1
     },
     "cotulla": {
         relative_whitenoise: 0.95
     },
     "council_bluf": {
-		"relative_whitenoise": 1
-	},
+        relative_whitenoise: 1
+    },
     "crescent_city": {
         relative_whitenoise: 0.85
     },
     "cushing": {
-        relative_radius: 0.4,
         relative_whitenoise: 0.95
     },
     "dalhart": {
         relative_radius: 0.6,
         relative_whitenoise: 0.95
     },
-    "dallas_fort_worth": {
-        relative_whitenoise: 0.95
-    },
-    "dateland": {
-        relative_whitenoise: 0.85
+    "dallas": {
+        relative_whitenoise: 1
     },
     "davenport": {
-        relative_radius: 0.6,
-        relative_whitenoise: 0.95
-    },
-    "dayville": {
         relative_whitenoise: 0.95
     },
     "de_queen": {
@@ -2874,18 +2740,13 @@ var city_properties = {
     "desert_center": {
         relative_whitenoise: 0.95
     },
-    "diablo": {
-        relative_whitenoise: 0.95
-    },
     "dodge_city": {
         relative_whitenoise: 0.95
     },
     "dubuque": {
-        relative_radius: 0.7,
         relative_whitenoise: 0.95
     },
     "durango": {
-        relative_radius: 1.0,
         relative_whitenoise: 0.85
     },
     "durant": {
@@ -2897,28 +2758,29 @@ var city_properties = {
     "eagle_pass": {
         relative_whitenoise: 0.95
     },
+    "east_st_louis": {
+        relative_whitenoise: 0.75
+    },
     "effingham": {
         relative_whitenoise: 0.95
+    },
+    "el_centro": {
+        relative_whitenoise: 1
     },
     "el_dorado": {
         relative_whitenoise: 0.95
     },
     "el_paso": {
-        relative_whitenoise: 0.80
+        relative_whitenoise: 0.8
     },
     "elko": {
         relative_whitenoise: 0.85
     },
     "elm_creek": {
-		relative_radius: 0.7,
         relative_whitenoise: 0.95
     },
     "ely": {
         relative_whitenoise: 0.85
-    },
-    "embarcadero_ca": {
-        relative_radius: 0.3,
-        relative_whitenoise: 0.95
     },
     "emporia": {
         relative_whitenoise: 0.95
@@ -2927,7 +2789,7 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "eugene": {
-        relative_whitenoise: 0.80
+        relative_whitenoise: 0.8
     },
     "eureka": {
         relative_whitenoise: 0.85
@@ -2938,19 +2800,17 @@ var city_properties = {
     "evanston": {
         relative_whitenoise: 0.85
     },
+    "everett": {
+        relative_whitenoise: 1
+    },
+    "fairfield_tx": {
+        relative_whitenoise: 0.85
+    },
     "faith": {
         relative_whitenoise: 0.95
     },
-    "fallon": {
-        relative_radius: 0.7,
-        relative_whitenoise: 0.85
-    },
-    "fallon_nv": {
-        relative_radius: 0.5,
-        relative_whitenoise: 0.85
-    },
     "farmington": {
-		relative_radius: 0.9,
+        relative_radius: 0.9,
         relative_whitenoise: 0.95
     },
     "fayetteville_ar": {
@@ -2965,11 +2825,17 @@ var city_properties = {
     "fort_dodge": {
         relative_whitenoise: 0.95
     },
+    "fort_pierre": {
+        relative_whitenoise: 0.95
+    },
     "fort_smith": {
         relative_whitenoise: 0.95
     },
     "fort_stockton": {
         relative_whitenoise: 0.95
+    },
+    "fort_worth": {
+        relative_whitenoise: 0.85
     },
     "freedom": {
         relative_whitenoise: 0.85
@@ -2991,14 +2857,9 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "galveston": {
-		relative_radius: 0.4,
-        relative_whitenoise: 0.95
+        relative_whitenoise: 1
     },
     "garden_city": {
-        relative_whitenoise: 0.95
-    },
-    "gila_bend": {
-        relative_radius: 0.5,
         relative_whitenoise: 0.95
     },
     "gillette": {
@@ -3020,7 +2881,6 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "grand_junction_west": {
-		relative_radius: 0.4,
         relative_whitenoise: 0.95
     },
     "grand_lake": {
@@ -3032,41 +2892,28 @@ var city_properties = {
     "granite": {
         relative_whitenoise: 0.95
     },
-    "grasmere": {
-        relative_whitenoise: 0.85
-    },
     "grayville": {
         relative_whitenoise: 0.95
     },
     "greatfalls": {
         relative_whitenoise: 0.85
     },
-    "greybull": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
     "guthrie": {
         relative_whitenoise: 0.95
     },
     "guymon": {
-        relative_radius: 0.6,
         relative_whitenoise: 0.95
     },
     "hamburg_ar": {
-        relative_radius: 0.7,
         relative_whitenoise: 0.95
     },
     "hanksville": {
         relative_whitenoise: 0.9
     },
     "hannibal": {
-        relative_radius: 0.7,
         relative_whitenoise: 0.95
     },
     "harrison": {
-        relative_whitenoise: 0.95
-    },
-    "harrison_khbz": {
         relative_whitenoise: 0.95
     },
     "havre": {
@@ -3075,28 +2922,23 @@ var city_properties = {
     "hays": {
         relative_whitenoise: 0.95
     },
-    "hebron": {
-        relative_radius: 0.8,
-        relative_whitenoise: 0.95
-    },
     "helena": {
-		relative_radius: 0.7,
         relative_whitenoise: 0.95
     },
     "hillcrest": {
-        relative_radius: 0.6,
-        relative_whitenoise: 0.85
+        relative_whitenoise: 1
     },
     "hilt": {
-        relative_radius: 0.5,
         relative_whitenoise: 0.85
     },
     "hobbs": {
         relative_whitenoise: 0.95
     },
     "hot_springs": {
-		relative_radius: 0.7,
         relative_whitenoise: 0.85
+    },
+    "houma": {
+        relative_whitenoise: 1
     },
     "houston": {
         relative_whitenoise: 0.95
@@ -3105,21 +2947,18 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "huron": {
-        relative_radius: 0.6,
-        relative_whitenoise: 0.85
+        relative_whitenoise: 0.95
     },
     "huron_sd": {
         relative_whitenoise: 0.95
     },
     "hutchinson": {
-        relative_radius: 0.6,
         relative_whitenoise: 0.95
     },
     "hyannis": {
         relative_whitenoise: 0.95
     },
     "idabel": {
-        relative_radius: 0.5,
         relative_whitenoise: 0.95
     },
     "idaho_falls": {
@@ -3131,11 +2970,13 @@ var city_properties = {
     "iowa_city": {
         relative_whitenoise: 0.95
     },
+    "jackpot": {
+        relative_whitenoise: 0.75
+    },
     "jackson": {
         relative_whitenoise: 0.85
     },
     "jefferson_city": {
-        relative_radius: 1.0,
         relative_whitenoise: 0.95
     },
     "john_day": {
@@ -3147,12 +2988,8 @@ var city_properties = {
     "joplin": {
         relative_whitenoise: 0.95
     },
-    "jordan": {
-        relative_whitenoise: 0.85
-    },
     "junction": {
-		relative_radius: 1.2,
-        relative_whitenoise: 0.95
+        relative_whitenoise: 1
     },
     "junction_city": {
         relative_whitenoise: 0.95
@@ -3169,15 +3006,14 @@ var city_properties = {
     "kansas_city": {
         relative_whitenoise: 0.95
     },
+    "kansas_city_ks": {
+        relative_whitenoise: 0.95
+    },
     "kayenta": {
         relative_whitenoise: 0.95
     },
     "kennewick": {
-        relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "kennewick_pendleton": {
-        relative_whitenoise: 0.85
+        relative_whitenoise: 1
     },
     "kerrville": {
         relative_whitenoise: 0.95
@@ -3185,10 +3021,10 @@ var city_properties = {
     "ketchum": {
         relative_whitenoise: 0.85
     },
-    "kingman": {
-        relative_whitenoise: 0.95
+    "killeen": {
+        relative_whitenoise: 0.85
     },
-    "kingman_lake_havasu_city": {
+    "kingman": {
         relative_whitenoise: 0.95
     },
     "kirksville": {
@@ -3217,14 +3053,10 @@ var city_properties = {
         relative_whitenoise: 0.85
     },
     "lamar": {
-        relative_whitenoise: 0.80
+        relative_whitenoise: 0.8
     },
-    "lancaster_mo": {
-        relative_radius: 0.5,
-        relative_whitenoise: 0.95
-    },
-    "langtry": {
-        relative_whitenoise: 1.00
+    "lancaster_ca": {
+        relative_whitenoise: 0.85
     },
     "laramie": {
         relative_whitenoise: 0.85
@@ -3233,23 +3065,14 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "las_cruces": {
-		relative_radius: 0.5,
-        relative_whitenoise: 0.95
-    },
-    "las_cruces_south": {
-		relative_radius: 0.3,
-        relative_whitenoise: 0.95
-    },
-    "las_cruces_south_2": {
-		relative_radius: 0.2,
-        relative_whitenoise: 0.85
-    },
-    "las_cruces_west": {
-		relative_radius: 0.3,
+        relative_radius: 0.5,
         relative_whitenoise: 0.95
     },
     "las_vegas": {
-        relative_whitenoise: 0.80
+        relative_whitenoise: 0.8
+    },
+    "laurel": {
+        relative_whitenoise: 0.95
     },
     "lawton": {
         relative_whitenoise: 0.95
@@ -3262,10 +3085,6 @@ var city_properties = {
     },
     "lewistown": {
         relative_whitenoise: 0.85
-    },
-    "lincoln_mt": {
-		relative_radius: 0.5,
-        relative_whitenoise: 0.95
     },
     "lincoln_ne": {
         relative_whitenoise: 0.95
@@ -3280,6 +3099,9 @@ var city_properties = {
         relative_radius: 0.5,
         relative_whitenoise: 0.85
     },
+    "longview_tx": {
+        relative_whitenoise: 1
+    },
     "los_angeles": {
         relative_whitenoise: 0.9
     },
@@ -3292,10 +3114,6 @@ var city_properties = {
     },
     "ludlow": {
         relative_whitenoise: 0.85
-    },
-    "ludlow_west": {
-		relative_radius: 0.5,
-        relative_whitenoise: 0.95
     },
     "lufkin": {
         relative_whitenoise: 0.95
@@ -3334,14 +3152,11 @@ var city_properties = {
     "mcalester": {
         relative_whitenoise: 0.95
     },
-    "mcallen_brownsville": {
-        relative_whitenoise: 0.9
+    "mcallen": {
+        relative_whitenoise: 0.85
     },
     "mccall": {
         relative_whitenoise: 0.85
-    },
-    "mccamey": {
-        relative_whitenoise: 0.95
     },
     "mccook": {
         relative_whitenoise: 0.95
@@ -3350,6 +3165,9 @@ var city_properties = {
         relative_whitenoise: 0.85
     },
     "medford": {
+        relative_whitenoise: 0.85
+    },
+    "merced": {
         relative_whitenoise: 0.85
     },
     "midland_odessa": {
@@ -3376,6 +3194,9 @@ var city_properties = {
     "mojave": {
         relative_whitenoise: 0.95
     },
+    "moline": {
+        relative_whitenoise: 0.95
+    },
     "monmouth": {
         relative_whitenoise: 0.95
     },
@@ -3400,12 +3221,15 @@ var city_properties = {
     "mountain_home": {
         relative_whitenoise: 0.95
     },
+    "nampa": {
+        relative_whitenoise: 1
+    },
     "natchitoches": {
         relative_radius: 0.5,
         relative_whitenoise: 0.95
     },
     "needles": {
-		relative_radius: 0.6,
+        relative_radius: 0.6,
         relative_whitenoise: 0.95
     },
     "neodesha": {
@@ -3417,22 +3241,23 @@ var city_properties = {
     "newport": {
         relative_whitenoise: 0.85
     },
+    "nogales": {
+        relative_whitenoise: 0.8
+    },
     "norfolk_ne": {
         relative_whitenoise: 0.95
-    },
-    "norfolk_va": {
-        relative_whitenoise: 0.9
     },
     "north_platte": {
         relative_whitenoise: 0.95
     },
-    "oberlin_la": {
-        relative_radius: 0.3,
-        relative_whitenoise: 0.85
+    "oakland": {
+        relative_whitenoise: 0.95
     },
     "odessa": {
-        relative_radius: 0.6,
-        relative_whitenoise: 0.85
+        relative_whitenoise: 1
+    },
+    "ogden": {
+        relative_whitenoise: 0.75
     },
     "oklahoma_city": {
         relative_whitenoise: 0.95
@@ -3442,7 +3267,7 @@ var city_properties = {
         relative_whitenoise: 0.85
     },
     "omaha": {
-        relative_whitenoise: 0.80
+        relative_whitenoise: 0.8
     },
     "omak": {
         relative_whitenoise: 0.95
@@ -3450,18 +3275,19 @@ var city_properties = {
     "oneill": {
         relative_whitenoise: 0.95
     },
+    "ontario": {
+        relative_whitenoise: 0.85
+    },
+    "oroville_wa": {
+        relative_whitenoise: 0.85
+    },
     "osage_beach": {
         relative_whitenoise: 0.95
     },
     "oskaloosa": {
-		relative_radius: 0.4,
         relative_whitenoise: 0.95
     },
     "ottumwa": {
-        relative_whitenoise: 0.95
-    },
-    "ouray": {
-		relative_radius: 0.4,
         relative_whitenoise: 0.95
     },
     "oxnard": {
@@ -3476,8 +3302,13 @@ var city_properties = {
     "palacios": {
         relative_whitenoise: 0.95
     },
+    "palestine": {
+        relative_whitenoise: 0.85
+    },
     "palm_springs": {
-		relative_radius: 0.5,
+        relative_whitenoise: 1
+    },
+    "pampa": {
         relative_whitenoise: 0.85
     },
     "paris": {
@@ -3487,11 +3318,13 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "pendleton": {
-        relative_radius: 0.8,
-        relative_whitenoise: 0.85
+        relative_whitenoise: 1
     },
     "peoria": {
         relative_whitenoise: 0.95
+    },
+    "perryton": {
+        relative_whitenoise: 0.85
     },
     "phillipsburg": {
         relative_whitenoise: 0.95
@@ -3503,18 +3336,15 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "pine_bluff": {
-		relative_radius: 0.6,
-        relative_whitenoise: 0.95
+        relative_whitenoise: 1
     },
     "pioche": {
         relative_whitenoise: 0.85
     },
     "pittsburg": {
-        relative_radius: 0.7,
         relative_whitenoise: 0.95
     },
     "pocatello": {
-		relative_radius: 0.5,
         relative_whitenoise: 0.85
     },
     "poplar_bluff": {
@@ -3523,37 +3353,24 @@ var city_properties = {
     "port_angeles": {
         relative_whitenoise: 0.85
     },
+    "port_fourchon": {
+        relative_whitenoise: 1
+    },
     "portland": {
         relative_whitenoise: 0.85
     },
     "postville": {
-        relative_radius: 0.6,
         relative_whitenoise: 0.95
     },
     "prescott": {
         relative_radius: 0.5,
         relative_whitenoise: 0.95
     },
-    "prescott_ar": {
-		relative_radius: 0.4,
-        relative_whitenoise: 0.95
-    },
-    "prescott_flagstaff": {
-        relative_whitenoise: 0.95
-    },
-    "prescott_phoenix": {
-        relative_whitenoise: 0.95
-    },
-    "presidio": {
-		relative_radius: 0.7,
-        relative_whitenoise: 0.85
-    },
     "price": {
         relative_whitenoise: 0.85
     },
-    "princeton": {
-		relative_radius: 0.5,
-        relative_whitenoise: 0.95
+    "primm": {
+        relative_whitenoise: 0.8
     },
     "provo": {
         relative_whitenoise: 1
@@ -3564,14 +3381,7 @@ var city_properties = {
     "quartzsite": {
         relative_whitenoise: 0.95
     },
-    "quemado": {
-        relative_whitenoise: 0.95
-    },
     "quincy_il": {
-        relative_radius: 0.5,
-        relative_whitenoise: 0.95
-    },
-    "rachel": {
         relative_whitenoise: 0.95
     },
     "rangely": {
@@ -3586,15 +3396,11 @@ var city_properties = {
     "rawlins": {
         relative_whitenoise: 0.85
     },
-    "redbluff": {
-        relative_radius: 0.7,
-        relative_whitenoise: 0.85
-    },
     "redding": {
         relative_whitenoise: 0.75
     },
     "reno": {
-        relative_whitenoise: 0.80
+        relative_whitenoise: 0.8
     },
     "republic": {
         relative_whitenoise: 0.95
@@ -3639,13 +3445,8 @@ var city_properties = {
 		relative_radius: 0.5,
         relative_whitenoise: 0.85
     },
-    "sacramento_i80": {
-		relative_radius: 0.35,
-        relative_whitenoise: 0.75
-    },
-    "sacramento_south": {
-		relative_radius: 0.6,
-        relative_whitenoise: 0.98
+    "salem": {
+        relative_whitenoise: 0.85
     },
     "salida": {
         relative_whitenoise: 0.85
@@ -3671,26 +3472,29 @@ var city_properties = {
     "san_antonio": {
         relative_whitenoise: 0.95
     },
-    "san_antonio_asuma": {
-        relative_radius: 0.4,
-        relative_whitenoise: 0.95
-    },
     "san_diego": {
-        relative_whitenoise: 0.80
+        relative_whitenoise: 0.8
     },
     "san_francisco": {
         relative_whitenoise: 0.95
     },
     "san_jose": {
-        relative_radius: 0.5,
-        relative_whitenoise: 0.95
+        relative_whitenoise: 1
+    },
+    "san_luis_obispo": {
+        relative_whitenoise: 0.85
     },
     "san_simon": {
         relative_whitenoise: 0.85
     },
     "sandpoint": {
-        relative_radius: 0.6,
         relative_whitenoise: 0.85
+    },
+    "santa_barbara": {
+        relative_whitenoise: 0.85
+    },
+    "santa_cruz": {
+        relative_whitenoise: 1
     },
     "santa_fe": {
         relative_radius: 0.6,
@@ -3709,11 +3513,10 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "scottsbluff": {
-        relative_radius: 0.8,
         relative_whitenoise: 0.95
     },
     "seattle": {
-        relative_whitenoise: 0.70
+        relative_whitenoise: 0.7
     },
     "sedalia": {
         relative_whitenoise: 0.95
@@ -3732,10 +3535,13 @@ var city_properties = {
         relative_whitenoise: 0.85
     },
     "show_low": {
-        relative_whitenoise: 0.80
+        relative_whitenoise: 0.8
     },
     "shreveport": {
         relative_whitenoise: 0.95
+    },
+    "sidney": {
+        relative_whitenoise: 0.85
     },
     "sidney_ne": {
         relative_whitenoise: 0.95
@@ -3752,12 +3558,8 @@ var city_properties = {
     "socorro": {
         relative_whitenoise: 0.95
     },
-    "south_las_vegas": {
-        relative_radius: 0.5,
-        relative_whitenoise: 0.80
-    },
     "spearfish": {
-        relative_whitenoise: 1.0
+        relative_whitenoise: 1
     },
     "spencer": {
         relative_whitenoise: 0.95
@@ -3765,18 +3567,19 @@ var city_properties = {
     "spokane": {
         relative_whitenoise: 0.85
     },
+    "springdale": {
+        relative_whitenoise: 1
+    },
     "springfield_il": {
         relative_whitenoise: 0.95
     },
     "springfield_mo": {
-		relative_radius: 0.9,
         relative_whitenoise: 0.85
     },
     "st_george": {
         relative_whitenoise: 0.85
     },
     "st_joseph": {
-        relative_radius: 0.4,
         relative_whitenoise: 0.85
     },
     "st_louis": {
@@ -3789,7 +3592,7 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "sterling": {
-        relative_whitenoise: 0.90
+        relative_whitenoise: 0.9
     },
     "stockton": {
         relative_whitenoise: 0.95
@@ -3798,18 +3601,29 @@ var city_properties = {
         relative_whitenoise: 0.85
     },
     "sweetwater": {
-        relative_radius: 0.5,
-        relative_whitenoise: 0.95
+        relative_whitenoise: 1
     },
     "tacoma": {
         relative_radius: 0.5,
         relative_whitenoise: 0.85
     },
+    "taos": {
+        relative_whitenoise: 0.85
+    },
+    "temple": {
+        relative_whitenoise: 0.85
+    },
     "texarkana": {
+        relative_whitenoise: 0.85
+    },
+    "texarkana_ar": {
         relative_whitenoise: 0.85
     },
     "the_dalles": {
         relative_whitenoise: 0.85
+    },
+    "thompson_falls": {
+        relative_whitenoise: 0.95
     },
     "tierra_amarilla": {
         relative_whitenoise: 0.95
@@ -3818,7 +3632,6 @@ var city_properties = {
         relative_whitenoise: 0.85
     },
     "topeka": {
-		relative_radius: 0.9,
         relative_whitenoise: 0.95
     },
     "truckee": {
@@ -3828,14 +3641,14 @@ var city_properties = {
     "truth_or_consequences": {
         relative_whitenoise: 0.95
     },
-    "tuba_city": {
+    "tucson": {
+        relative_whitenoise: 0.8
+    },
+    "tucumcari": {
         relative_whitenoise: 0.95
     },
-    "tucson": {
-        relative_whitenoise: 0.80
-    },
     "tulsa": {
-        relative_whitenoise: 0.90
+        relative_whitenoise: 0.9
     },
     "twin_falls": {
         relative_whitenoise: 0.75
@@ -3855,6 +3668,9 @@ var city_properties = {
     "van_horn": {
         relative_whitenoise: 0.95
     },
+    "vancouver": {
+        relative_whitenoise: 0.85
+    },
     "vernal": {
         relative_whitenoise: 0.85
     },
@@ -3865,15 +3681,13 @@ var city_properties = {
 		relative_radius: 0.5,
         relative_whitenoise: 0.95
     },
+    "visalia": {
+        relative_whitenoise: 0.85
+    },
     "waco": {
         relative_whitenoise: 0.95
     },
-    "wallace": {
-        relative_radius: 0.5,
-        relative_whitenoise: 0.85
-    },
     "waterloo": {
-        relative_radius: 0.5,
         relative_whitenoise: 0.95
     },
     "watertown": {
@@ -3886,7 +3700,6 @@ var city_properties = {
         relative_whitenoise: 0.85
     },
     "wheatland": {
-        relative_radius: 0.6,
         relative_whitenoise: 0.85
     },
     "wichita": {
@@ -3899,9 +3712,12 @@ var city_properties = {
         relative_whitenoise: 0.95
     },
     "winnemucca": {
-        relative_whitenoise: 0.80
+        relative_whitenoise: 0.8
     },
     "winner": {
+        relative_whitenoise: 0.95
+    },
+    "winslow": {
         relative_whitenoise: 0.95
     },
     "woodward": {
@@ -3916,12 +3732,18 @@ var city_properties = {
     "yankton": {
         relative_whitenoise: 0.95
     },
+    "yuba_city": {
+        relative_whitenoise: 0.85
+    },
+    "yucca_valley": {
+        relative_whitenoise: 0.85
+    },
     "yuma": {
         relative_whitenoise: 0.85
     },
     "zapata": {
         relative_whitenoise: 0.95
-    },
+    }
 };
 
 //Cities from: https://github.com/Koenvh1/ETS2-City-Coordinate-Retriever
@@ -3946,81 +3768,57 @@ var cities = [
         "gameName": "aberdeen",
         "realName": "Aberdeen",
         "country": "aberdeen",
-        "x": "-106953",
+        "x": "-105848.28",
         "y": "59.9489",
-        "z": "-61418.6"
+        "z": "-61142.5"
     },
     {
         "gameName": "aberdeen_sd",
         "realName": "Aberdeen",
         "country": "aberdeen_sd",
-        "x": "-9432.22",
+        "x": "-9725.4",
         "y": "77.918",
-        "z": "-36803.9"
+        "z": "-36565.16"
     },
     {
         "gameName": "abilene",
         "realName": "Abilene",
         "country": "abilene",
-        "x": "-17366.2",
+        "x": "-17365.86",
         "y": "77.5664",
-        "z": "36430.9"
+        "z": "36409.76"
     },
     {
         "gameName": "alamogordo",
         "realName": "Alamogordo",
         "country": "alamogordo",
-        "x": "-46644.1",
+        "x": "-46945.18",
         "y": "127.48",
-        "z": "31604"
+        "z": "31583.17"
     },
     {
         "gameName": "alamosa",
         "realName": "Alamosa",
         "country": "alamosa",
-        "x": "-44120.3",
+        "x": "-44119.65",
         "y": "146.652",
-        "z": "6136.21"
+        "z": "6116.52"
     },
     {
         "gameName": "albuquerque",
         "realName": "Albuquerque",
         "country": "albuquerque",
-        "x": "-49593.2",
+        "x": "-49304.2",
         "y": "126.762",
-        "z": "17534.7"
-    },
-    {
-        "gameName": "albuquerque_south",
-        "realName": "Albuquerque",
-        "country": "albuquerque",
-        "x": "-49704.4",
-        "y": "80.0663",
-        "z": "21583.7"
+        "z": "19715.25"
     },
     {
         "gameName": "alexandria_la",
         "realName": "Alexandria",
         "country": "alexandria_la",
-        "x": "16370.2",
+        "x": "16342.37",
         "y": "60",
-        "z": "42174.1"
-    },
-    {
-        "gameName": "alexandria_la",
-        "realName": "Alexandria",
-        "country": "alexandria_q93",
-        "x": "16370.2",
-        "y": "60",
-        "z": "42174.1"
-    },
-    {
-        "gameName": "alexandria_q93",
-        "realName": "Alexandria",
-        "country": "alexandria_q93",
-        "x": "18475.9",
-        "y": "39.8889",
-        "z": "40750.6"
+        "z": "42149.65"
     },
     {
         "gameName": "algona",
@@ -4034,41 +3832,41 @@ var cities = [
         "gameName": "alliance",
         "realName": "Alliance",
         "country": "alliance",
-        "x": "-28456.6",
+        "x": "-28456.41",
         "y": "117.199",
-        "z": "-19081.8"
-    },
-    {
-        "gameName": "alliance",
-        "realName": "Alliance",
-        "country": "alliance",
-        "x": "-28456.6",
-        "y": "117.199",
-        "z": "-19081.8"
+        "z": "-19103.25"
     },
     {
         "gameName": "amarillo",
         "realName": "Amarillo",
         "country": "amarillo",
-        "x": "-26731.8",
+        "x": "-26733.28",
         "y": "100.102",
-        "z": "20312.9"
+        "z": "20291.96"
     },
     {
         "gameName": "ardmore",
         "realName": "Ardmore",
         "country": "ardmore",
-        "x": "-5273.01",
+        "x": "-4896.52",
         "y": "89.5032",
-        "z": "24862.9"
+        "z": "24355.06"
+    },
+    {
+        "gameName": "artesia",
+        "realName": "Artesia",
+        "country": "carlsbad_nm",
+        "x": "-39435.98",
+        "y": "0",
+        "z": "33170.98"
     },
     {
         "gameName": "astoria",
         "realName": "Astoria",
         "country": "astoria",
-        "x": "-109480",
+        "x": "-107077.69",
         "y": "110.426",
-        "z": "-56823.9"
+        "z": "-57263.17"
     },
     {
         "gameName": "auburn_ne",
@@ -4082,17 +3880,9 @@ var cities = [
         "gameName": "austin",
         "realName": "Austin",
         "country": "austin",
-        "x": "-8521.76",
+        "x": "-8521.89",
         "y": "56",
-        "z": "48694"
-    },
-    {
-        "gameName": "baker",
-        "realName": "Baker",
-        "country": "las_vegas",
-        "x": "-89919.7",
-        "y": "83.7424",
-        "z": "10180.3"
+        "z": "48673.94"
     },
     {
         "gameName": "baker_city",
@@ -4106,57 +3896,25 @@ var cities = [
         "gameName": "bakersfield",
         "realName": "Bakersfield",
         "country": "bakersfield",
-        "x": "-104572",
+        "x": "-104376.56",
         "y": "61.457",
-        "z": "6987.57"
+        "z": "7676.94"
     },
     {
         "gameName": "barstow",
         "realName": "Barstow",
         "country": "barstow",
-        "x": "-95069.8",
+        "x": "-96270.4",
         "y": "121.652",
-        "z": "12704.5"
-    },
-    {
-        "gameName": "barstow_east",
-        "realName": "Barstow",
-        "country": "barstow",
-        "x": "-92359",
-        "y": "20.9942",
-        "z": "11976.2"
-    },
-    {
-        "gameName": "barstow_west",
-        "realName": "Barstow",
-        "country": "barstow",
-        "x": "-98124.8",
-        "y": "37.3969",
-        "z": "12579.6"
-    },
-    {
-        "gameName": "barstow_west",
-        "realName": "Barstow",
-        "country": "victorville",
-        "x": "-98124.8",
-        "y": "37.3969",
-        "z": "12579.6"
+        "z": "12282.24"
     },
     {
         "gameName": "bartlett",
         "realName": "Bartlett",
         "country": "bartlett",
-        "x": "-11184.6",
+        "x": "-11137.662",
         "y": "75.2494",
-        "z": "-16517.1"
-    },
-    {
-        "gameName": "bassett",
-        "realName": "Bassett",
-        "country": "bassett",
-        "x": "-14995.5",
-        "y": "52.6483",
-        "z": "-20549"
+        "z": "-16809.649"
     },
     {
         "gameName": "bassett",
@@ -4170,17 +3928,17 @@ var cities = [
         "gameName": "baton_rouge",
         "realName": "Baton Rouge",
         "country": "baton_rouge",
-        "x": "23414.7",
+        "x": "24240.99",
         "y": "55.283",
-        "z": "48292.2"
+        "z": "46724.71"
     },
     {
-        "gameName": "beatrice",
-        "realName": "Beatrice",
-        "country": "beatrice",
-        "x": "-3938.86",
-        "y": "46.0063",
-        "z": "-7144.62"
+        "gameName": "bay_city",
+        "realName": "Bay City",
+        "country": "bay_city",
+        "x": "200.553",
+        "y": "0",
+        "z": "56546.398"
     },
     {
         "gameName": "beatrice",
@@ -4210,169 +3968,121 @@ var cities = [
         "gameName": "beaumont",
         "realName": "Beaumont",
         "country": "beaumont",
-        "x": "9941.66",
+        "x": "9941.45",
         "y": "63.0898",
-        "z": "50291.3"
+        "z": "50270.23"
     },
     {
         "gameName": "bellingham",
         "realName": "Bellingham",
         "country": "bellingham",
-        "x": "-98654.2",
+        "x": "-98203.73",
         "y": "55.59",
-        "z": "-69115"
+        "z": "-70319.07"
     },
     {
         "gameName": "bend",
         "realName": "Bend",
         "country": "bend",
-        "x": "-101347",
+        "x": "-100854.48",
         "y": "91.4112",
-        "z": "-42357.6"
+        "z": "-42826.83"
     },
     {
         "gameName": "bethany",
         "realName": "Bethany",
         "country": "bethany",
-        "x": "9225.54",
+        "x": "8326.437",
         "y": "42.6341",
-        "z": "-7276.33"
-    },
-    {
-        "gameName": "big_piney",
-        "realName": "Big Piney",
-        "country": "big_piney",
-        "x": "-58068.8",
-        "y": "133.689",
-        "z": "-24662.5"
+        "z": "-7279.145"
     },
     {
         "gameName": "big_spring",
         "realName": "Big Spring",
         "country": "big_spring",
-        "x": "-24748.8",
+        "x": "-25557.766",
         "y": "49.028",
-        "z": "37294.7"
-    },
-    {
-        "gameName": "big_spring",
-        "realName": "Big Spring",
-        "country": "midland_odessa",
-        "x": "-24748.8",
-        "y": "49.028",
-        "z": "37294.7"
+        "z": "37468.344"
     },
     {
         "gameName": "billings",
         "realName": "Billings",
         "country": "billings",
-        "x": "-48677.9",
+        "x": "-48678.39",
         "y": "100.012",
-        "z": "-42375.1"
+        "z": "-42395.88"
     },
     {
         "gameName": "bishop",
         "realName": "Bishop",
         "country": "bishop",
-        "x": "-97447.9",
+        "x": "-99048.8",
         "y": "192.806",
-        "z": "-835.484"
+        "z": "-2518.74"
     },
     {
         "gameName": "bloomington",
         "realName": "Bloomington",
         "country": "bloomington",
-        "x": "31057.1",
+        "x": "31055.78",
         "y": "62",
-        "z": "-8938.99"
+        "z": "-8959.08"
     },
     {
         "gameName": "bluff",
         "realName": "Bluff",
         "country": "bluff",
-        "x": "-60436.4",
+        "x": "-60158.038",
         "y": "87.1164",
-        "z": "4884.14"
-    },
-    {
-        "gameName": "bluff",
-        "realName": "Bluff",
-        "country": "bluff",
-        "x": "-60436.4",
-        "y": "87.1164",
-        "z": "4884.14"
+        "z": "4761.028"
     },
     {
         "gameName": "blythe",
         "realName": "Blythe",
         "country": "blythe",
-        "x": "-86565.6",
+        "x": "-87408.75",
         "y": "78.1142",
-        "z": "21070.3"
+        "z": "20891.42"
     },
     {
         "gameName": "boise",
         "realName": "Boise",
         "country": "boise",
-        "x": "-81820.6",
+        "x": "-80721.36",
         "y": "78.4663",
-        "z": "-35583.8"
+        "z": "-35196.37"
     },
     {
         "gameName": "boise_city",
         "realName": "Boise City",
         "country": "boise_city",
-        "x": "-28370.7",
+        "x": "-29139.077",
         "y": "116.115",
-        "z": "10697.5"
-    },
-    {
-        "gameName": "boron",
-        "realName": "Boron",
-        "country": "mojave",
-        "x": "-97727.2",
-        "y": "76.3406",
-        "z": "10188.1"
+        "z": "11595.358"
     },
     {
         "gameName": "bozeman",
         "realName": "Bozeman",
         "country": "bozeman",
-        "x": "-57979.1",
+        "x": "-59780.09",
         "y": "124.777",
-        "z": "-41966.3"
-    },
-    {
-        "gameName": "bozeman",
-        "realName": "Bozeman",
-        "country": "bozeman",
-        "x": "-57979.1",
-        "y": "124.777",
-        "z": "-41966.3"
+        "z": "-42986.1"
     },
     {
         "gameName": "brawley",
         "realName": "Brawley",
         "country": "brawley",
-        "x": "-92227.9",
+        "x": "-91480.621",
         "y": "60.2773",
-        "z": "23840.7"
+        "z": "22800.319"
     },
     {
-        "gameName": "brawley",
-        "realName": "Brawley",
-        "country": "mexicali",
-        "x": "-92227.9",
-        "y": "60.2773",
-        "z": "23840.7"
-    },
-    {
-        "gameName": "broadus",
-        "realName": "Broadus",
-        "country": "broadus",
-        "x": "-37438.1",
-        "y": "87.7157",
-        "z": "-39430.3"
+        "gameName": "brewster_wa",
+        "realName": "Brewster",
+        "country": "brewster_wa",
+        "x": "-89482.038",
+        "y": "0",
+        "z": "-63114.628"
     },
     {
         "gameName": "broadus",
@@ -4386,9 +4096,17 @@ var cities = [
         "gameName": "brookings",
         "realName": "Brookings",
         "country": "brookings",
-        "x": "-4416.82",
+        "x": "-4416.39",
         "y": "89.1016",
-        "z": "-30268.5"
+        "z": "-30289.71"
+    },
+    {
+        "gameName": "brownsville",
+        "realName": "Brownsville",
+        "country": "brownsville",
+        "x": "-7855.17",
+        "y": "0",
+        "z": "73582.9"
     },
     {
         "gameName": "brownwood",
@@ -4405,6 +4123,14 @@ var cities = [
         "x": "-69039.188",
         "y": "163.0547",
         "z": "1567.81"
+    },
+    {
+        "gameName": "buffalo_sd",
+        "realName": "Buffalo",
+        "country": "spearfish",
+        "x": "-29603.4",
+        "y": "0",
+        "z": "-38929.06"
     },
     {
         "gameName": "buffalo_tx",
@@ -4426,33 +4152,41 @@ var cities = [
         "gameName": "burlington",
         "realName": "Burlington",
         "country": "burlington",
-        "x": "-28855.2",
+        "x": "-27254.09",
         "y": "145.367",
-        "z": "-2904.98"
+        "z": "-2926.16"
     },
     {
         "gameName": "burlington_ia",
         "realName": "Burlington",
         "country": "burlington_ia",
-        "x": "20294",
+        "x": "20292.96",
         "y": "74.0664",
-        "z": "-10562.7"
+        "z": "-10582.63"
     },
     {
         "gameName": "burns",
         "realName": "Burns",
         "country": "burns",
-        "x": "-92989.7",
+        "x": "-92990.54",
         "y": "113.398",
-        "z": "-37951.5"
+        "z": "-37970.51"
     },
     {
         "gameName": "butte",
         "realName": "Butte",
         "country": "butte",
-        "x": "-65388.6",
+        "x": "-64788.56",
         "y": "128.582",
-        "z": "-44535.3"
+        "z": "-45355.9"
+    },
+    {
+        "gameName": "camp_verde",
+        "realName": "Camp Verde",
+        "country": "prescott",
+        "x": "-73513.03",
+        "y": "0",
+        "z": "19085.86"
     },
     {
         "gameName": "canadian",
@@ -4466,17 +4200,17 @@ var cities = [
         "gameName": "cape_girardeau",
         "realName": "Cape Girardeau",
         "country": "cape_girardeau",
-        "x": "27311.8",
+        "x": "29235.79",
         "y": "77.5391",
-        "z": "8091.99"
+        "z": "8029.04"
     },
     {
         "gameName": "carlsbad_nm",
         "realName": "Carlsbad",
         "country": "carlsbad_nm",
-        "x": "-38330.6",
+        "x": "-38331.94",
         "y": "102.016",
-        "z": "35353.5"
+        "z": "35334.84"
     },
     {
         "gameName": "carrizozo",
@@ -4489,98 +4223,90 @@ var cities = [
     {
         "gameName": "carson_city",
         "realName": "Carson City",
-        "country": "reno",
-        "x": "-102681",
+        "country": "carson_city",
+        "x": "-101962.26",
         "y": "262.479",
-        "z": "-13171.5"
+        "z": "-11322.27"
     },
     {
         "gameName": "casper",
         "realName": "Casper",
         "country": "casper",
-        "x": "-41501.4",
-        "y": "165.318",
-        "z": "-25775"
+        "x": "-42366.3",
+        "y": "68.53125",
+        "z": "-24679.0"
     },
     {
         "gameName": "cda",
-        "realName": "Couer d'Alene",
-        "country": "spokane",
-        "x": "-77440.9",
+        "realName": "Coeur d'Alene",
+        "country": "cda",
+        "x": "-78217.94",
         "y": "32.0592",
-        "z": "-58343.6"
+        "z": "-58079.95"
     },
     {
         "gameName": "cedar_city",
         "realName": "Cedar City",
         "country": "cedar_city",
-        "x": "-74187.1",
+        "x": "-74851.54",
         "y": "124.221",
-        "z": "-2143.96"
+        "z": "-1467.26"
     },
     {
         "gameName": "cedar_rapids",
         "realName": "Cedar Rapids",
         "country": "cedar_rapids",
-        "x": "17420.8",
+        "x": "17420.32",
         "y": "61.1797",
-        "z": "-17290.5"
+        "z": "-17613.35"
     },
     {
         "gameName": "chadron",
         "realName": "Chadron",
         "country": "chadron",
-        "x": "-28044.9",
+        "x": "-28346.59",
         "y": "215.031",
-        "z": "-22955.2"
+        "z": "-22976.97"
     },
     {
         "gameName": "champaign",
         "realName": "Champaign",
         "country": "champaign",
-        "x": "34724.5",
+        "x": "34725.36",
         "y": "61.4883",
-        "z": "-5670.35"
+        "z": "-5691.63"
     },
     {
         "gameName": "cheyenne",
         "realName": "Cheyenne",
         "country": "cheyenne",
-        "x": "-36591.9",
+        "x": "-35389.98",
         "y": "655.961",
-        "z": "-14475.8"
+        "z": "-15843.72"
     },
     {
         "gameName": "chicago",
         "realName": "Chicago",
         "country": "chicago",
-        "x": "35507.3",
+        "x": "34691.29",
         "y": "82.2323",
-        "z": "-19119.6"
+        "z": "-18428.64"
+    },
+    {
+        "gameName": "chico",
+        "realName": "Chico",
+        "country": "chico",
+        "x": "-110222.768",
+        "y": "0",
+        "z": "-19992.869"
     },
     {
         "gameName": "childress",
         "realName": "Childress",
         "country": "childress",
-        "x": "-19420.1",
+        "x": "-18921.372",
         "y": "122.629",
-        "z": "24984"
-    },
-    {
-        "gameName": "childress",
-        "realName": "Childress",
-        "country": "granite",
-        "x": "-19420.1",
-        "y": "122.629",
-        "z": "24984"
-    },
-    {
-        "gameName": "chillicothe",
-        "realName": "Chillicothe",
-        "country": "chillicothe",
-        "x": "11256.2",
-        "y": "44.2803",
-        "z": "-4720.42"
+        "z": "25765.493"
     },
     {
         "gameName": "chillicothe",
@@ -4602,57 +4328,49 @@ var cities = [
         "gameName": "clayton",
         "realName": "Clayton",
         "country": "clayton",
-        "x": "-32846.3",
+        "x": "-32454.64",
         "y": "134.978",
-        "z": "13019.1"
+        "z": "13145.28"
     },
     {
         "gameName": "clifton",
         "realName": "Clifton",
         "country": "clifton",
-        "x": "-62631.9",
+        "x": "-62630.57",
         "y": "90.8672",
-        "z": "28255.8"
+        "z": "28236.72"
     },
     {
         "gameName": "clinton",
         "realName": "Clinton",
         "country": "clinton",
-        "x": "-15042.5",
+        "x": "-13703.77",
         "y": "184.33",
-        "z": "19340"
-    },
-    {
-        "gameName": "clinton",
-        "realName": "Clinton",
-        "country": "granite",
-        "x": "-15042.5",
-        "y": "184.33",
-        "z": "19340"
+        "z": "18382.44"
     },
     {
         "gameName": "clovis",
         "realName": "Clovis",
         "country": "clovis",
-        "x": "-33411.9",
+        "x": "-33410.58",
         "y": "138.973",
-        "z": "24758.7"
+        "z": "24740.22"
     },
     {
         "gameName": "cody",
         "realName": "Cody",
         "country": "cody",
-        "x": "-53205.6",
+        "x": "-51704.85",
         "y": "125",
-        "z": "-35109.9"
+        "z": "-36130.71"
     },
     {
         "gameName": "colby",
         "realName": "Colby",
         "country": "colby",
-        "x": "-23043.8",
+        "x": "-22442.86",
         "y": "105",
-        "z": "-1644.82"
+        "z": "-3364.02"
     },
     {
         "gameName": "college_station",
@@ -4666,57 +4384,57 @@ var cities = [
         "gameName": "colorado_spr",
         "realName": "Colorado Springs",
         "country": "colorado_spr",
-        "x": "-37948.887",
+        "x": "-37947.99",
         "y": "120",
-        "z": "-1474.8672"
+        "z": "-1474.12"
     },
     {
-		"gameName": "columbia", 
-		"realName": "Columbia", 
-		"country": "columbia", 
-		"x": "15450.469", 
-		"y": "70", 
-		"z": "-832.5586"
-	},
+        "gameName": "columbia",
+        "realName": "Columbia",
+        "country": "columbia",
+        "x": "15506.82",
+        "y": "70",
+        "z": "-916.22"
+    },
     {
         "gameName": "columbus",
         "realName": "Columbus",
         "country": "columbus",
-        "x": "-6094.45",
+        "x": "-6093.76",
         "y": "112.301",
-        "z": "-14339.5"
+        "z": "-14359.28"
     },
     {
         "gameName": "colville",
         "realName": "Colville",
         "country": "colville",
-        "x": "-81594.7",
+        "x": "-81889.0",
         "y": "87.9793",
-        "z": "-63715.6"
+        "z": "-64000.57"
     },
     {
         "gameName": "coos_bay",
         "realName": "Coos Bay",
         "country": "coos_bay",
-        "x": "-115694",
+        "x": "-113633.16",
         "y": "24.7122",
-        "z": "-43570.7"
+        "z": "-42795.03"
     },
     {
         "gameName": "corpus_christi",
         "realName": "Corpus Christi",
         "country": "corpus_christi",
-        "x": "-7054.73",
+        "x": "-7055.36",
         "y": "56.4297",
-        "z": "63483.4"
+        "z": "63463.28"
     },
     {
         "gameName": "corsicana",
         "realName": "Corsicana",
-        "country": "dallas_fort_worth",
-        "x": "-2120.1",
+        "country": "corsicana",
+        "x": "-2645.008",
         "y": "26.756",
-        "z": "38715.8"
+        "z": "39192.037"
     },
     {
         "gameName": "cotulla",
@@ -4727,20 +4445,20 @@ var cities = [
         "z": "58529.4"
     },
     {
-		"gameName": "council_bluf", 
-		"realName": "Council Bluffs", 
-		"country": "council_bluf", 
-		"x": "-6432.1367", 
-		"y": "25", 
-		"z": "-17512.852"
-	},
+        "gameName": "council_bluf",
+        "realName": "Council Bluffs",
+        "country": "council_bluf",
+        "x": "2172.73",
+        "y": "25",
+        "z": "-13637.52"
+    },
     {
         "gameName": "crescent_city",
         "realName": "Crescent City",
         "country": "crescent_city",
-        "x": "-117438",
+        "x": "-116012.549",
         "y": "96.2736",
-        "z": "-35254.1"
+        "z": "-35109.176"
     },
     {
         "gameName": "cushing",
@@ -4751,68 +4469,36 @@ var cities = [
         "z": "16010.5"
     },
     {
-        "gameName": "cushing",
-        "realName": "Cushing",
-        "country": "oklahoma_city",
-        "x": "-3995.68",
-        "y": "54.5565",
-        "z": "16010.5"
-    },
-    {
         "gameName": "dalhart",
         "realName": "Dalhart",
         "country": "dalhart",
-        "x": "-30010.5",
+        "x": "-30013.99",
         "y": "101.156",
-        "z": "15794.6"
+        "z": "15771.26"
     },
     {
-        "gameName": "dalhart",
-        "realName": "Dalhart",
-        "country": "amarillo",
-        "x": "-30010.5",
-        "y": "101.156",
-        "z": "15794.6"
-    },
-    {
-        "gameName": "dallas_fort_worth",
-        "realName": "Dallas/Fort Worth",
-        "country": "dallas_fort_worth",
-        "x": "-5002.56",
-        "y": "109.035",
-        "z": "34026.8"
-    },
-    {
-        "gameName": "dateland",
-        "realName": "Dateland",
-        "country": "dateland",
-        "x": "-81820.2",
-        "y": "24.894",
-        "z": "28604.3"
+        "gameName": "dallas",
+        "realName": "Dallas",
+        "country": "dallas",
+        "x": "-3003.04",
+        "y": "59.035156",
+        "z": "34006.89"
     },
     {
         "gameName": "davenport",
         "realName": "Davenport",
         "country": "davenport",
-        "x": "23254.2",
+        "x": "21652.43",
         "y": "81.375",
-        "z": "-15124.5"
-    },
-    {
-        "gameName": "dayville",
-        "realName": "Dayville",
-        "country": "dayville",
-        "x": "-94432.28",
-        "y": "50",
-        "z": "-43678.32"
+        "z": "-15147.54"
     },
     {
         "gameName": "de_queen",
         "realName": "De Queen",
         "country": "de_queen",
-        "x": "8009.72",
+        "x": "8013.494",
         "y": "52.4887",
-        "z": "25208.4"
+        "z": "25502.915"
     },
     {
         "gameName": "deepwater",
@@ -4826,17 +4512,17 @@ var cities = [
         "gameName": "del_rio",
         "realName": "Del Rio",
         "country": "del_rio",
-        "x": "-24782.2",
+        "x": "-24075.07",
         "y": "68.1016",
-        "z": "53833.6"
+        "z": "54228.72"
     },
     {
         "gameName": "delta",
         "realName": "Delta",
         "country": "delta",
-        "x": "-72506.8",
+        "x": "-71296.244",
         "y": "76.3678",
-        "z": "-9067.3"
+        "z": "-9143.442"
     },
     {
         "gameName": "deming",
@@ -4850,73 +4536,57 @@ var cities = [
         "gameName": "denver",
         "realName": "Denver",
         "country": "denver",
-        "x": "-38561.4",
+        "x": "-38561.53",
         "y": "138.176",
-        "z": "-5191.34"
+        "z": "-5211.49"
     },
     {
         "gameName": "deridder",
         "realName": "DeRidder",
         "country": "deridder",
-        "x": "13243.3",
+        "x": "13241.99",
         "y": "53.5",
-        "z": "44826.5"
+        "z": "44807.15"
     },
     {
         "gameName": "des_moines",
         "realName": "Des Moines",
         "country": "des_moines",
-        "x": "9082.62",
+        "x": "9583.16",
         "y": "100",
-        "z": "-15338.5"
+        "z": "-14057.54"
     },
     {
         "gameName": "desert_center",
         "realName": "Desert Center",
         "country": "desert_center",
-        "x": "-90026.4",
+        "x": "-90705.197",
         "y": "43.249",
-        "z": "19905.4"
-    },
-    {
-        "gameName": "diablo",
-        "realName": "Diablo",
-        "country": "diablo",
-        "x": "-93493.5",
-        "y": "49.1725",
-        "z": "-67364.4"
+        "z": "19712.106"
     },
     {
         "gameName": "dodge_city",
         "realName": "Dodge City",
         "country": "dodge_city",
-        "x": "-17483.2",
+        "x": "-17490.77",
         "y": "90.8164",
-        "z": "6177.79"
+        "z": "6149.35"
     },
     {
         "gameName": "dubuque",
         "realName": "Dubuque",
         "country": "dubuque",
-        "x": "21512.5",
+        "x": "21513.53",
         "y": "76.7422",
-        "z": "-20596.2"
+        "z": "-20615.3"
     },
     {
         "gameName": "durango",
         "realName": "Durango",
         "country": "durango",
-        "x": "-52062.4",
+        "x": "-53030.64",
         "y": "245.111",
-        "z": "5510.96"
-    },
-    {
-        "gameName": "durango",
-        "realName": "Durango",
-        "country": "farmington",
-        "x": "-52062.4",
-        "y": "245.111",
-        "z": "5510.96"
+        "z": "5879.6"
     },
     {
         "gameName": "durant",
@@ -4936,51 +4606,59 @@ var cities = [
     },
     {
         "gameName": "eagle_pass",
-        "realName": "Eagle Pass/Piedras Negras",
+        "realName": "Eagle Pass",
         "country": "eagle_pass",
-        "x": "-22270.2",
+        "x": "-22098.466",
         "y": "58.2648",
-        "z": "57994.2"
+        "z": "57458.571"
+    },
+    {
+        "gameName": "east_st_louis",
+        "realName": "East St. Louis",
+        "country": "st_louis",
+        "x": "26957.417",
+        "y": "0",
+        "z": "1486.29"
     },
     {
         "gameName": "effingham",
         "realName": "Effingham",
         "country": "effingham",
-        "x": "32095.5",
+        "x": "32025.2",
         "y": "80",
-        "z": "-1750.39"
+        "z": "-1815.15"
+    },
+    {
+        "gameName": "el_centro",
+        "realName": "El Centro",
+        "country": "el_centro",
+        "x": "-91886.91",
+        "y": "20",
+        "z": "24340.13"
     },
     {
         "gameName": "el_dorado",
         "realName": "El Dorado",
         "country": "el_dorado",
-        "x": "16340.6",
+        "x": "16341.59",
         "y": "84.5938",
-        "z": "30834.6"
+        "z": "30813.35"
     },
     {
         "gameName": "el_paso",
-        "realName": "El Paso/Cd. Juárez",
+        "realName": "El Paso",
         "country": "el_paso",
-        "x": "-49615.9",
+        "x": "-49616.38",
         "y": "158.879",
-        "z": "38414.9"
+        "z": "38395.27"
     },
     {
         "gameName": "elko",
         "realName": "Elko",
         "country": "elko",
-        "x": "-81952",
+        "x": "-83038.87",
         "y": "107.351",
-        "z": "-20153"
-    },
-    {
-        "gameName": "elm_creek",
-        "realName": "Elm Creek",
-        "country": "elm_creek",
-        "x": "-15649.8",
-        "y": "63.9518",
-        "z": "-10331.8"
+        "z": "-19628.0"
     },
     {
         "gameName": "elm_creek",
@@ -4994,49 +4672,41 @@ var cities = [
         "gameName": "ely",
         "realName": "Ely",
         "country": "ely",
-        "x": "-81817",
+        "x": "-81816.76",
         "y": "172.629",
-        "z": "-10079.4"
-    },
-    {
-        "gameName": "embarcadero_ca",
-        "realName": "Embarcadero",
-        "country": "san_francisco",
-        "x": "-114385",
-        "y": "21.1194",
-        "z": "-15787.5"
+        "z": "-10100.78"
     },
     {
         "gameName": "emporia",
         "realName": "Emporia",
         "country": "emporia",
-        "x": "-900.115",
+        "x": "-281.69",
         "y": "91.5977",
-        "z": "3993.1"
+        "z": "3930.79"
     },
     {
         "gameName": "enid",
         "realName": "Enid",
         "country": "enid",
-        "x": "-8720.07",
+        "x": "-8719.82",
         "y": "70",
-        "z": "14152.2"
+        "z": "14133.26"
     },
     {
         "gameName": "eugene",
         "realName": "Eugene",
         "country": "eugene",
-        "x": "-108218",
+        "x": "-107309.66",
         "y": "24.3578",
-        "z": "-43727.7"
+        "z": "-45602.09"
     },
     {
         "gameName": "eureka",
         "realName": "Eureka",
         "country": "eureka",
-        "x": "-118391",
+        "x": "-118801.68",
         "y": "90.7422",
-        "z": "-27408.9"
+        "z": "-27677.65"
     },
     {
         "gameName": "eureka_nv",
@@ -5050,97 +4720,105 @@ var cities = [
         "gameName": "evanston",
         "realName": "Evanston",
         "country": "evanston",
-        "x": "-60461",
+        "x": "-61519.59",
         "y": "124.699",
-        "z": "-18638.7"
+        "z": "-18779.19"
+    },
+    {
+        "gameName": "everett",
+        "realName": "Everett",
+        "country": "everett",
+        "x": "-98694.0",
+        "y": "4.3125",
+        "z": "-65622.48"
+    },
+    {
+        "gameName": "fairfield_tx",
+        "realName": "Fairfield",
+        "country": "fairfield_tx",
+        "x": "-822.842",
+        "y": "0",
+        "z": "41015.354"
     },
     {
         "gameName": "faith",
         "realName": "Faith",
         "country": "faith",
-        "x": "-21940.16",
+        "x": "-23884.15",
         "y": "100",
-        "z": "-35025.98"
-    },
-    {
-        "gameName": "fallon",
-        "realName": "Fallon",
-        "country": "reno",
-        "x": "-94981.2",
-        "y": "203.214",
-        "z": "-12840.8"
-    },
-    {
-        "gameName": "fallon_nv",
-        "realName": "Fallon",
-        "country": "reno",
-        "x": "-94089.7",
-        "y": "184.324",
-        "z": "-16853.6"
+        "z": "-34872.253"
     },
     {
         "gameName": "farmington",
         "realName": "Farmington",
         "country": "farmington",
-        "x": "-54704.5",
+        "x": "-54704.7",
         "y": "135",
-        "z": "8813.18"
-    },
-    {
-        "gameName": "farmington",
-        "realName": "Farmington",
-        "country": "durango",
-        "x": "-54704.5",
-        "y": "135",
-        "z": "8813.18"
+        "z": "8792.0"
     },
     {
         "gameName": "fayetteville_ar",
         "realName": "Fayetteville",
         "country": "fayetteville_ar",
-        "x": "9899.16",
+        "x": "9899.98",
         "y": "70.7656",
-        "z": "14301.6"
+        "z": "15681.08"
     },
     {
         "gameName": "flagstaff",
         "realName": "Flagstaff",
         "country": "flagstaff",
-        "x": "-72334.6",
+        "x": "-70671.91",
         "y": "132.778",
-        "z": "16275.2"
+        "z": "14090.89"
     },
     {
         "gameName": "fort_collins",
         "realName": "Fort Collins",
         "country": "fort_collins",
-        "x": "-39016.8",
+        "x": "-39018.37",
         "y": "125.043",
-        "z": "-11147.9"
+        "z": "-11168.04"
     },
     {
         "gameName": "fort_dodge",
         "realName": "Fort Dodge",
         "country": "fort_dodge",
-        "x": "8216",
+        "x": "8215.59",
         "y": "85.4961",
-        "z": "-21030.2"
+        "z": "-21053.23"
+    },
+    {
+        "gameName": "fort_pierre",
+        "realName": "Fort Pierre",
+        "country": "pierre",
+        "x": "-18539.929",
+        "y": "0",
+        "z": "-30506.699"
     },
     {
         "gameName": "fort_smith",
         "realName": "Fort Smith",
         "country": "fort_smith",
-        "x": "8790.19",
+        "x": "8791.15",
         "y": "59.0039",
-        "z": "20151.9"
+        "z": "20131.32"
     },
     {
         "gameName": "fort_stockton",
         "realName": "Fort Stockton",
         "country": "fort_stockton",
-        "x": "-33554.3",
+        "x": "-33655.55",
         "y": "109",
-        "z": "45384.6"
+        "z": "44620.7"
+    },
+    {
+        "gameName": "fort_worth",
+        "realName": "Fort Worth",
+        "country": "fort_worth",
+        "x": "-7467.18",
+        "y": "0",
+        "z": "33952.85"
     },
     {
         "gameName": "freedom",
@@ -5162,129 +4840,105 @@ var cities = [
         "gameName": "fresno",
         "realName": "Fresno",
         "country": "fresno",
-        "x": "-105676",
+        "x": "-105721.27",
         "y": "107.84",
-        "z": "189.91"
+        "z": "162.29"
     },
     {
         "gameName": "g_canyon_vlg",
         "realName": "Grand Canyon Village",
         "country": "g_canyon_vlg",
-        "x": "-73445",
+        "x": "-73397.15",
         "y": "173.035",
-        "z": "10298.5"
+        "z": "9738.92"
     },
     {
         "gameName": "gainesville_tx",
         "realName": "Gainesville",
         "country": "gainesville_tx",
-        "x": "-4900.64",
+        "x": "-5176.554",
         "y": "16.8422",
-        "z": "29395.8"
-    },
-    {
-        "gameName": "gainesville_tx",
-        "realName": "Gainesville",
-        "country": "dallas_fort_worth",
-        "x": "-4900.64",
-        "y": "16.8422",
-        "z": "29395.8"
+        "z": "29401.736"
     },
     {
         "gameName": "gallup",
         "realName": "Gallup",
         "country": "gallup",
-        "x": "-58246.5",
+        "x": "-58106.44",
         "y": "166.41",
-        "z": "15448.3"
+        "z": "15999.91"
     },
     {
         "gameName": "galveston",
         "realName": "Galveston",
-        "country": "houston",
-        "x": "6388.7",
+        "country": "galveston",
+        "x": "6387.29",
         "y": "54.2969",
-        "z": "54871.6"
+        "z": "54847.18"
     },
     {
         "gameName": "garden_city",
         "realName": "Garden City",
         "country": "garden_city",
-        "x": "-21687.2",
+        "x": "-21687.76",
         "y": "86.9297",
-        "z": "5757.88"
-    },
-    {
-        "gameName": "gila_bend",
-        "realName": "Gila Bend",
-        "country": "phoenix",
-        "x": "-77809.4",
-        "y": "50.3354",
-        "z": "27710.3"
+        "z": "5738.65"
     },
     {
         "gameName": "gillette",
         "realName": "Gillette",
         "country": "gillette",
-        "x": "-37555",
+        "x": "-37554.04",
         "y": "126.43",
-        "z": "-31984.8"
+        "z": "-32003.65"
     },
     {
         "gameName": "glasgow",
         "realName": "Glasgow",
         "country": "glasgow",
-        "x": "-40268.7",
+        "x": "-40267.83",
         "y": "150",
-        "z": "-54673.6"
+        "z": "-54694.27"
     },
     {
         "gameName": "glendive",
         "realName": "Glendive",
         "country": "glendive",
-        "x": "-33819.1",
+        "x": "-33818.57",
         "y": "89.2656",
-        "z": "-47322.6"
-    },
-    {
-        "gameName": "glendive",
-        "realName": "Glendive",
-        "country": "glendive",
-        "x": "-33819.1",
-        "y": "89.2656",
-        "z": "-47322.6"
+        "z": "-47343.35"
     },
     {
         "gameName": "glenwood_springs",
         "realName": "Glenwood Springs",
         "country": "glenwood_springs",
-        "x": "-48845.1",
+        "x": "-49833.745",
         "y": "93.5559",
-        "z": "-5649.02"
+        "z": "-5772.888"
     },
     {
         "gameName": "grand_coulee",
         "realName": "Grand Coulee",
         "country": "grand_coulee",
-        "x": "-87441",
+        "x": "-86527.16",
         "y": "68.7023",
-        "z": "-61552.8"
+        "z": "-62694.87"
     },
     {
         "gameName": "grand_island",
         "realName": "Grand Island",
         "country": "grand_island",
-        "x": "-10488.6",
+        "x": "-10489.52",
         "y": "84.8008",
-        "z": "-11728.4"
+        "z": "-12047.83"
     },
     {
         "gameName": "grand_junction_west",
         "realName": "Grand Junction",
         "country": "grand_junction_west",
-        "x": "-55356.3",
+        "x": "-53960.4",
         "y": "78.7566",
-        "z": "-4570.03"
+        "z": "-3577.74"
     },
     {
         "gameName": "grand_lake",
@@ -5298,9 +4952,9 @@ var cities = [
         "gameName": "grangeville",
         "realName": "Grangeville",
         "country": "grangeville",
-        "x": "-77628.2",
+        "x": "-77627.4",
         "y": "106.348",
-        "z": "-48313.5"
+        "z": "-48332.65"
     },
     {
         "gameName": "granite",
@@ -5309,14 +4963,6 @@ var cities = [
         "x": "-16042.5",
         "y": "184.33",
         "z": "22340"
-    },
-    {
-        "gameName": "grasmere",
-        "realName": "Grasmere",
-        "country": "grasmere",
-        "x": "-82539.8",
-        "y": "100",
-        "z": "-28212.22"
     },
     {
         "gameName": "grayville",
@@ -5330,17 +4976,9 @@ var cities = [
         "gameName": "greatfalls",
         "realName": "Great Falls",
         "country": "greatfalls",
-        "x": "-57882.9",
+        "x": "-57883.51",
         "y": "99.2813",
-        "z": "-54597.5"
-    },
-    {
-        "gameName": "greybull",
-        "realName": "Greybull",
-        "country": "cody",
-        "x": "-48448.5",
-        "y": "125.816",
-        "z": "-33764.9"
+        "z": "-54617.19"
     },
     {
         "gameName": "guthrie",
@@ -5354,33 +4992,17 @@ var cities = [
         "gameName": "guymon",
         "realName": "Guymon",
         "country": "guymon",
-        "x": "-24243",
+        "x": "-24243.23",
         "y": "106.262",
-        "z": "12150.3"
-    },
-    {
-        "gameName": "guymon",
-        "realName": "Guymon",
-        "country": "liberal_ks",
-        "x": "-24243",
-        "y": "106.262",
-        "z": "12150.3"
+        "z": "12130.94"
     },
     {
         "gameName": "hamburg_ar",
         "realName": "Hamburg",
         "country": "hamburg_ar",
-        "x": "19855.1",
+        "x": "20038.737",
         "y": "29.9327",
-        "z": "32363.9"
-    },
-    {
-        "gameName": "hamburg_ar",
-        "realName": "Hamburg",
-        "country": "monroe",
-        "x": "19055.1",
-        "y": "29.9327",
-        "z": "33363.9"
+        "z": "31507.201"
     },
     {
         "gameName": "hanksville",
@@ -5402,62 +5024,38 @@ var cities = [
         "gameName": "harrison",
         "realName": "Harrison",
         "country": "harrison",
-        "x": "14616.1",
+        "x": "14617.06",
         "y": "65.9961",
-        "z": "15740.4"
-    },
-    {
-        "gameName": "harrison_khbz",
-        "realName": "Harrison",
-        "country": "harrison_khbz",
-        "x": "13116.1",
-        "y": "65.9961",
-        "z": "13940.4"
+        "z": "15719.22"
     },
     {
         "gameName": "havre",
         "realName": "Havre",
         "country": "havre",
-        "x": "-53179.6",
+        "x": "-51178.74",
         "y": "84.9414",
-        "z": "-57026.8"
+        "z": "-58047.06"
     },
     {
         "gameName": "hays",
         "realName": "Hays",
         "country": "hays",
-        "x": "-14594.3",
+        "x": "-14457.49",
         "y": "81.1016",
-        "z": "1119.61"
-    },
-    {
-        "gameName": "hebron",
-        "realName": "Hebron",
-        "country": "lincoln_ne",
-        "x": "-7040.66",
-        "y": "39.3623",
-        "z": "-7196.19"
-    },
-    {
-        "gameName": "hebron",
-        "realName": "Hebron",
-        "country": "mankato",
-        "x": "-7040.66",
-        "y": "39.3623",
-        "z": "-6596.19"
+        "z": "948.23"
     },
     {
         "gameName": "helena",
         "realName": "Helena",
         "country": "helena",
-        "x": "-61403.9",
+        "x": "-61403.42",
         "y": "122.141",
-        "z": "-49728.7"
+        "z": "-49049.41"
     },
     {
         "gameName": "hillcrest",
         "realName": "Hillcrest",
-        "country": "redding",
+        "country": "hillcrest",
         "x": "-106360",
         "y": "84.146",
         "z": "-26962.8"
@@ -5466,89 +5064,73 @@ var cities = [
         "gameName": "hilt",
         "realName": "Hilt",
         "country": "medford",
-        "x": "-110151",
-        "y": "62.8512",
-        "z": "-30511"
-    },
-    {
-        "gameName": "hobbs",
-        "realName": "Hobbs",
-        "country": "carlsbad_nm",
-        "x": "-33734.9",
-        "y": "64.0195",
-        "z": "33858.8"
+        "x": "-110127.76",
+        "y": "0",
+        "z": "-32421.03"
     },
     {
         "gameName": "hobbs",
         "realName": "Hobbs",
         "country": "hobbs",
-        "x": "-33734.9",
+        "x": "-33734.0",
         "y": "64.0195",
-        "z": "33858.8"
+        "z": "34538.15"
     },
     {
         "gameName": "hot_springs",
         "realName": "Hot Springs",
         "country": "hot_springs",
-        "x": "13276.4",
+        "x": "13252.43",
         "y": "59.0039",
-        "z": "24247.1"
+        "z": "24204.33"
     },
     {
-        "gameName": "hot_springs",
-        "realName": "Hot Springs",
-        "country": "little_rock",
-        "x": "16276.4",
-        "y": "59.0039",
-        "z": "24247.1"
+        "gameName": "houma",
+        "realName": "Houma",
+        "country": "houma",
+        "x": "25581.75",
+        "y": "7.2929688",
+        "z": "52886.88"
     },
     {
         "gameName": "houston",
         "realName": "Houston",
         "country": "houston",
-        "x": "2575.22",
+        "x": "2240.22",
         "y": "59.2617",
-        "z": "52629.5"
+        "z": "51507.77"
     },
     {
         "gameName": "huntsville",
         "realName": "Huntsville",
         "country": "huntsville",
-        "x": "1132.03",
+        "x": "1079.39",
         "y": "70",
-        "z": "45913.7"
+        "z": "45852.04"
     },
     {
         "gameName": "huron",
         "realName": "Huron",
         "country": "fresno",
-        "x": "-108146",
-        "y": "67.2344",
-        "z": "1737.38"
+        "x": "-108184.69",
+        "y": "0",
+        "z": "1689.29"
     },
     {
         "gameName": "huron_sd",
         "realName": "Huron",
         "country": "huron_sd",
-        "x": "-8839.707",
+        "x": "-9016.447",
         "y": "140.0508",
-        "z": "-30853.56"
+        "z": "-30452.064"
     },
     {
         "gameName": "hutchinson",
         "realName": "Hutchinson",
         "country": "hutchinson",
-        "x": "-9413.49",
+        "x": "-9413.65",
         "y": "80",
-        "z": "4985.48"
-    },
-    {
-        "gameName": "hutchinson",
-        "realName": "Hutchinson",
-        "country": "wichita",
-        "x": "-9413.49",
-        "y": "80",
-        "z": "4985.48"
+        "z": "4963.83"
     },
     {
         "gameName": "hyannis",
@@ -5562,49 +5144,57 @@ var cities = [
         "gameName": "idabel",
         "realName": "Idabel",
         "country": "idabel",
-        "x": "5238.44",
+        "x": "5239.66",
         "y": "58",
-        "z": "27563.8"
-    },
-    {
-        "gameName": "idabel",
-        "realName": "Idabel",
-        "country": "paris",
-        "x": "5238.44",
-        "y": "58",
-        "z": "27563.8"
+        "z": "27544.72"
     },
     {
         "gameName": "idaho_falls",
         "realName": "Idaho Falls",
         "country": "idaho_falls",
-        "x": "-65859.8",
+        "x": "-64857.63",
         "y": "82.7051",
-        "z": "-31584.5"
+        "z": "-32600.14"
     },
     {
         "gameName": "indio",
         "realName": "Indio",
         "country": "indio",
-        "x": "-93764.8",
+        "x": "-93488.55",
         "y": "92.0252",
-        "z": "19623.9"
+        "z": "20536.88"
+    },
+    {
+        "gameName": "iowa_city",
+        "realName": "Iowa City",
+        "country": "iowa_city",
+        "x": "18144.05",
+        "y": "0",
+        "z": "-14852.63"
+    },
+    {
+        "gameName": "jackpot",
+        "realName": "Jackpot",
+        "country": "twin_falls",
+        "x": "-77998.63",
+        "y": "0",
+        "z": "-24905.21"
     },
     {
         "gameName": "jackson",
         "realName": "Jackson",
         "country": "jackson",
-        "x": "-58060.3",
+        "x": "-59582.1",
         "y": "158.566",
-        "z": "-31351.6"
+        "z": "-30768.14"
     },
     {
         "gameName": "jefferson_city",
         "realName": "Jefferson City",
         "country": "jefferson_city",
-        "x": "17008.3",
+        "x": "16906.94",
         "y": "77.4219",
-        "z": "2437.67"
+        "z": "2018.23"
     },
     {
         "gameName": "john_day",
@@ -5618,33 +5208,33 @@ var cities = [
         "gameName": "jonesboro",
         "realName": "Jonesboro",
         "country": "jonesboro",
-        "x": "23995.3",
+        "x": "23995.74",
         "y": "53.4023",
-        "z": "16592.9"
+        "z": "16573.67"
     },
     {
         "gameName": "joplin",
         "realName": "Joplin",
         "country": "joplin",
-        "x": "7068.35",
+        "x": "7066.78",
         "y": "62.6992",
-        "z": "11367.4"
+        "z": "11348.86"
     },
     {
         "gameName": "junction",
         "realName": "Junction",
-        "country": "kerrville",
-        "x": "-18677.4",
+        "country": "junction",
+        "x": "-18677.41",
         "y": "109",
-        "z": "48348.2"
+        "z": "48327.97"
     },
     {
         "gameName": "junction_city",
         "realName": "Junction City",
         "country": "junction_city",
-        "x": "-4005.22",
+        "x": "-4052.99",
         "y": "69.2695",
-        "z": "-766.828"
+        "z": "-739.21"
     },
     {
         "gameName": "kadoka",
@@ -5658,9 +5248,9 @@ var cities = [
         "gameName": "kalispell",
         "realName": "Kalispell",
         "country": "kalispell",
-        "x": "-68691.6",
+        "x": "-69692.97",
         "y": "95",
-        "z": "-59999.2"
+        "z": "-60019.21"
     },
     {
         "gameName": "kankakee",
@@ -5674,25 +5264,33 @@ var cities = [
         "gameName": "kansas_city",
         "realName": "Kansas City",
         "country": "kansas_city",
-        "x": "6693.1",
+        "x": "7291.37",
         "y": "85.3633",
-        "z": "-114.828"
+        "z": "-135.54"
+    },
+    {
+        "gameName": "kansas_city_ks",
+        "realName": "Kansas City",
+        "country": "kansas_city",
+        "x": "5930.09",
+        "y": "0",
+        "z": "-987.12"
     },
     {
         "gameName": "kayenta",
         "realName": "Kayenta",
-        "country": "kayenta",
-        "x": "-64177",
-        "y": "145.051",
-        "z": "7337.55"
+        "country": "chinle",
+        "x": "-64340.59",
+        "y": "0",
+        "z": "7615.78"
     },
     {
         "gameName": "kennewick",
         "realName": "Kennewick",
-        "country": "kennewick_pendleton",
-        "x": "-89029.3",
+        "country": "kennewick",
+        "x": "-89747.47",
         "y": "68.645",
-        "z": "-53557.5"
+        "z": "-52615.18"
     },
     {
         "gameName": "kerrville",
@@ -5706,41 +5304,41 @@ var cities = [
         "gameName": "ketchum",
         "realName": "Ketchum",
         "country": "ketchum",
-        "x": "-73985.5",
+        "x": "-73985.47",
         "y": "177.754",
-        "z": "-34851.1"
+        "z": "-34870.29"
+    },
+    {
+        "gameName": "killeen",
+        "realName": "Killeen",
+        "country": "killeen",
+        "x": "-7919.877",
+        "y": "0",
+        "z": "44491.861"
     },
     {
         "gameName": "kingman",
         "realName": "Kingman",
         "country": "kingman",
-        "x": "-80255.8",
-        "y": "65.603",
-        "z": "13606.3"
-    },
-    {
-        "gameName": "kingman_lake_havasu_city",
-        "realName": "Kingman/Lake Havasu City",
-        "country": "kingman_lake_havasu_city",
-        "x": "-82338",
-        "y": "115.055",
-        "z": "16890.4"
+        "x": "-82341.14",
+        "y": "111.33984",
+        "z": "13452.52"
     },
     {
         "gameName": "kirksville",
         "realName": "Kirksville",
         "country": "kirksville",
-        "x": "14876.6",
+        "x": "14876.75",
         "y": "140.91",
-        "z": "-6523.64"
+        "z": "-7043.03"
     },
     {
         "gameName": "klamath_f",
         "realName": "Klamath Falls",
         "country": "klamath_f",
-        "x": "-104728",
+        "x": "-105858.01",
         "y": "165.972",
-        "z": "-34541.4"
+        "z": "-33799.91"
     },
     {
         "gameName": "koosharem",
@@ -5762,209 +5360,169 @@ var cities = [
         "gameName": "lafayette_la",
         "realName": "Lafayette",
         "country": "lafayette_la",
-        "x": "19825",
+        "x": "18826.15",
         "y": "56.293",
-        "z": "48891.2"
+        "z": "48871.1"
     },
     {
         "gameName": "lake_charles",
         "realName": "Lake Charles",
         "country": "lake_charles",
-        "x": "13295.4",
+        "x": "14222.45",
         "y": "49.8151",
-        "z": "48848.5"
+        "z": "48475.09"
     },
     {
         "gameName": "lake_havasu_city",
         "realName": "Lake Havasu City",
         "country": "lake_havasu_city",
-        "x": "-82338",
+        "x": "-82343.6",
         "y": "115.055",
-        "z": "18290.4"
-    },
-    {
-        "gameName": "lake_havasu_city",
-        "realName": "Lake Havasu City",
-        "country": "kingman_lake_havasu_city",
-        "x": "-82338",
-        "y": "115.055",
-        "z": "18290.4"
+        "z": "18264.47"
     },
     {
         "gameName": "lakeview",
         "realName": "Lakeview",
         "country": "lakeview",
-        "x": "-100861",
+        "x": "-100530.05",
         "y": "110.329",
-        "z": "-30060.6"
+        "z": "-31410.7"
     },
     {
         "gameName": "lamar",
         "realName": "Lamar",
         "country": "lamar",
-        "x": "-29205.3",
+        "x": "-29205.48",
         "y": "178.398",
-        "z": "3966.89"
+        "z": "3948.24"
     },
     {
-        "gameName": "langtry",
-        "realName": "Langtry",
-        "country": "langtry",
-        "x": "-29560.3",
-        "y": "38.7682",
-        "z": "51154.9"
+        "gameName": "lancaster_ca",
+        "realName": "Lancaster",
+        "country": "lancaster_ca",
+        "x": "-101902.571",
+        "y": "0",
+        "z": "11743.433"
     },
     {
         "gameName": "laramie",
         "realName": "Laramie",
         "country": "laramie",
-        "x": "-41711.4",
+        "x": "-41710.48",
         "y": "162.801",
-        "z": "-17557"
+        "z": "-17575.8"
     },
     {
         "gameName": "laredo",
         "realName": "Laredo",
         "country": "laredo",
-        "x": "-18130.7",
-        "y": "84.3398",
-        "z": "64101.5"
+        "x": "-17885.7",
+        "y": "84.33984",
+        "z": "65546.73"
     },
     {
         "gameName": "las_cruces",
         "realName": "Las Cruces",
         "country": "las_cruces",
-        "x": "-51219.6",
+        "x": "-51596.44",
         "y": "100.943",
-        "z": "33813.9"
-    },
-    {
-        "gameName": "las_cruces",
-        "realName": "Las Cruces",
-        "country": "el_paso",
-        "x": "-51219.6",
-        "y": "100.943",
-        "z": "33813.9"
-    },
-    {
-        "gameName": "las_cruces_south",
-        "realName": "Las Cruces",
-        "country": "las_cruces",
-        "x": "-52376.3",
-        "y": "71.3732",
-        "z": "35211.9"
-    },
-    {
-        "gameName": "las_cruces_south_2",
-        "realName": "Las Cruces",
-        "country": "las_cruces",
-        "x": "-50763",
-        "y": "71.9653",
-        "z": "35806.7"
-    },
-    {
-        "gameName": "las_cruces_west",
-        "realName": "Las Cruces",
-        "country": "las_cruces",
-        "x": "-53910.3",
-        "y": "67.372",
-        "z": "34933.2"
+        "z": "34654.8"
     },
     {
         "gameName": "las_vegas",
         "realName": "Las Vegas",
         "country": "las_vegas",
-        "x": "-85816.2",
-        "y": "76.7917",
-        "z": "5816.68"
+        "x": "-84780.21",
+        "y": "39.460938",
+        "z": "6492.23"
+    },
+    {
+        "gameName": "laurel",
+        "realName": "Laurel",
+        "country": "billings",
+        "x": "-50371.65",
+        "y": "0",
+        "z": "-41001.56"
     },
     {
         "gameName": "lawton",
         "realName": "Lawton",
         "country": "lawton",
-        "x": "-11049.4",
+        "x": "-11811.9",
         "y": "93.4001",
-        "z": "23392.7"
+        "z": "23709.47"
     },
     {
         "gameName": "leevining",
         "realName": "Lee Vining",
         "country": "leevining",
-        "x": "-100992",
+        "x": "-101358.773",
         "y": "362.955",
-        "z": "-7469.51"
+        "z": "-7274.041"
     },
     {
         "gameName": "lewiston",
         "realName": "Lewiston",
         "country": "lewiston",
-        "x": "-80795.7",
+        "x": "-80795.98",
         "y": "62.4727",
-        "z": "-51559.7"
+        "z": "-51580.75"
     },
     {
         "gameName": "lewistown",
         "realName": "Lewistown",
         "country": "lewistown",
-        "x": "-51777.8",
+        "x": "-51776.81",
         "y": "110",
-        "z": "-49878.1"
-    },
-    {
-        "gameName": "lincoln_mt",
-        "realName": "Lincoln",
-        "country": "lincoln_mt",
-        "x": "-64169.8",
-        "y": "53.5895",
-        "z": "-53153.1"
+        "z": "-49897.5"
     },
     {
         "gameName": "lincoln_ne",
         "realName": "Lincoln",
         "country": "lincoln_ne",
-        "x": "-3768.03",
+        "x": "-3754.05",
         "y": "60.9922",
-        "z": "-10183.7"
+        "z": "-10216.14"
     },
     {
         "gameName": "little_rock",
         "realName": "Little Rock",
         "country": "little_rock",
-        "x": "18708.1",
+        "x": "18709.44",
         "y": "59.0039",
-        "z": "22284.6"
+        "z": "22265.78"
     },
     {
         "gameName": "logan",
         "realName": "Logan",
         "country": "logan",
-        "x": "-67620.3",
+        "x": "-65798.99",
         "y": "98.4575",
-        "z": "-23411.3"
+        "z": "-21544.95"
     },
     {
         "gameName": "longview",
         "realName": "Longview",
         "country": "longview",
-        "x": "-103165",
+        "x": "-104162.36",
         "y": "30.18",
-        "z": "-57231.5"
+        "z": "-56745.95"
     },
     {
-        "gameName": "longview",
+        "gameName": "longview_tx",
         "realName": "Longview",
-        "country": "portland",
-        "x": "-103165",
-        "y": "30.18",
-        "z": "-57231.5"
+        "country": "longview_tx",
+        "x": "5414.29",
+        "y": "9",
+        "z": "35065.28"
     },
     {
         "gameName": "los_angeles",
         "realName": "Los Angeles",
         "country": "los_angeles",
-        "x": "-103281",
+        "x": "-102300.67",
         "y": "64.3862",
-        "z": "16218.6"
+        "z": "16269.23"
     },
     {
         "gameName": "ltahoe",
@@ -5975,44 +5533,28 @@ var cities = [
         "z": "-10812.2"
     },
     {
-        "gameName": "ltahoe",
-        "realName": "South Lake Tahoe",
-        "country": "reno",
-        "x": "-105692",
-        "y": "695.078",
-        "z": "-10812.2"
-    },
-    {
         "gameName": "lubbock",
         "realName": "Lubbock",
         "country": "lubbock",
-        "x": "-27321",
+        "x": "-27322.14",
         "y": "98.7305",
-        "z": "30001.9"
+        "z": "29982.58"
     },
     {
         "gameName": "ludlow",
         "realName": "Ludlow",
         "country": "ludlow",
-        "x": "-90423.7",
+        "x": "-93143.143",
         "y": "122.505",
-        "z": "14670.1"
-    },
-    {
-        "gameName": "ludlow_west",
-        "realName": "Ludlow",
-        "country": "ludlow",
-        "x": "-92712.4",
-        "y": "122.505",
-        "z": "13970.1"
+        "z": "14223.818"
     },
     {
         "gameName": "lufkin",
         "realName": "Lufkin",
         "country": "lufkin",
-        "x": "5703.92",
+        "x": "5703.12",
         "y": "101.668",
-        "z": "42729.5"
+        "z": "42707.79"
     },
     {
         "gameName": "macomb",
@@ -6034,9 +5576,9 @@ var cities = [
         "gameName": "malta_mt",
         "realName": "Malta",
         "country": "malta_mt",
-        "x": "-46872.8",
+        "x": "-44555.965",
         "y": "218.148",
-        "z": "-55913.4"
+        "z": "-56068.969"
     },
     {
         "gameName": "mankato",
@@ -6050,17 +5592,9 @@ var cities = [
         "gameName": "marathon_tx",
         "realName": "Marathon",
         "country": "marathon_tx",
-        "x": "-34935.6",
+        "x": "-34725.176",
         "y": "66.518",
-        "z": "50479.4"
-    },
-    {
-        "gameName": "marfa",
-        "realName": "Marfa",
-        "country": "van_horn",
-        "x": "-38922.9",
-        "y": "53.9985",
-        "z": "47888.4"
+        "z": "48484.165"
     },
     {
         "gameName": "marfa",
@@ -6074,49 +5608,49 @@ var cities = [
         "gameName": "marion",
         "realName": "Marion",
         "country": "marion",
-        "x": "31004",
+        "x": "31303.57",
         "y": "61.4141",
-        "z": "6872.07"
+        "z": "5850.55"
     },
     {
         "gameName": "marysville",
         "realName": "Marysville",
         "country": "marysville",
-        "x": "-2604.68",
+        "x": "-2757.8",
         "y": "95.457",
-        "z": "-4706.35"
+        "z": "-4571.86"
     },
     {
         "gameName": "maryville",
         "realName": "Maryville",
         "country": "maryville",
-        "x": "5488.47",
+        "x": "5304.43",
         "y": "80.6976",
-        "z": "-8524.48"
+        "z": "-7535.11"
     },
     {
         "gameName": "mason_city",
         "realName": "Mason City",
         "country": "mason_city",
-        "x": "11989.4",
+        "x": "11988.48",
         "y": "88.0938",
-        "z": "-23640"
+        "z": "-23659.56"
     },
     {
         "gameName": "mcalester",
         "realName": "McAlester",
         "country": "mcalester",
-        "x": "1094.81",
+        "x": "1016.86",
         "y": "60.9961",
-        "z": "22901.7"
+        "z": "22819.8"
     },
     {
-        "gameName": "mcallen_brownsville",
-        "realName": "Rio Grande Valley",
-        "country": "mcallen_brownsville",
-        "x": "-10372.3",
-        "y": "52",
-        "z": "74038.6"
+        "gameName": "mcallen",
+        "realName": "McAllen",
+        "country": "mcallen",
+        "x": "-12653.97",
+        "y": "0",
+        "z": "71612.47"
     },
     {
         "gameName": "mccall",
@@ -6127,36 +5661,36 @@ var cities = [
         "z": "-42465"
     },
     {
-        "gameName": "mccamey",
-        "realName": "McCamey",
-        "country": "mccamey",
-        "x": "-29335.4",
-        "y": "43.034",
-        "z": "43554.9"
-    },
-    {
         "gameName": "mccook",
         "realName": "McCook",
         "country": "mccook",
-        "x": "-19839.3",
+        "x": "-19854.06",
         "y": "97.0664",
-        "z": "-7176.68"
+        "z": "-7216.79"
     },
     {
         "gameName": "mcdermitt",
         "realName": "McDermitt",
         "country": "mcdermitt",
-        "x": "-89641.8",
+        "x": "-88967.917",
         "y": "74.6754",
-        "z": "-28539.1"
+        "z": "-27362.281"
     },
     {
         "gameName": "medford",
         "realName": "Medford",
         "country": "medford",
-        "x": "-110683",
-        "y": "91.8906",
-        "z": "-35739.2"
+        "x": "-110682.93",
+        "y": "41.890625",
+        "z": "-35758.53"
+    },
+    {
+        "gameName": "merced",
+        "realName": "Merced",
+        "country": "merced",
+        "x": "-107403.697",
+        "y": "0",
+        "z": "-3387.558"
     },
     {
         "gameName": "midland_odessa",
@@ -6170,57 +5704,65 @@ var cities = [
         "gameName": "milescity",
         "realName": "Miles City",
         "country": "milescity",
-        "x": "-38197.5",
+        "x": "-38196.97",
         "y": "78.9609",
-        "z": "-45381.5"
+        "z": "-45400.24"
     },
     {
         "gameName": "missoula",
         "realName": "Missoula",
         "country": "missoula",
-        "x": "-69914.2",
+        "x": "-69913.02",
         "y": "109",
-        "z": "-51575.5"
+        "z": "-52596.63"
     },
     {
         "gameName": "mitchell",
         "realName": "Mitchell",
         "country": "mitchell",
-        "x": "-8050.59",
+        "x": "-8050.64",
         "y": "69",
-        "z": "-27001.5"
+        "z": "-27024.27"
     },
     {
         "gameName": "moab",
         "realName": "Moab",
         "country": "moab",
-        "x": "-59408.7",
+        "x": "-58841.78",
         "y": "172.866",
-        "z": "-1841.51"
+        "z": "-2456.0"
     },
     {
         "gameName": "mobridge",
         "realName": "Mobridge",
         "country": "mobridge",
-        "x": "-17310.5",
+        "x": "-17310.88",
         "y": "85",
-        "z": "-37850.9"
+        "z": "-37872.01"
     },
     {
         "gameName": "modesto",
         "realName": "Modesto",
         "country": "modesto",
-        "x": "-108318",
+        "x": "-108593.13",
         "y": "43.0492",
-        "z": "-5370.46"
+        "z": "-5897.21"
     },
     {
         "gameName": "mojave",
         "realName": "Mojave",
         "country": "mojave",
-        "x": "-101533",
+        "x": "-101590.91",
         "y": "56.8314",
-        "z": "10744.1"
+        "z": "10655.26"
+    },
+    {
+        "gameName": "moline",
+        "realName": "Moline",
+        "country": "davenport",
+        "x": "23744.255",
+        "y": "0",
+        "z": "-15300.096"
     },
     {
         "gameName": "monmouth",
@@ -6234,25 +5776,17 @@ var cities = [
         "gameName": "monroe",
         "realName": "Monroe",
         "country": "monroe",
-        "x": "18851.6",
+        "x": "18850.7",
         "y": "51",
-        "z": "35732.5"
+        "z": "35712.45"
     },
     {
         "gameName": "monterey",
         "realName": "Monterey",
         "country": "monterey",
-        "x": "-115647",
+        "x": "-114916.7",
         "y": "46.7752",
-        "z": "-1109.71"
-    },
-    {
-        "gameName": "monticello",
-        "realName": "Monticello",
-        "country": "monticello",
-        "x": "-58701.8",
-        "y": "128.301",
-        "z": "1743"
+        "z": "-987.895"
     },
     {
         "gameName": "monticello",
@@ -6266,25 +5800,25 @@ var cities = [
         "gameName": "montpelier",
         "realName": "Montpelier",
         "country": "montpelier",
-        "x": "-62548.9",
+        "x": "-62811.102",
         "y": "170.788",
-        "z": "-23269.8"
+        "z": "-24143.25"
     },
     {
         "gameName": "montrose",
         "realName": "Montrose",
         "country": "montrose",
-        "x": "-52039",
+        "x": "-52037.97",
         "y": "106.70703",
-        "z": "-683.59375"
+        "z": "-683.42"
     },
     {
         "gameName": "mount_vernon",
         "realName": "Mount Vernon",
         "country": "mount_vernon",
-        "x": "31967.2",
+        "x": "31621.248",
         "y": "55.4258",
-        "z": "2575.88"
+        "z": "2492.818"
     },
     {
         "gameName": "mountain_home",
@@ -6295,36 +5829,28 @@ var cities = [
         "z": "14618.9"
     },
     {
-        "gameName": "natchitoches",
-        "realName": "Natchitoches",
-        "country": "natchitoches",
-        "x": "15110.3",
-        "y": "55.5",
-        "z": "40093.5"
+        "gameName": "nampa",
+        "realName": "Nampa",
+        "country": "nampa",
+        "x": "-83370.97",
+        "y": "41.10547",
+        "z": "-35261.23"
     },
     {
         "gameName": "natchitoches",
         "realName": "Natchitoches",
-        "country": "alexandria_q93",
-        "x": "15110.3",
+        "country": "natchitoches",
+        "x": "15109.45",
         "y": "55.5",
-        "z": "40093.5"
+        "z": "40073.99"
     },
     {
         "gameName": "needles",
         "realName": "Needles",
         "country": "needles",
-        "x": "-85257.7",
+        "x": "-85727.396",
         "y": "34.4319",
-        "z": "14889.6"
-    },
-    {
-        "gameName": "needles",
-        "realName": "Needles",
-        "country": "kingman_lake_havasu_city",
-        "x": "-85257.7",
-        "y": "34.4319",
-        "z": "14889.6"
+        "z": "14324.186"
     },
     {
         "gameName": "neodesha",
@@ -6338,89 +5864,97 @@ var cities = [
         "gameName": "new_orleans",
         "realName": "New Orleans",
         "country": "new_orleans",
-        "x": "29415.8",
+        "x": "29982.09",
         "y": "56.293",
-        "z": "50645.9"
+        "z": "49114.05"
     },
     {
         "gameName": "newport",
         "realName": "Newport",
         "country": "newport",
-        "x": "-112428",
+        "x": "-111084.47",
         "y": "70.2531",
-        "z": "-49031.1"
+        "z": "-48697.64"
+    },
+    {
+        "gameName": "nogales",
+        "realName": "Nogales",
+        "country": "tucson",
+        "x": "-72017.48",
+        "y": "0",
+        "z": "36905.56"
     },
     {
         "gameName": "norfolk_ne",
         "realName": "Norfolk",
         "country": "norfolk_ne",
-        "x": "-6215.09",
+        "x": "-6214.15",
         "y": "84.8008",
-        "z": "-17418.2"
+        "z": "-17437.64"
     },
     {
         "gameName": "north_platte",
         "realName": "North Platte",
         "country": "north_platte",
-        "x": "-20265.6",
+        "x": "-20285.96",
         "y": "79.8008",
-        "z": "-12950.8"
+        "z": "-12973.62"
     },
     {
-        "gameName": "oberlin_la",
-        "realName": "Oberlin",
-        "country": "lafayette_la",
-        "x": "15993",
-        "y": "10.3678",
-        "z": "46324.7"
+        "gameName": "oakland",
+        "realName": "Oakland",
+        "country": "san_francisco",
+        "x": "-112919.99",
+        "y": "0",
+        "z": "-8454.85"
     },
     {
         "gameName": "odessa",
         "realName": "Odessa",
-        "country": "midland_odessa",
-        "x": "-31048.6",
+        "country": "odessa",
+        "x": "-30038.91",
         "y": "53.2095",
-        "z": "39292.8"
+        "z": "39609.52"
+    },
+    {
+        "gameName": "ogden",
+        "realName": "Ogden",
+        "country": "salt_lake",
+        "x": "-66781.13",
+        "y": "0",
+        "z": "-19437.52"
     },
     {
         "gameName": "oklahoma_city",
         "realName": "Oklahoma City",
         "country": "oklahoma_city",
-        "x": "-7446.37",
+        "x": "-6700.7",
         "y": "61.5677",
-        "z": "18443.3"
+        "z": "19175.65"
     },
     {
         "gameName": "olympia",
         "realName": "Olympia",
         "country": "olympia",
-        "x": "-103161",
+        "x": "-102416.6",
         "y": "49.8525",
-        "z": "-61813"
-    },
-    {
-        "gameName": "olympia",
-        "realName": "Olympia",
-        "country": "seattle",
-        "x": "-103161",
-        "y": "49.8525",
-        "z": "-61813"
+        "z": "-60846.8"
     },
     {
         "gameName": "omaha",
         "realName": "Omaha",
         "country": "omaha",
-        "x": "382.242",
+        "x": "-281.01",
         "y": "75",
-        "z": "-12617.8"
+        "z": "-13538.86"
     },
     {
         "gameName": "omak",
         "realName": "Omak",
         "country": "omak",
-        "x": "-89594.8",
+        "x": "-88228.5",
         "y": "49.3279",
-        "z": "-64462"
+        "z": "-64712.19"
     },
     {
         "gameName": "oneill",
@@ -6431,12 +5965,28 @@ var cities = [
         "z": "-19863.6"
     },
     {
+        "gameName": "ontario",
+        "realName": "Ontario",
+        "country": "boise",
+        "x": "-84389.69",
+        "y": "0",
+        "z": "-38358.17"
+    },
+    {
+        "gameName": "oroville_wa",
+        "realName": "Oroville",
+        "country": "oroville_wa",
+        "x": "-87008.395",
+        "y": "0",
+        "z": "-67411.014"
+    },
+    {
         "gameName": "osage_beach",
         "realName": "Osage Beach",
         "country": "osage_beach",
-        "x": "15169.5",
+        "x": "15154.846",
         "y": "57.8204",
-        "z": "3829.92"
+        "z": "5272.628"
     },
     {
         "gameName": "oskaloosa",
@@ -6450,25 +6000,17 @@ var cities = [
         "gameName": "ottumwa",
         "realName": "Ottumwa",
         "country": "ottumwa",
-        "x": "15641",
+        "x": "15528.75",
         "y": "69",
-        "z": "-11374"
-    },
-    {
-        "gameName": "ouray",
-        "realName": "Ouray",
-        "country": "ouray",
-        "x": "-51932",
-        "y": "100.221",
-        "z": "1738.21"
+        "z": "-11393.28"
     },
     {
         "gameName": "oxnard",
         "realName": "Oxnard",
         "country": "oxnard",
-        "x": "-108859",
+        "x": "-106742.73",
         "y": "31.3819",
-        "z": "12807.6"
+        "z": "13378.63"
     },
     {
         "gameName": "ozona",
@@ -6482,25 +6024,41 @@ var cities = [
         "gameName": "page",
         "realName": "Page",
         "country": "page",
-        "x": "-69181.3",
+        "x": "-69351.49",
         "y": "124.344",
-        "z": "5521.9"
+        "z": "5304.98"
     },
     {
         "gameName": "palacios",
         "realName": "Palacios",
         "country": "palacios",
-        "x": "-511.372",
+        "x": "-552.707",
         "y": "38.5048",
-        "z": "58588.3"
+        "z": "58151.369"
+    },
+    {
+        "gameName": "palestine",
+        "realName": "Palestine",
+        "country": "palestine",
+        "x": "1703.175",
+        "y": "0",
+        "z": "40802.929"
     },
     {
         "gameName": "palm_springs",
         "realName": "Palm Springs",
-        "country": "indio",
+        "country": "palm_springs",
         "x": "-96082.8",
         "y": "4.40258",
         "z": "17375.5"
+    },
+    {
+        "gameName": "pampa",
+        "realName": "Pampa",
+        "country": "pampa",
+        "x": "-22769.233",
+        "y": "0",
+        "z": "18781.537"
     },
     {
         "gameName": "paris",
@@ -6514,105 +6072,121 @@ var cities = [
         "gameName": "pecos",
         "realName": "Pecos",
         "country": "pecos",
-        "x": "-34816.8",
+        "x": "-35890.044",
         "y": "22.7822",
-        "z": "40362.8"
+        "z": "41107.955"
     },
     {
         "gameName": "pendleton",
         "realName": "Pendleton",
-        "country": "kennewick_pendleton",
-        "x": "-90510.3",
+        "country": "pendleton",
+        "x": "-90062.47",
         "y": "100.761",
-        "z": "-47812.9"
+        "z": "-49298.04"
     },
     {
         "gameName": "peoria",
         "realName": "Peoria",
         "country": "peoria",
-        "x": "26569.4",
+        "x": "26562.46",
         "y": "49",
-        "z": "-11051.6"
+        "z": "-11277.75"
+    },
+    {
+        "gameName": "perryton",
+        "realName": "Perryton",
+        "country": "perryton",
+        "x": "-21751.045",
+        "y": "0",
+        "z": "14076.087"
     },
     {
         "gameName": "phillipsburg",
         "realName": "Phillipsburg",
         "country": "phillipsburg",
-        "x": "-14624.9",
+        "x": "-14701.74",
         "y": "77.6016",
-        "z": "-4813.45"
+        "z": "-4756.69"
     },
     {
         "gameName": "phoenix",
         "realName": "Phoenix",
         "country": "phoenix",
-        "x": "-75196.4",
+        "x": "-76543.75",
         "y": "32.0577",
-        "z": "24257.7"
+        "z": "24427.58"
     },
     {
         "gameName": "pierre",
         "realName": "Pierre",
         "country": "pierre",
-        "x": "-17213.7",
+        "x": "-17163.12",
         "y": "74.5",
-        "z": "-30715.7"
+        "z": "-30924.14"
     },
     {
         "gameName": "pine_bluff",
         "realName": "Pine Bluff",
-        "country": "little_rock",
-        "x": "20436.1",
+        "country": "pine_bluff",
+        "x": "20437.13",
         "y": "59",
-        "z": "26065.1"
+        "z": "26044.73"
     },
     {
         "gameName": "pioche",
         "realName": "Pioche",
         "country": "pioche",
-        "x": "-80956.8",
+        "x": "-80958.42",
         "y": "177.867",
-        "z": "-4638.39"
+        "z": "-4657.93"
     },
     {
         "gameName": "pittsburg",
         "realName": "Pittsburg",
         "country": "pittsburg",
-        "x": "5682.23",
+        "x": "5683.6",
         "y": "67.9766",
-        "z": "8593.65"
+        "z": "8573.79"
     },
     {
         "gameName": "pocatello",
         "realName": "Pocatello",
-        "country": "idaho_falls",
-        "x": "-68356.2",
+        "country": "pocatello",
+        "x": "-67983.74",
         "y": "81.6259",
-        "z": "-27970.9"
+        "z": "-28435.99"
     },
     {
         "gameName": "poplar_bluff",
         "realName": "Poplar Bluff",
         "country": "poplar_bluff",
-        "x": "25327",
+        "x": "25241.39",
         "y": "70",
-        "z": "12544.5"
+        "z": "12384.01"
     },
     {
         "gameName": "port_angeles",
         "realName": "Port Angeles",
         "country": "port_angeles",
-        "x": "-104688",
+        "x": "-103440.04",
         "y": "52.6207",
-        "z": "-67597.6"
+        "z": "-66950.82"
+    },
+    {
+        "gameName": "port_fourchon",
+        "realName": "Port Fourchon",
+        "country": "houma",
+        "x": "28359.07",
+        "y": "0",
+        "z": "54353.39"
     },
     {
         "gameName": "portland",
         "realName": "Portland",
         "country": "portland",
-        "x": "-104350",
+        "x": "-105023.45",
         "y": "96.7465",
-        "z": "-51491.9"
+        "z": "-52251.95"
     },
     {
         "gameName": "postville",
@@ -6631,188 +6205,100 @@ var cities = [
         "z": "18355.9"
     },
     {
-        "gameName": "prescott",
-        "realName": "Prescott",
-        "country": "prescott_flagstaff",
-        "x": "-76411.6",
-        "y": "71.5352",
-        "z": "18355.9"
-    },
-    {
-        "gameName": "prescott",
-        "realName": "Prescott",
-        "country": "prescott_phoenix",
-        "x": "-76411.6",
-        "y": "71.5352",
-        "z": "18355.9"
-    },
-    {
-        "gameName": "prescott_ar",
-        "realName": "Prescott",
-        "country": "hot_springs",
-        "x": "13246.9",
-        "y": "28.3963",
-        "z": "27396"
-    },
-    {
-        "gameName": "prescott_ar",
-        "realName": "Prescott",
-        "country": "little_rock",
-        "x": "13946.9",
-        "y": "28.3963",
-        "z": "26896"
-    },
-    {
-        "gameName": "prescott_flagstaff",
-        "realName": "North Arizona",
-        "country": "prescott_flagstaff",
-        "x": "-74411.6",
-        "y": "71.5352",
-        "z": "18255.9"
-    },
-    {
-        "gameName": "prescott_phoenix",
-        "realName": "Phoenix",
-        "country": "prescott_phoenix",
-        "x": "-75411.6",
-        "y": "71.5352",
-        "z": "20355.9"
-    },
-    {
-        "gameName": "presidio",
-        "realName": "Presidio",
-        "country": "ojinaga",
-        "x": "-39989.5",
-        "y": "38.5195",
-        "z": "51575.1"
-    },
-    {
         "gameName": "price",
         "realName": "Price",
         "country": "price",
-        "x": "-62580.7",
+        "x": "-62581.34",
         "y": "124.434",
-        "z": "-9222.07"
+        "z": "-9242.83"
     },
     {
-        "gameName": "princeton",
-        "realName": "Princeton",
-        "country": "bethany",
-        "x": "12466.2",
-        "y": "16.5166",
-        "z": "-8722.28"
+        "gameName": "primm",
+        "realName": "Primm",
+        "country": "las_vegas",
+        "x": "-87411.77",
+        "y": "0",
+        "z": "9394.94"
     },
     {
         "gameName": "provo",
         "realName": "Provo",
         "country": "provo",
-        "x": "-66418.484",
+        "x": "-66417.95",
         "y": "66",
-        "z": "-13084.6875"
+        "z": "-13085.78"
     },
     {
         "gameName": "pueblo",
         "realName": "Pueblo",
         "country": "pueblo",
-        "x": "-38860.035",
+        "x": "-38859.31",
         "y": "90.31641",
-        "z": "2018.8438"
+        "z": "2019.31"
     },
     {
         "gameName": "quartzsite",
         "realName": "Quartzsite",
         "country": "quartzsite",
-        "x": "-82901.3",
+        "x": "-83412.072",
         "y": "55.9787",
-        "z": "22467.1"
-    },
-    {
-        "gameName": "quemado",
-        "realName": "Quemado",
-        "country": "quemado",
-        "x": "-57853",
-        "y": "107.368",
-        "z": "22342.4"
+        "z": "22317.168"
     },
     {
         "gameName": "quincy_il",
         "realName": "Quincy",
         "country": "quincy_il",
-        "x": "20943.6",
+        "x": "20942.59",
         "y": "24.2412",
-        "z": "-6489.52"
-    },
-    {
-        "gameName": "rachel",
-        "realName": "Rachel",
-        "country": "rachel",
-        "x": "-87034.5",
-        "y": "83.1648",
-        "z": "-1783.4"
+        "z": "-6508.57"
     },
     {
         "gameName": "rangely",
         "realName": "Rangely",
         "country": "rangely",
-        "x": "-54094.8",
+        "x": "-54394.08",
         "y": "137.723",
-        "z": "-9396.7"
+        "z": "-10217.55"
     },
     {
         "gameName": "rapid_city",
         "realName": "Rapid City",
         "country": "rapid_city",
-        "x": "-28458.2",
+        "x": "-28458.45",
         "y": "85",
-        "z": "-30673"
+        "z": "-29394.05"
     },
     {
         "gameName": "raton",
         "realName": "Raton",
         "country": "raton",
-        "x": "-38146.3",
+        "x": "-38102.6",
         "y": "154.02",
-        "z": "10209.8"
+        "z": "10170.75"
     },
     {
         "gameName": "rawlins",
         "realName": "Rawlins",
         "country": "rawlins",
-        "x": "-47429.8",
+        "x": "-47431.3",
         "y": "156.344",
-        "z": "-20265"
-    },
-    {
-        "gameName": "redbluff",
-        "realName": "Red Bluff",
-        "country": "redding",
-        "x": "-112992",
-        "y": "153.224",
-        "z": "-20492.6"
+        "z": "-20285.31"
     },
     {
         "gameName": "redding",
         "realName": "Redding",
         "country": "redding",
-        "x": "-110950",
+        "x": "-111239.39",
         "y": "46.3998",
-        "z": "-24872.1"
-    },
-    {
-        "gameName": "redding",
-        "realName": "Redding",
-        "country": "redbluff",
-        "x": "-110950",
-        "y": "46.3998",
-        "z": "-24872.1"
+        "z": "-26418.46"
     },
     {
         "gameName": "reno",
         "realName": "Reno",
         "country": "reno",
-        "x": "-99918.2",
+        "x": "-102744.42",
         "y": "191.806",
-        "z": "-18717.4"
+        "z": "-16317.96"
     },
     {
         "gameName": "republic",
@@ -6842,49 +6328,41 @@ var cities = [
         "gameName": "riverton",
         "realName": "Riverton",
         "country": "riverton",
-        "x": "-50587.1",
+        "x": "-50585.82",
         "y": "187.723",
-        "z": "-27268.7"
+        "z": "-27289.91"
     },
     {
         "gameName": "rock_springs",
         "realName": "Rock Springs",
         "country": "rock_springs",
-        "x": "-53904.7",
+        "x": "-53905.11",
         "y": "152.172",
-        "z": "-18853.2"
+        "z": "-18874.43"
     },
     {
         "gameName": "rockford",
         "realName": "Rockford",
         "country": "rockford",
-        "x": "27777.1",
+        "x": "27775.01",
         "y": "70",
-        "z": "-20146.1"
+        "z": "-20167.0"
     },
     {
         "gameName": "rolla",
         "realName": "Rolla",
         "country": "rolla",
-        "x": "19098",
+        "x": "19097.5",
         "y": "66.9141",
-        "z": "5746.81"
-    },
-    {
-        "gameName": "roswell",
-        "realName": "Roswell",
-        "country": "carlsbad_nm",
-        "x": "-39713.4",
-        "y": "106.012",
-        "z": "29859.5"
+        "z": "5726.09"
     },
     {
         "gameName": "roswell",
         "realName": "Roswell",
         "country": "roswell",
-        "x": "-39713.4",
+        "x": "-39713.41",
         "y": "106.012",
-        "z": "29859.5"
+        "z": "29840.24"
     },
     {
         "gameName": "rushville",
@@ -6896,11 +6374,11 @@ var cities = [
     },
     {
         "gameName": "russelville",
-        "realName": "Russelville",
+        "realName": "Russellville",
         "country": "russelville",
-        "x": "14084.8",
+        "x": "14681.398",
         "y": "34.1505",
-        "z": "18646.2"
+        "z": "19492.666"
     },
     {
         "gameName": "ruston",
@@ -6922,17 +6400,9 @@ var cities = [
         "gameName": "sacramento",
         "realName": "Sacramento",
         "country": "sacramento",
-        "x": "-109920",
+        "x": "-111559.69",
         "y": "123.818",
-        "z": "-14095.8"
-    },
-    {
-        "gameName": "sacramento_colusa",
-        "realName": "Colusa",
-        "country": "sacramento",
-        "x": "-112214",
-        "y": "21.4015",
-        "z": "-17201.1"
+        "z": "-14308.34"
     },
     {
         "gameName": "sacramento_colusa",
@@ -6943,20 +6413,12 @@ var cities = [
         "z": "-17201.1"
     },
     {
-        "gameName": "sacramento_i80",
-        "realName": "Sacramento",
-        "country": "sacramento",
-        "x": "-109545",
-        "y": "286.367",
-        "z": "-18580.3"
-    },
-    {
-        "gameName": "sacramento_south",
-        "realName": "Sacramento",
-        "country": "sacramento",
-        "x": "-109814",
-        "y": "73.9271",
-        "z": "-11257.7"
+        "gameName": "salem",
+        "realName": "Salem",
+        "country": "portland",
+        "x": "-106241.7",
+        "y": "0",
+        "z": "-49443.99"
     },
     {
         "gameName": "salida",
@@ -6970,137 +6432,137 @@ var cities = [
         "gameName": "salina_ks",
         "realName": "Salina",
         "country": "salina_ks",
-        "x": "-8136.89",
+        "x": "-7138.45",
         "y": "74",
-        "z": "1182.27"
+        "z": "1263.38"
     },
     {
         "gameName": "salina_ut",
         "realName": "Salina",
         "country": "salina_ut",
-        "x": "-68567.1",
+        "x": "-68567.65",
         "y": "131",
-        "z": "-6747.52"
+        "z": "-6766.34"
     },
     {
         "gameName": "salinas",
         "realName": "Salinas",
         "country": "salinas",
-        "x": "-114540",
+        "x": "-113318.842",
         "y": "93.9803",
-        "z": "-2404.439"
+        "z": "-684.25"
     },
     {
         "gameName": "salmon",
         "realName": "Salmon",
         "country": "salmon",
-        "x": "-71060.2",
+        "x": "-70460.95",
         "y": "109.973",
-        "z": "-42379.9"
+        "z": "-42401.36"
     },
     {
         "gameName": "salt_lake",
         "realName": "Salt Lake City",
         "country": "salt_lake",
-        "x": "-68092",
+        "x": "-68091.75",
         "y": "111.199",
-        "z": "-16343.5"
+        "z": "-16363.28"
     },
     {
         "gameName": "san_angelo",
         "realName": "San Angelo",
         "country": "san_angelo",
-        "x": "-20629.6",
+        "x": "-20628.82",
         "y": "77",
-        "z": "42453.9"
+        "z": "42435.08"
     },
     {
         "gameName": "san_antonio",
         "realName": "San Antonio",
         "country": "san_antonio",
-        "x": "-12756.9",
+        "x": "-12757.7",
         "y": "60",
-        "z": "54107.3"
-    },
-    {
-        "gameName": "san_antonio_asuma",
-        "realName": "San Antonio",
-        "country": "san_antonio",
-        "x": "-14236.6",
-        "y": "10.562",
-        "z": "58524.7"
+        "z": "54088.46"
     },
     {
         "gameName": "san_diego",
-        "realName": "San Diego/Tijuana",
+        "realName": "San Diego",
         "country": "san_diego",
-        "x": "-98862.2",
+        "x": "-99006.01",
         "y": "90.8438",
-        "z": "24029.7"
+        "z": "23546.77"
     },
     {
         "gameName": "san_francisco",
         "realName": "San Francisco",
         "country": "san_francisco",
-        "x": "-116267",
+        "x": "-115129.86",
         "y": "78.0898",
-        "z": "-10076.9"
+        "z": "-9280.09"
     },
     {
         "gameName": "san_jose",
         "realName": "San Jose",
-        "country": "san_francisco",
-        "x": "-113764",
+        "country": "san_jose",
+        "x": "-114015.03",
         "y": "16.4431",
-        "z": "-6003.07"
+        "z": "-5925.6"
+    },
+    {
+        "gameName": "san_luis_obispo",
+        "realName": "San Luis Obispo",
+        "country": "san_luis_obispo",
+        "x": "-111930.435",
+        "y": "0",
+        "z": "6407.057"
     },
     {
         "gameName": "san_simon",
         "realName": "San Simon",
         "country": "san_simon",
-        "x": "-62119.2",
+        "x": "-62857.92",
         "y": "62.4849",
-        "z": "33562"
+        "z": "33071.53"
     },
     {
         "gameName": "sandpoint",
         "realName": "Sandpoint",
         "country": "sandpoint",
-        "x": "-76528.2",
+        "x": "-77147.47",
         "y": "36.0636",
-        "z": "-63044.7"
+        "z": "-62483.22"
     },
     {
-        "gameName": "sandpoint",
-        "realName": "Sandpoint",
-        "country": "spokane",
-        "x": "-76528.2",
-        "y": "36.0636",
-        "z": "-63044.7"
+        "gameName": "santa_barbara",
+        "realName": "Santa Barbara",
+        "country": "santa_barbara",
+        "x": "-110461.984",
+        "y": "0",
+        "z": "12038.785"
+    },
+    {
+        "gameName": "santa_cruz",
+        "realName": "Santa Cruz",
+        "country": "santa_cruz",
+        "x": "-115070.9",
+        "y": "1.921875",
+        "z": "-3623.92"
     },
     {
         "gameName": "santa_fe",
         "realName": "Santa Fe",
         "country": "santa_fe",
-        "x": "-44752.1",
+        "x": "-44751.47",
         "y": "149.02",
-        "z": "16062.1"
-    },
-    {
-        "gameName": "santa_fe",
-        "realName": "Santa Fe",
-        "country": "albuquerque",
-        "x": "-44752.1",
-        "y": "149.02",
-        "z": "16062.1"
+        "z": "16041.82"
     },
     {
         "gameName": "santa_maria",
         "realName": "Santa Maria",
         "country": "santa_maria",
-        "x": "-112374",
+        "x": "-111654.74",
         "y": "88.8446",
-        "z": "7463.42"
+        "z": "8566.66"
     },
     {
         "gameName": "santa_rosa_ca",
@@ -7114,9 +6576,9 @@ var cities = [
         "gameName": "santa_rosa_nm",
         "realName": "Santa Rosa",
         "country": "santa_rosa_nm",
-        "x": "-39338.3",
+        "x": "-39904.777",
         "y": "79.4758",
-        "z": "21093.7"
+        "z": "21188.962"
     },
     {
         "gameName": "schulenburg",
@@ -7130,25 +6592,17 @@ var cities = [
         "gameName": "scottsbluff",
         "realName": "Scottsbluff",
         "country": "scottsbluff",
-        "x": "-32898",
+        "x": "-31898.96",
         "y": "121.211",
-        "z": "-19348.7"
-    },
-    {
-        "gameName": "scottsbluff",
-        "realName": "Scottsbluff",
-        "country": "scottsbluff",
-        "x": "-32898",
-        "y": "121.211",
-        "z": "-19348.7"
+        "z": "-18368.24"
     },
     {
         "gameName": "seattle",
         "realName": "Seattle",
         "country": "seattle",
-        "x": "-97690.4",
+        "x": "-99470.29",
         "y": "101.912",
-        "z": "-63065.2"
+        "z": "-62889.31"
     },
     {
         "gameName": "sedalia",
@@ -7167,20 +6621,12 @@ var cities = [
         "z": "20673.4"
     },
     {
-        "gameName": "shamrock",
-        "realName": "Shamrock",
-        "country": "granite",
-        "x": "-20004.5",
-        "y": "55.0555",
-        "z": "20673.4"
-    },
-    {
         "gameName": "shelby",
         "realName": "Shelby",
         "country": "shelby",
-        "x": "-59648.5",
+        "x": "-58699.162",
         "y": "114.752",
-        "z": "-61213.5"
+        "z": "-58884.002"
     },
     {
         "gameName": "sheldon",
@@ -7194,81 +6640,81 @@ var cities = [
         "gameName": "sheridan",
         "realName": "Sheridan",
         "country": "sheridan",
-        "x": "-42261.8",
+        "x": "-43451.14",
         "y": "150.823",
-        "z": "-35202.9"
+        "z": "-34947.97"
     },
     {
         "gameName": "show_low",
         "realName": "Show Low",
         "country": "show_low",
-        "x": "-65151",
+        "x": "-65882.6",
         "y": "102.9",
-        "z": "21330.9"
+        "z": "22001.27"
     },
     {
         "gameName": "shreveport",
         "realName": "Shreveport",
         "country": "shreveport",
-        "x": "10357.6",
+        "x": "11357.48",
         "y": "56.293",
-        "z": "35396.8"
+        "z": "35476.07"
+    },
+    {
+        "gameName": "sidney",
+        "realName": "Sidney",
+        "country": "glendive",
+        "x": "-31753.3",
+        "y": "0",
+        "z": "-51116.79"
     },
     {
         "gameName": "sidney_ne",
         "realName": "Sidney",
         "country": "sidney_ne",
-        "x": "-29880.5",
+        "x": "-29895.8",
         "y": "125.707",
-        "z": "-14527.6"
+        "z": "-14562.57"
     },
     {
         "gameName": "sierra_vista",
         "realName": "Sierra Vista",
         "country": "sierra_vista",
-        "x": "-68525.5",
+        "x": "-68524.53",
         "y": "125",
-        "z": "36654"
+        "z": "36632.62"
     },
     {
         "gameName": "sioux_city",
         "realName": "Sioux City",
         "country": "sioux_city",
-        "x": "-1510.61",
+        "x": "-1511.93",
         "y": "68",
-        "z": "-19097.7"
+        "z": "-19119.86"
     },
     {
         "gameName": "sioux_falls",
         "realName": "Sioux Falls",
         "country": "sioux_falls",
-        "x": "-4201.07",
+        "x": "-4200.44",
         "y": "100",
-        "z": "-26315.5"
+        "z": "-26334.38"
     },
     {
         "gameName": "socorro",
         "realName": "Socorro",
         "country": "socorro",
-        "x": "-52010.1",
+        "x": "-50697.73",
         "y": "105.216",
-        "z": "25677.1"
-    },
-    {
-        "gameName": "south_las_vegas",
-        "realName": "South Las Vegas",
-        "country": "las_vegas",
-        "x": "-82931.7",
-        "y": "47.725",
-        "z": "10694.9"
+        "z": "24572.35"
     },
     {
         "gameName": "spearfish",
         "realName": "Spearfish",
         "country": "spearfish",
-        "x": "-31318.945",
+        "x": "-31320.02",
         "y": "100",
-        "z": "-32576.91"
+        "z": "-32578.16"
     },
     {
         "gameName": "spencer",
@@ -7282,110 +6728,102 @@ var cities = [
         "gameName": "spokane",
         "realName": "Spokane",
         "country": "spokane",
-        "x": "-81652.4",
+        "x": "-80660.44",
         "y": "64.3417",
-        "z": "-58561.8"
+        "z": "-59109.59"
+    },
+    {
+        "gameName": "springdale",
+        "realName": "Springdale",
+        "country": "springdale",
+        "x": "9988.56",
+        "y": "27.351562",
+        "z": "14825.64"
     },
     {
         "gameName": "springfield_il",
         "realName": "Springfield",
         "country": "springfield_il",
-        "x": "27124.8",
+        "x": "27125.39",
         "y": "100",
-        "z": "-5206.16"
+        "z": "-5227.25"
     },
     {
         "gameName": "springfield_mo",
         "realName": "Springfield",
         "country": "springfield_mo",
-        "x": "12754.8",
+        "x": "12754.81",
         "y": "75.8594",
-        "z": "9791.22"
-    },
-    {
-        "gameName": "springfield_mo",
-        "realName": "Springfield",
-        "country": "springfield_mo",
-        "x": "12754.8",
-        "y": "75.8594",
-        "z": "9791.22"
+        "z": "9770.05"
     },
     {
         "gameName": "st_george",
         "realName": "St. George",
         "country": "st_george",
-        "x": "-78856.8",
+        "x": "-78434.17",
         "y": "70.63",
-        "z": "3000.27"
+        "z": "2807.58"
     },
     {
         "gameName": "st_joseph",
         "realName": "St. Joseph",
         "country": "st_joseph",
-        "x": "4544.22",
+        "x": "4544.095",
         "y": "67.7188",
-        "z": "-4752.35"
-    },
-    {
-        "gameName": "st_joseph",
-        "realName": "St. Joseph",
-        "country": "st_joseph",
-        "x": "4544.22",
-        "y": "67.7188",
-        "z": "-4752.35"
+        "z": "-4772.456"
     },
     {
         "gameName": "st_louis",
         "realName": "St. Louis",
         "country": "st_louis",
-        "x": "25707.9",
+        "x": "25758.291",
         "y": "100.5",
-        "z": "1361.86"
+        "z": "1288.192"
     },
     {
         "gameName": "steamboat_sp",
         "realName": "Steamboat Springs",
         "country": "steamboat_sp",
-        "x": "-46238.9",
+        "x": "-46239.33",
         "y": "256.355",
-        "z": "-11100.9"
+        "z": "-11119.76"
     },
     {
         "gameName": "stephenville",
         "realName": "Stephenville",
         "country": "stephenville",
-        "x": "-10991.5",
+        "x": "-10459.327",
         "y": "80.7719",
-        "z": "38021.7"
+        "z": "38251.669"
     },
     {
         "gameName": "sterling",
         "realName": "Sterling",
         "country": "sterling",
-        "x": "-32170.9",
+        "x": "-32171.36",
         "y": "110.477",
-        "z": "-10118.3"
+        "z": "-10139.27"
     },
     {
         "gameName": "stockton",
         "realName": "Stockton",
         "country": "stockton",
-        "x": "-109402",
+        "x": "-109401.98",
         "y": "87.7422",
-        "z": "-9359.29"
+        "z": "-9380.91"
     },
     {
         "gameName": "susanv",
         "realName": "Susanville",
         "country": "susanv",
-        "x": "-106334",
+        "x": "-103857.983",
         "y": "140.5",
-        "z": "-21803.6"
+        "z": "-22201.077"
     },
     {
         "gameName": "sweetwater",
         "realName": "Sweetwater",
-        "country": "abilene",
+        "country": "sweetwater",
         "x": "-20670.4",
         "y": "45.9296",
         "z": "36687.1"
@@ -7394,73 +6832,89 @@ var cities = [
         "gameName": "tacoma",
         "realName": "Tacoma",
         "country": "tacoma",
-        "x": "-100595",
+        "x": "-100594.35",
         "y": "80",
-        "z": "-60834.9"
+        "z": "-60854.77"
     },
     {
-        "gameName": "tacoma",
-        "realName": "Tacoma",
-        "country": "seattle",
-        "x": "-100595",
-        "y": "80",
-        "z": "-60834.9"
+        "gameName": "taos",
+        "realName": "Taos",
+        "country": "taos",
+        "x": "-43379.6",
+        "y": "0",
+        "z": "12397.715"
+    },
+    {
+        "gameName": "temple",
+        "realName": "Temple",
+        "country": "temple",
+        "x": "-6754.579",
+        "y": "0",
+        "z": "44434.97"
     },
     {
         "gameName": "texarkana",
         "realName": "Texarkana",
         "country": "texarkana",
-        "x": "9446.33",
+        "x": "9048.42",
         "y": "54.3758",
-        "z": "31127"
+        "z": "30641.17"
+    },
+    {
+        "gameName": "texarkana_ar",
+        "realName": "Texarkana",
+        "country": "texarkana",
+        "x": "10035.87",
+        "y": "0",
+        "z": "30783.99"
     },
     {
         "gameName": "the_dalles",
         "realName": "The Dalles",
         "country": "the_dalles",
-        "x": "-96967.8",
+        "x": "-98709.59",
         "y": "79.5923",
-        "z": "-50162.2"
+        "z": "-51146.21"
+    },
+    {
+        "gameName": "thompson_falls",
+        "realName": "Thompson Falls",
+        "country": "missoula",
+        "x": "-72525.07",
+        "y": "0",
+        "z": "-56508.89"
     },
     {
         "gameName": "tierra_amarilla",
         "realName": "Tierra Amarilla",
         "country": "tierra_amarilla",
-        "x": "-47359.9",
+        "x": "-47366.013",
         "y": "80.5339",
-        "z": "10267"
+        "z": "9374.006"
     },
     {
         "gameName": "tonopah",
         "realName": "Tonopah",
         "country": "tonopah",
-        "x": "-92209.5",
+        "x": "-93770.78",
         "y": "231.075",
-        "z": "-4832.38"
+        "z": "-5603.85"
     },
     {
         "gameName": "topeka",
         "realName": "Topeka",
         "country": "topeka",
-        "x": "1303.289",
+        "x": "705.97",
         "y": "96.8672",
-        "z": "-476.1289"
+        "z": "-150.32"
     },
     {
         "gameName": "truckee",
         "realName": "Truckee",
         "country": "truckee",
-        "x": "-105818",
+        "x": "-106309.35",
         "y": "490.608",
-        "z": "-17000.3"
-    },
-    {
-        "gameName": "truckee",
-        "realName": "Truckee",
-        "country": "reno",
-        "x": "-105818",
-        "y": "490.608",
-        "z": "-17000.3"
+        "z": "-16858.76"
     },
     {
         "gameName": "truth_or_consequences",
@@ -7471,92 +6925,100 @@ var cities = [
         "z": "29697.8"
     },
     {
-        "gameName": "tuba_city",
-        "realName": "Tuba City",
-        "country": "tuba_city",
-        "x": "-68471.1",
-        "y": "74.8366",
-        "z": "9649.17"
-    },
-    {
         "gameName": "tucson",
         "realName": "Tucson",
         "country": "tucson",
-        "x": "-71749.5",
+        "x": "-71475.35",
         "y": "70.3653",
-        "z": "32610.5"
+        "z": "31535.36"
+    },
+    {
+        "gameName": "tucumcari",
+        "realName": "Tucumcari",
+        "country": "amarillo",
+        "x": "-35485.65",
+        "y": "0",
+        "z": "20284.88"
     },
     {
         "gameName": "tulsa",
         "realName": "Tulsa",
         "country": "tulsa",
-        "x": "-59.2364",
+        "x": "-1211.51",
         "y": "72.8209",
-        "z": "15322.7"
+        "z": "14782.86"
     },
     {
         "gameName": "twin_falls",
         "realName": "Twin Falls",
         "country": "twin_falls",
-        "x": "-75516.3",
+        "x": "-75343.78",
         "y": "87.2408",
-        "z": "-27484.9"
+        "z": "-28540.16"
     },
     {
         "gameName": "tyler",
         "realName": "Tyler",
         "country": "tyler",
-        "x": "3338.86",
+        "x": "3338.61",
         "y": "76.7148",
-        "z": "37689.5"
+        "z": "37668.07"
     },
     {
         "gameName": "ukiah",
         "realName": "Ukiah",
         "country": "ukiah",
-        "x": "-119005",
+        "x": "-116878.47",
         "y": "-69.9031",
-        "z": "-20503.9"
+        "z": "-19086.32"
     },
     {
         "gameName": "uvalde",
         "realName": "Uvalde",
         "country": "uvalde",
-        "x": "-18954",
+        "x": "-18804.066",
         "y": "71.6925",
-        "z": "53580"
+        "z": "55118.107"
     },
     {
         "gameName": "valentine",
         "realName": "Valentine",
         "country": "valentine",
-        "x": "-19012.4",
+        "x": "-19013.75",
         "y": "104.934",
-        "z": "-22342.2"
+        "z": "-22363.01"
     },
     {
         "gameName": "van_horn",
         "realName": "Van Horn",
         "country": "van_horn",
-        "x": "-42493.9",
+        "x": "-42495.07",
         "y": "160.617",
-        "z": "44906.2"
+        "z": "43185.83"
+    },
+    {
+        "gameName": "vancouver",
+        "realName": "Vancouver",
+        "country": "portland",
+        "x": "-102673.92",
+        "y": "0",
+        "z": "-55303.99"
     },
     {
         "gameName": "vernal",
         "realName": "Vernal",
         "country": "vernal",
-        "x": "-57321.6",
+        "x": "-57320.99",
         "y": "131",
-        "z": "-12804.7"
+        "z": "-12824.06"
     },
     {
         "gameName": "victoria",
         "realName": "Victoria",
         "country": "victoria",
-        "x": "-5242.46",
+        "x": "-5242.01",
         "y": "109",
-        "z": "57336.1"
+        "z": "57315.07"
     },
     {
         "gameName": "victorville",
@@ -7567,60 +7029,52 @@ var cities = [
         "z": "15237.6"
     },
     {
+        "gameName": "visalia",
+        "realName": "Visalia",
+        "country": "visalia",
+        "x": "-104739.243",
+        "y": "0",
+        "z": "1518.586"
+    },
+    {
         "gameName": "waco",
         "realName": "Waco",
         "country": "waco",
-        "x": "-5465.2",
+        "x": "-5465.44",
         "y": "113.414",
-        "z": "42150.9"
-    },
-    {
-        "gameName": "wallace",
-        "realName": "Wallace",
-        "country": "spokane",
-        "x": "-76900.3",
-        "y": "85.5161",
-        "z": "-55897.9"
-    },
-    {
-        "gameName": "wallace",
-        "realName": "Wallace",
-        "country": "missoula",
-        "x": "-73500.3",
-        "y": "85.5161",
-        "z": "-53897.9"
+        "z": "42130.1"
     },
     {
         "gameName": "waterloo",
         "realName": "Waterloo",
         "country": "waterloo",
-        "x": "14722",
+        "x": "14721.12",
         "y": "68.5078",
-        "z": "-20366.8"
+        "z": "-20386.41"
     },
     {
         "gameName": "watertown",
         "realName": "Watertown",
         "country": "watertown",
-        "x": "-5062.7",
+        "x": "-5072.29",
         "y": "115",
-        "z": "-33551.9"
+        "z": "-33589.3"
     },
     {
         "gameName": "wenatchee",
         "realName": "Wenatchee",
         "country": "wenatchee",
-        "x": "-92417.7",
+        "x": "-92574.84",
         "y": "55.9883",
-        "z": "-60054.8"
+        "z": "-59577.6"
     },
     {
         "gameName": "west_yellowstone",
         "realName": "West Yellowstone",
         "country": "west_yellowstone",
-        "x": "-59029.6",
+        "x": "-60378.202",
         "y": "164.703",
-        "z": "-37340.4"
+        "z": "-38688.572"
     },
     {
         "gameName": "wheatland",
@@ -7642,49 +7096,57 @@ var cities = [
         "gameName": "wichita",
         "realName": "Wichita",
         "country": "wichita",
-        "x": "-6677.27",
+        "x": "-6678.17",
         "y": "66.2539",
-        "z": "7352.23"
+        "z": "7332.39"
     },
     {
         "gameName": "wichita_falls",
         "realName": "Wichita Falls",
         "country": "wichita_falls",
-        "x": "-11670.6",
+        "x": "-11671.33",
         "y": "108.219",
-        "z": "29060.8"
+        "z": "29039.58"
     },
     {
         "gameName": "willow_springs",
         "realName": "Willow Springs",
         "country": "willow_springs",
-        "x": "19635.9",
+        "x": "18990.93",
         "y": "22.5279",
-        "z": "11553.7"
+        "z": "10994.829"
     },
     {
         "gameName": "winnemucca",
         "realName": "Winnemucca",
         "country": "winnemucca",
-        "x": "-91334.8",
+        "x": "-91345.32",
         "y": "144.754",
-        "z": "-22075.4"
+        "z": "-22115.6"
     },
     {
         "gameName": "winner",
         "realName": "Winner",
         "country": "winner",
-        "x": "-16451.1",
+        "x": "-16452.88",
         "y": "153.938",
-        "z": "-25190.3"
+        "z": "-25218.07"
+    },
+    {
+        "gameName": "winslow",
+        "realName": "Winslow",
+        "country": "flagstaff",
+        "x": "-66765.85",
+        "y": "0",
+        "z": "16544.06"
     },
     {
         "gameName": "woodward",
         "realName": "Woodward",
         "country": "woodward",
-        "x": "-15953.3",
+        "x": "-15796.18",
         "y": "95.1334",
-        "z": "13959.5"
+        "z": "13879.46"
     },
     {
         "gameName": "wray",
@@ -7698,25 +7160,41 @@ var cities = [
         "gameName": "yakima",
         "realName": "Yakima",
         "country": "yakima",
-        "x": "-95722.7",
+        "x": "-94371.19",
         "y": "37.4318",
-        "z": "-55991.9"
+        "z": "-55575.58"
     },
     {
         "gameName": "yankton",
         "realName": "Yankton",
         "country": "yankton",
-        "x": "-6014.09",
+        "x": "-6018.23",
         "y": "76",
-        "z": "-22628.6"
+        "z": "-22652.09"
+    },
+    {
+        "gameName": "yuba_city",
+        "realName": "Yuba City",
+        "country": "yuba_city",
+        "x": "-110476.725",
+        "y": "0",
+        "z": "-16386.435"
+    },
+    {
+        "gameName": "yucca_valley",
+        "realName": "Yucca Valley",
+        "country": "yucca_valley",
+        "x": "-94703.164",
+        "y": "0",
+        "z": "16762.086"
     },
     {
         "gameName": "yuma",
         "realName": "Yuma",
         "country": "yuma",
-        "x": "-87619.4",
+        "x": "-88656.63",
         "y": "29.8789",
-        "z": "27086.4"
+        "z": "26341.81"
     },
     {
         "gameName": "zapata",
@@ -7725,7 +7203,7 @@ var cities = [
         "x": "-16817",
         "y": "58.2648",
         "z": "69694"
-    },
+    }
 ];
 
 var country_properties_mexico = {
@@ -7745,12 +7223,6 @@ var country_properties_mexico = {
         name: "Aguascalientes",
         name_english: "Aguascalientes",
         code: "mx-agu",
-        relative_radius: 0.6
-    },
-    "aldama": {
-        name: "Juan Aldama",
-        name_english: "Juan Aldama",
-        code: "mx-chh",
         relative_radius: 0.6
     },
     "ameca": {
@@ -7777,24 +7249,6 @@ var country_properties_mexico = {
         code: "mx-bcs",
         relative_radius: 0.8
     },
-    "basas": {
-        name: "Basaseachi",
-        name_english: "Basaseachi",
-        code: "mx-chh",
-        relative_radius: 0.6
-    },
-    "batopil": {
-        name: "Batopilas",
-        name_english: "Batopilas",
-        code: "mx-chh",
-        relative_radius: 0.6
-    },
-    "boycona": {
-        name: "Bocoyna",
-        name_english: "Bocoyna",
-        code: "mx-chh",
-        relative_radius: 0.6
-    },
     "buenvent": {
         name: "San Buenaventura",
         name_english: "San Buenaventura",
@@ -7813,12 +7267,6 @@ var country_properties_mexico = {
         code: "mx-son",
         relative_radius: 0.6
     },
-    "calvillo": {
-        name: "Calvillo",
-        name_english: "Calvillo",
-        code: "mx-agu",
-        relative_radius: 0.6
-    },
     "camargo": {
         name: "Camargo",
         name_english: "Camargo",
@@ -7831,22 +7279,10 @@ var country_properties_mexico = {
         code: "mx-son",
         relative_radius: 0.4
     },
-    "canatlan": {
-        name: "Canatlán",
-        name_english: "Canatlán",
-        code: "mx-dur",
-        relative_radius: 0.6
-    },
-    "canelas": {
-        name: "Canelas",
-        name_english: "Canelas",
-        code: "mx-dur",
-        relative_radius: 0.6
-    },
-    "cd_constit": {
-        name: "Ciudad Constitución",
-        name_english: "Ciudad Constitución",
-        code: "mx-bcs",
+    "cd_acuña": {
+        name: "Ciudad Acuña",
+        name_english: "Ciudad Acuña",
+        code: "mx-coa",
         relative_radius: 0.6
     },
     "cd_cuauh": {
@@ -7855,10 +7291,16 @@ var country_properties_mexico = {
         code: "mx-chh",
         relative_radius: 0.6
     },
-    "cd_insurgen": {
-        name: "Ciudad Insurgentes",
-        name_english: "Ciudad Insurgentes",
-        code: "mx-bcs",
+    "cd_juárez": {
+        name: "Ciudad Juárez",
+        name_english: "Ciudad Juárez",
+        code: "mx-chh",
+        relative_radius: 0.6
+    },
+    "cd_mante": {
+        name: "Ciudad Mante",
+        name_english: "Ciudad Mante",
+        code: "mx-tam",
         relative_radius: 0.6
     },
     "cd_obregon": {
@@ -7867,52 +7309,16 @@ var country_properties_mexico = {
         code: "mx-son",
         relative_radius: 0.6
     },
-    "cedral": {
-        name: "Cedral",
-        name_english: "Cedral",
-        code: "mx-slp",
-        relative_radius: 0.6
-    },
-    "cerritos": {
-        name: "Cerritos",
-        name_english: "Cerritos",
-        code: "mx-slp",
-        relative_radius: 0.6
-    },
-    "charcas": {
-        name: "Charcas",
-        name_english: "Charcas",
-        code: "mx-slp",
-        relative_radius: 0.6
-    },
     "chihuahua": {
         name: "Chihuahua",
         name_english: "Chihuahua",
         code: "mx-chh",
         relative_radius: 0.9
     },
-    "ciro": {
-        name: "San Ciro de Acosta",
-        name_english: "San Ciro de Acosta",
-        code: "mx-slp",
-        relative_radius: 0.6
-    },
-    "ciucoahuila": {
-        name: "Ciudad Coahuila",
-        name_english: "Ciudad Coahuila",
-        code: "mx-bcn",
-        relative_radius: 0.5
-    },
     "colotlan": {
         name: "Colotlán",
         name_english: "Colotlán",
         code: "mx-jls",
-        relative_radius: 0.6
-    },
-    "compostela": {
-        name: "Compostela",
-        name_english: "Compostela",
-        code: "mx-nay",
         relative_radius: 0.6
     },
     "conchaoro": {
@@ -7921,17 +7327,11 @@ var country_properties_mexico = {
         code: "mx-zac",
         relative_radius: 0.6
     },
-    "cosala": {
-        name: "Cosalá",
-        name_english: "Cosalá",
-        code: "mx-sin",
-        relative_radius: 0.4
-    },
-    "cuencame": {
-        name: "Cuencamé",
-        name_english: "Cuencamé",
-        code: "mx-dur",
-        relative_radius: 0.2
+    "cuatroc": {
+        name: "Cuatro Cienegas",
+        name_english: "Cuatro Cienegas",
+        code: "mx-coa",
+        relative_radius: 0.7
     },
     "culiacan": {
         name: "Culiacán",
@@ -7943,36 +7343,6 @@ var country_properties_mexico = {
         name: "Delicias",
         name_english: "Delicias",
         code: "mx-chh",
-        relative_radius: 0.6
-    },
-    "ebano": {
-        name: "Ébano",
-        name_english: "Ébano",
-        code: "mx-slp",
-        relative_radius: 0.6
-    },
-    "el_rosario": {
-        name: "El Rosario",
-        name_english: "El Rosario",
-        code: "mx-bcn",
-        relative_radius: 0.9
-    },
-    "el_salto": {
-        name: "El Salto",
-        name_english: "El Salto",
-        code: "mx-dur",
-        relative_radius: 0.6
-    },
-    "elnaranjo": {
-        name: "El Naranjo",
-        name_english: "El Naranjo",
-        code: "mx-slp",
-        relative_radius: 0.6
-    },
-    "encar": {
-        name: "Encarnación de Díaz",
-        name_english: "Encarnación de Díaz",
-        code: "mx-jls",
         relative_radius: 0.6
     },
     "ensenada": {
@@ -7987,24 +7357,6 @@ var country_properties_mexico = {
         code: "mx-zac",
         relative_radius: 0.6
     },
-    "gomez_p": {
-        name: "Gómez Palacio",
-        name_english: "Gómez Palacio",
-        code: "mx-dur",
-        relative_radius: 0.6
-    },
-    "gpeical": {
-        name: "Guadalupe y Calvo",
-        name_english: "Guadalupe y Calvo",
-        code: "mx-chh",
-        relative_radius: 0.6
-    },
-    "gpevictoria": {
-        name: "Guadalupe Victoria",
-        name_english: "Guadalupe Victoria",
-        code: "mx-dur",
-        relative_radius: 0.6
-    },
     "guachoch": {
         name: "Guachochi",
         name_english: "Guachochi",
@@ -8015,19 +7367,7 @@ var country_properties_mexico = {
         name: "Guadalajara",
         name_english: "Guadalajara",
         code: "mx-jls",
-        relative_radius: 0.8
-    },
-    "guamuchil": {
-        name: "Guamúchil",
-        name_english: "Guamúchil",
-        code: "mx-sin",
-        relative_radius: 0.6
-    },
-    "guanacevi": {
-        name: "Guanaceví",
-        name_english: "Guanaceví",
-        code: "mx-dur",
-        relative_radius: 0.6
+        relative_radius: 0.9
     },
     "guasave": {
         name: "Guasave",
@@ -8038,14 +7378,8 @@ var country_properties_mexico = {
     "guaymas": {
         name: "Guaymas",
         name_english: "Guaymas",
-        code: "mx-sin",
-        relative_radius: 0.4
-    },
-    "guerrero_ne": {
-        name: "Guerrero Negro",
-        name_english: "Guerrero Negro",
-        code: "mx-bcs",
-        relative_radius: 0.8
+        code: "mx-son",
+        relative_radius: 0.6
     },
     "h_nogales": {
         name: "Heróica Nogales",
@@ -8059,39 +7393,9 @@ var country_properties_mexico = {
         code: "mx-son",
         relative_radius: 0.7
     },
-    "huazamota": {
-        name: "Huazamota",
-        name_english: "Huazamota",
-        code: "mx-dur",
-        relative_radius: 0.6
-    },
-    "huejuq": {
-        name: "Huejuquilla",
-        name_english: "Huejuquilla",
-        code: "mx-jls",
-        relative_radius: 0.6
-    },
-    "illescas": {
-        name: "Illescas",
-        name_english: "Illescas",
-        code: "mx-slp",
-        relative_radius: 0.6
-    },
-    "ixtlan_rio": {
-        name: "Ixtlán del Río",
-        name_english: "Ixtlán del Río",
-        code: "mx-nay",
-        relative_radius: 0.6
-    },
     "jalpa": {
         name: "Jalpa",
         name_english: "Jalpa",
-        code: "mx-zac",
-        relative_radius: 0.6
-    },
-    "jerez": {
-        name: "Jerez de García Salinas",
-        name_english: "Jerez de García Salinas",
         code: "mx-zac",
         relative_radius: 0.6
     },
@@ -8113,29 +7417,11 @@ var country_properties_mexico = {
         code: "mx-bcs",
         relative_radius: 0.6
     },
-    "lacruz": {
-        name: "La Cruz",
-        name_english: "La Cruz",
-        code: "mx-sin",
-        relative_radius: 0.6
-    },
-    "laperla": {
-        name: "La Perla",
-        name_english: "La Perla",
-        code: "mx-chh",
-        relative_radius: 0.6
-    },
     "loreto": {
         name: "Loreto",
         name_english: "Loreto",
         code: "mx-bcs",
         relative_radius: 0.8
-    },
-    "los_barriles": {
-        name: "Los Barriles",
-        name_english: "Los Barriles",
-        code: "mx-bcs",
-        relative_radius: 0.6
     },
     "los_mochis": {
         name: "Los Mochis",
@@ -8148,18 +7434,6 @@ var country_properties_mexico = {
         name_english: "Magdalena de Kino",
         code: "mx-son",
         relative_radius: 0.5
-    },
-    "maiz": {
-        name: "Ciudad del Maíz",
-        name_english: "Ciudad del Maíz",
-        code: "mx-slp",
-        relative_radius: 0.6
-    },
-    "mapimi": {
-        name: "Mapimí",
-        name_english: "Mapimí",
-        code: "mx-dur",
-        relative_radius: 0.4
     },
     "matehuala": {
         name: "Matehuala",
@@ -8179,23 +7453,23 @@ var country_properties_mexico = {
         code: "mx-bcn",
         relative_radius: 0.5
     },
-    "mezquital": {
-        name: "Mezquital",
-        name_english: "Mezquital",
-        code: "mx-dur",
-        relative_radius: 0.4
-    },
     "moctezuma": {
         name: "Moctezuma",
         name_english: "Moctezuma",
         code: "mx-son",
         relative_radius: 0.6
     },
-    "moctezumaslp": {
-        name: "Moctezuma",
-        name_english: "Moctezuma",
-        code: "mx-slp",
+    "monclova": {
+        name: "Monclova",
+        name_english: "Monclova",
+        code: "mx-coa",
         relative_radius: 0.6
+    },
+    "monterrey": {
+        name: "Monterrey",
+        name_english: "Monterrey",
+        code: "mx-nle",
+        relative_radius: 1.0
     },
     "nacozari": {
         name: "Nacozari",
@@ -8215,6 +7489,12 @@ var country_properties_mexico = {
         code: "mx-chh",
         relative_radius: 0.6
     },
+    "nvo_laredo": {
+        name: "Nuevo Laredo",
+        name_english: "Nuevo Laredo",
+        code: "mx-tam",
+        relative_radius: 0.6
+    },
     "nvo_vallarta": {
         name: "Nuevo Vallarta",
         name_english: "Nuevo Vallarta",
@@ -8225,12 +7505,6 @@ var country_properties_mexico = {
         name: "Ojinaga",
         name_english: "Ojinaga",
         code: "mx-chh",
-        relative_radius: 0.6
-    },
-    "ojuelos": {
-        name: "Ojuelos",
-        name_english: "Ojuelos",
-        code: "mx-jls",
         relative_radius: 0.6
     },
     "parral": {
@@ -8245,10 +7519,10 @@ var country_properties_mexico = {
         code: "mx-coa",
         relative_radius: 0.6
     },
-    "pinos": {
-        name: "Pinos",
-        name_english: "Pinos",
-        code: "mx-zac",
+    "piedras_negras": {
+        name: "Piedras Negras",
+        name_english: "Piedras Negras",
+        code: "mx-coa",
         relative_radius: 0.6
     },
     "puerto_pena": {
@@ -8257,35 +7531,11 @@ var country_properties_mexico = {
         code: "mx-son",
         relative_radius: 0.6
     },
-    "puerto_sanc": {
-        name: "Puerto San Carlos",
-        name_english: "Puerto San Carlos",
-        code: "mx-bcs",
-        relative_radius: 0.8
-    },
-    "punta_abreo": {
-        name: "Punta Abreojos",
-        name_english: "Punta Abreojos",
-        code: "mx-bcs",
-        relative_radius: 0.8
-    },
     "punta_prie": {
         name: "Punta Prieta",
         name_english: "Punta Prieta",
         code: "mx-bcs",
         relative_radius: 0.8
-    },
-    "ramosar": {
-        name: "Ramos Arizpe",
-        name_english: "Ramos Arizpe",
-        code: "mx-coa",
-        relative_radius: 0.6
-    },
-    "rcatorce": {
-        name: "Real de Catorce",
-        name_english: "Real de Catorce",
-        code: "mx-slp",
-        relative_radius: 0.6
     },
     "riogrande": {
         name: "Río Grande",
@@ -8299,17 +7549,35 @@ var country_properties_mexico = {
         code: "mx-slp",
         relative_radius: 0.6
     },
+    "ruiz": {
+        name: "Ruiz",
+        name_english: "Ruiz",
+        code: "mx-nay",
+        relative_radius: 0.65
+    },
+    "sabinas": {
+        name: "Sabinas",
+        name_english: "Sabinas",
+        code: "mx-coa",
+        relative_radius: 0.6
+    },
+    "sabinhgo": {
+        name: "Sabinas Hidalgo",
+        name_english: "Sabinas Hidalgo",
+        code: "mx-nle",
+        relative_radius: 0.65
+    },
     "saltillo": {
         name: "Saltillo",
         name_english: "Saltillo",
         code: "mx-coa",
         relative_radius: 0.6
     },
-    "san_felipe": {
-        name: "San Felípe",
-        name_english: "San Felípe",
+    "san_quintin": {
+        name: "San Quintín",
+        name_english: "San Quintín",
         code: "mx-bcn",
-        relative_radius: 0.6
+        relative_radius: 0.7
     },
     "sanblas": {
         name: "San Blas",
@@ -8329,18 +7597,6 @@ var country_properties_mexico = {
         code: "mx-son",
         relative_radius: 0.5
     },
-    "santa_ana": {
-        name: "Santa Ana",
-        name_english: "Santa Ana",
-        code: "mx-son",
-        relative_radius: 0.6
-    },
-    "santa_rosa": {
-        name: "Santa Rosalía",
-        name_english: "Santa Rosalía",
-        code: "mx-bcs",
-        relative_radius: 0.8
-    },
     "santiagopap": {
         name: "Santiago Papasquiaro",
         name_english: "Santiago Papasquiaro",
@@ -8359,35 +7615,17 @@ var country_properties_mexico = {
         code: "mx-son",
         relative_radius: 0.4
     },
-    "stamaoro": {
-        name: "Santa María del Oro",
-        name_english: "Santa María del Oro",
-        code: "mx-dur",
-        relative_radius: 0.6
-    },
-    "stamariar": {
-        name: "Santa María del Rio",
-        name_english: "Santa María del Rio",
-        code: "mx-slp",
-        relative_radius: 0.6
-    },
-    "tamazula": {
-        name: "Tamazula",
-        name_english: "Tamazula",
-        code: "mx-dur",
-        relative_radius: 0.6
-    },
     "tamazunchale": {
         name: "Tamazunchale",
         name_english: "Tamazunchale",
         code: "mx-slp",
         relative_radius: 0.6
     },
-    "tecuala": {
-        name: "Tecuala",
-        name_english: "Tecuala",
-        code: "mx-nay",
-        relative_radius: 0.6
+    "tampico": {
+        name: "Tampico",
+        name_english: "Tampico",
+        code: "mx-tam",
+        relative_radius: 1.0
     },
     "tepic": {
         name: "Tepic",
@@ -8396,8 +7634,8 @@ var country_properties_mexico = {
         relative_radius: 0.6
     },
     "tijuana": {
-        name: "San Diego/Tijuana",
-        name_english: "San Diego/Tijuana",
+        name: "Tijuana",
+        name_english: "Tijuana",
         code: "mx-bcn",
         relative_radius: 0.6
     },
@@ -8419,12 +7657,6 @@ var country_properties_mexico = {
         code: "mx-chh",
         relative_radius: 0.6
     },
-    "v_ahumada": {
-        name: "Villa Ahumada",
-        name_english: "Villa Ahumada",
-        code: "mx-chh",
-        relative_radius: 0.8
-    },
     "valles": {
         name: "Ciudad Valles",
         name_english: "Ciudad Valles",
@@ -8435,30 +7667,6 @@ var country_properties_mexico = {
         name: "Durango",
         name_english: "Durango",
         code: "mx-dur",
-        relative_radius: 0.6
-    },
-    "venegas": {
-        name: "Vanegas",
-        name_english: "Vanegas",
-        code: "mx-slp",
-        relative_radius: 0.6
-    },
-    "villa_g": {
-        name: "Villa de Guadalupe",
-        name_english: "Villa de Guadalupe",
-        code: "mx-slp",
-        relative_radius: 0.6
-    },
-    "villanueva": {
-        name: "Villanueva",
-        name_english: "Villanueva",
-        code: "mx-zac",
-        relative_radius: 0.6
-    },
-    "vzaragoza": {
-        name: "Villa Zaragoza",
-        name_english: "Villa Zaragoza",
-        code: "mx-slp",
         relative_radius: 0.6
     },
     "yecora": {
@@ -8472,7 +7680,7 @@ var country_properties_mexico = {
         name_english: "Zacatecas",
         code: "mx-zac",
         relative_radius: 0.6
-    },
+    }
 };
 
 var city_properties_mexico = {
@@ -8485,10 +7693,6 @@ var city_properties_mexico = {
     "aguasca": {
         relative_whitenoise: 0.85
     },
-    "aldama": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
     "ameca": {
         relative_whitenoise: 0.95
     },
@@ -8498,15 +7702,8 @@ var city_properties_mexico = {
     "ascension": {
         relative_whitenoise: 0.85
     },
-    "basas": {
-        relative_whitenoise: 0.85
-    },
-    "batopil": {
-        relative_whitenoise: 0.85
-    },
-    "boycona": {
-        relative_radius: 0.4,
-        relative_whitenoise: 0.85
+    "baja_cali_sur": {
+        relative_whitenoise: 1
     },
     "buenvent": {
         relative_whitenoise: 0.85
@@ -8517,10 +7714,6 @@ var city_properties_mexico = {
     "caborca": {
         relative_whitenoise: 0.85
     },
-    "calvillo": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
     "camargo": {
 		relative_radius: 0.8,
         relative_whitenoise: 0.85
@@ -8528,64 +7721,31 @@ var city_properties_mexico = {
     "cananea": {
         relative_whitenoise: 0.85
     },
-    "canatlan": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "canelas": {
-        relative_whitenoise: 0.85
-    },
-    "cd_constit": {
-		relative_radius: 1.0,
+    "cd_acuña": {
         relative_whitenoise: 0.85
     },
     "cd_cuauh": {
         relative_whitenoise: 0.85
     },
-    "cd_insurgen": {
-		relative_radius: 1.0,
+    "cd_juárez": {
+        relative_whitenoise: 0.85
+    },
+    "cd_mante": {
         relative_whitenoise: 0.85
     },
     "cd_obregon": {
         relative_whitenoise: 0.85
     },
-    "cedral": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "cerritos": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "charcas": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
     "chihuahua": {
-        relative_whitenoise: 0.85
-    },
-    "ciro": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "ciucoahuila": {
-		relative_radius: 0.8,
         relative_whitenoise: 0.85
     },
     "colotlan": {
         relative_whitenoise: 0.85
     },
-    "compostela": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
     "conchaoro": {
         relative_whitenoise: 0.85
     },
-    "cosala": {
-        relative_whitenoise: 0.85
-    },
-    "cuencame": {
+    "cuatroc": {
         relative_whitenoise: 0.95
     },
     "culiacan": {
@@ -8594,38 +7754,10 @@ var city_properties_mexico = {
     "delicias": {
         relative_whitenoise: 0.85
     },
-    "ebano": {
-        relative_whitenoise: 0.85
-    },
-    "el_rosario": {
-        relative_whitenoise: 0.85
-    },
-    "el_salto": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "elnaranjo": {
-        relative_whitenoise: 0.85
-    },
-    "encar": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.95
-    },
     "ensenada": {
         relative_whitenoise: 0.85
     },
     "fresnillo": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "gomez_p": {
-        relative_radius: 0.4,
-        relative_whitenoise: 0.95
-    },
-    "gpeical": {
-        relative_whitenoise: 0.85
-    },
-    "gpevictoria": {
 		relative_radius: 0.8,
         relative_whitenoise: 0.85
     },
@@ -8635,22 +7767,11 @@ var city_properties_mexico = {
     "guadalajara": {
         relative_whitenoise: 0.95
     },
-    "guamuchil": {
-		relative_radius: 0.5,
-        relative_whitenoise: 0.85
-    },
-    "guanacevi": {
-        relative_whitenoise: 0.85
-    },
     "guasave": {
 		relative_radius: 0.8,
         relative_whitenoise: 0.85
     },
     "guaymas": {
-        relative_whitenoise: 0.85
-    },
-    "guerrero_ne": {
-		relative_radius: 0.8,
         relative_whitenoise: 0.85
     },
     "h_nogales": {
@@ -8659,25 +7780,7 @@ var city_properties_mexico = {
     "hermosillo": {
         relative_whitenoise: 0.85
     },
-    "huazamota": {
-        relative_whitenoise: 0.85
-    },
-    "huejuq": {
-        relative_whitenoise: 0.85
-    },
-    "illescas": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "ixtlan_rio": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.95
-    },
     "jalpa": {
-        relative_whitenoise: 0.85
-    },
-    "jerez": {
-		relative_radius: 0.8,
         relative_whitenoise: 0.85
     },
     "jesusma": {
@@ -8689,34 +7792,16 @@ var city_properties_mexico = {
     "la_paz": {
         relative_whitenoise: 0.85
     },
-    "lacruz": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "laperla": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
     "loreto": {
 		relative_radius: 0.8,
         relative_whitenoise: 0.85
     },
-    "los_barriles": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
     "los_mochis": {
+        relative_radius: 1.1,
         relative_whitenoise: 0.85
     },
     "magdalenak": {
 		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "maiz": {
-		relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "mapimi": {
         relative_whitenoise: 0.85
     },
     "matehuala": {
@@ -8728,14 +7813,13 @@ var city_properties_mexico = {
     "mexicali": {
         relative_whitenoise: 0.85
     },
-    "mezquital": {
-        relative_whitenoise: 0.95
-    },
     "moctezuma": {
         relative_whitenoise: 0.85
     },
-    "moctezumaslp": {
-		relative_radius: 0.8,
+    "monclova": {
+        relative_whitenoise: 0.95
+    },
+    "monterrey": {
         relative_whitenoise: 0.85
     },
     "nacozari": {
@@ -8748,14 +7832,13 @@ var city_properties_mexico = {
     "nvo_casas": {
         relative_whitenoise: 0.85
     },
+    "nvo_laredo": {
+        relative_whitenoise: 0.85
+    },
     "nvo_vallarta": {
         relative_whitenoise: 0.85
     },
     "ojinaga": {
-        relative_whitenoise: 0.85
-    },
-    "ojuelos": {
-        relative_radius: 0.8,
         relative_whitenoise: 0.85
     },
     "parral": {
@@ -8764,29 +7847,13 @@ var city_properties_mexico = {
     "parras": {
         relative_whitenoise: 0.95
     },
-    "pinos": {
-        relative_radius: 0.8,
+    "piedras_negras": {
         relative_whitenoise: 0.85
     },
     "puerto_pena": {
         relative_whitenoise: 0.85
     },
-    "puerto_sanc": {
-        relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "punta_abreo": {
-        relative_radius: 1.0,
-        relative_whitenoise: 0.85
-    },
     "punta_prie": {
-        relative_whitenoise: 0.85
-    },
-    "ramosar": {
-        relative_radius: 1.0,
-        relative_whitenoise: 0.95
-    },
-    "rcatorce": {
         relative_whitenoise: 0.85
     },
     "riogrande": {
@@ -8795,10 +7862,19 @@ var city_properties_mexico = {
     "rioverde": {
         relative_whitenoise: 0.85
     },
+    "ruiz": {
+        relative_whitenoise: 0.85
+    },
+    "sabinas": {
+        relative_whitenoise: 0.95
+    },
+    "sabinhgo": {
+        relative_whitenoise: 0.95
+    },
     "saltillo": {
         relative_whitenoise: 0.95
     },
-    "san_felipe": {
+    "san_quintin": {
         relative_whitenoise: 0.85
     },
     "sanblas": {
@@ -8811,14 +7887,6 @@ var city_properties_mexico = {
         relative_radius: 0.8,
         relative_whitenoise: 0.85
     },
-    "santa_ana": {
-        relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "santa_rosa": {
-        relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
     "santiagopap": {
         relative_whitenoise: 0.85
     },
@@ -8828,22 +7896,10 @@ var city_properties_mexico = {
     "sonoyta": {
         relative_whitenoise: 0.85
     },
-    "stamaoro": {
-        relative_whitenoise: 0.85
-    },
-    "stamariar": {
-        relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "tamazula": {
-        relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
     "tamazunchale": {
         relative_whitenoise: 0.85
     },
-    "tecuala": {
-        relative_radius: 0.8,
+    "tampico": {
         relative_whitenoise: 0.85
     },
     "tepic": {
@@ -8862,30 +7918,10 @@ var city_properties_mexico = {
     "urique": {
         relative_whitenoise: 0.85
     },
-    "v_ahumada": {
-        relative_radius: 0.6,
-        relative_whitenoise: 1.0
-    },
     "valles": {
         relative_whitenoise: 0.85
     },
     "vdurango": {
-        relative_whitenoise: 0.85
-    },
-    "venegas": {
-        relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "villa_g": {
-        relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "villanueva": {
-        relative_radius: 0.8,
-        relative_whitenoise: 0.85
-    },
-    "vzaragoza": {
-        relative_radius: 0.8,
         relative_whitenoise: 0.85
     },
     "yecora": {
@@ -8894,353 +7930,217 @@ var city_properties_mexico = {
     "zacatecas": {
         relative_radius: 0.8,
         relative_whitenoise: 0.85
-    },
+    }
 };
 
 var cities_mexico = [
     {
-      "gameName": "acaponeta",
-      "realName": "Acaponeta",
-      "country": "acaponeta",
-      "x": "-49634.9",
-      "y": "57.8359",
-      "z": "92334.3"
+        "gameName": "acaponeta",
+        "realName": "Acaponeta",
+        "country": "acaponeta",
+        "x": "-49634.9",
+        "y": "57.8359",
+        "z": "92334.3"
     },
     {
-      "gameName": "agua_prieta",
-      "realName": "Agua Prieta",
-      "country": "agua_prieta",
-      "x": "-65394.4",
-      "y": "120.129",
-      "z": "39217.9"
+        "gameName": "agua_prieta",
+        "realName": "Agua Prieta",
+        "country": "agua_prieta",
+        "x": "-65394.4",
+        "y": "120.129",
+        "z": "39217.9"
     },
     {
-      "gameName": "aguasca",
-      "realName": "Aguascalientes",
-      "country": "aguasca",
-      "x": "-34084.9",
-      "y": "133.391",
-      "z": "97712.8"
+        "gameName": "aguasca",
+        "realName": "Aguascalientes",
+        "country": "aguasca",
+        "x": "-34084.9",
+        "y": "133.391",
+        "z": "97712.8"
     },
     {
-      "gameName": "aldama",
-      "realName": "Juan Aldama",
-      "country": "chihuahua",
-      "x": "-48410.2",
-      "y": "100.762",
-      "z": "50661.1"
+        "gameName": "ameca",
+        "realName": "Ameca",
+        "country": "ameca",
+        "x": "-45870.8",
+        "y": "130",
+        "z": "105172"
     },
     {
-      "gameName": "ameca",
-      "realName": "Ameca",
-      "country": "ameca",
-      "x": "-45870.8",
-      "y": "130",
-      "z": "105172"
+        "gameName": "arivechi",
+        "realName": "Arivechi",
+        "country": "arivechi",
+        "x": "-64595.3",
+        "y": "63.9609",
+        "z": "49911.9"
     },
     {
-      "gameName": "arivechi",
-      "realName": "Arivechi",
-      "country": "arivechi",
-      "x": "-64595.3",
-      "y": "63.9609",
-      "z": "49911.9"
+        "gameName": "ascension",
+        "realName": "Ascensión",
+        "country": "ascension",
+        "x": "-56361.9",
+        "y": "140.813",
+        "z": "42160.6"
     },
     {
-      "gameName": "ascension",
-      "realName": "Ascensión",
-      "country": "ascension",
-      "x": "-56361.9",
-      "y": "140.813",
-      "z": "42160.6"
+        "gameName": "baja_cali_sur",
+        "realName": "Baja California Sur",
+        "country": "baja_cali_sur",
+        "x": "-95133.8",
+        "y": "134.258",
+        "z": "54741.5"
     },
     {
-      "gameName": "baja_cali_sur",
-      "realName": "Baja California Sur",
-      "country": "baja_cali_sur",
-      "x": "-95133.8",
-      "y": "134.258",
-      "z": "54741.5"
-    },
-    // {
-    //   "gameName": "basas",
-    //   "realName": "Basaseachi",
-    //   "country": "basas",
-    //   "x": "-61744.8",
-    //   "y": "353.867",
-    //   "z": "55995.1"
-    // },
-    // {
-    //   "gameName": "batopil",
-    //   "realName": "Batopilas",
-    //   "country": "batopil",
-    //   "x": "-60167.8",
-    //   "y": "-316.84",
-    //   "z": "63194.3"
-    // },
-    // {
-    //   "gameName": "boycona",
-    //   "realName": "Bocoyna",
-    //   "country": "basas",
-    //   "x": "-58843.1",
-    //   "y": "113.094",
-    //   "z": "58234.3"
-    // },
-    {
-      "gameName": "buenvent",
-      "realName": "San Buenaventura",
-      "country": "buenvent",
-      "x": "-59363.8",
-      "y": "144.988",
-      "z": "48015.3"
+        "gameName": "buenvent",
+        "realName": "San Buenaventura",
+        "country": "buenvent",
+        "x": "-59363.8",
+        "y": "144.988",
+        "z": "48015.3"
     },
     {
-      "gameName": "cabo_sanluc",
-      "realName": "Cabo San Lucas",
-      "country": "cabo_sanluc",
-      "x": "-73303.8",
-      "y": "65.1523",
-      "z": "87060.1"
+        "gameName": "cabo_sanluc",
+        "realName": "Cabo San Lucas",
+        "country": "cabo_sanluc",
+        "x": "-73303.8",
+        "y": "65.1523",
+        "z": "87060.1"
     },
     {
-      "gameName": "caborca",
-      "realName": "Caborca",
-      "country": "caborca",
-      "x": "-81887.7",
-      "y": "70",
-      "z": "37355.9"
+        "gameName": "caborca",
+        "realName": "Caborca",
+        "country": "caborca",
+        "x": "-81887.7",
+        "y": "70",
+        "z": "37355.9"
     },
     {
-      "gameName": "calvillo",
-      "realName": "Calvillo",
-      "country": "aguasca",
-      "x": "-36306.9",
-      "y": "118",
-      "z": "98081.7"
+        "gameName": "camargo",
+        "realName": "Camargo",
+        "country": "camargo",
+        "x": "-46753.6",
+        "y": "43.2422",
+        "z": "61959"
     },
     {
-      "gameName": "camargo",
-      "realName": "Camargo",
-      "country": "camargo",
-      "x": "-46753.6",
-      "y": "43.2422",
-      "z": "61959"
+        "gameName": "camargo",
+        "realName": "Camargo",
+        "country": "camargo",
+        "x": "-46753.6",
+        "y": "43.2422",
+        "z": "61959"
     },
     {
-      "gameName": "camargo",
-      "realName": "Camargo",
-      "country": "delicias",
-      "x": "-46753.6",
-      "y": "43.2422",
-      "z": "61959"
+        "gameName": "cananea",
+        "realName": "Cananea",
+        "country": "cananea",
+        "x": "-69120.9",
+        "y": "129.297",
+        "z": "40193.8"
     },
     {
-      "gameName": "cananea",
-      "realName": "Cananea",
-      "country": "cananea",
-      "x": "-69120.9",
-      "y": "129.297",
-      "z": "40193.8"
+        "gameName": "cd_acuña",
+        "realName": "Ciudad Acuña",
+        "country": "cd_acuña",
+        "x": "-25870",
+        "y": "60.4535",
+        "z": "54884.3"
     },
     {
-      "gameName": "canatlan",
-      "realName": "Canatlán",
-      "country": "vdurango",
-      "x": "-46551",
-      "y": "65.8984",
-      "z": "80756.9"
-    },
-    // {
-    //   "gameName": "canelas",
-    //   "realName": "Canelas",
-    //   "country": "canelas",
-    //   "x": "-52549.8",
-    //   "y": "172.828",
-    //   "z": "76837.7"
-    // },
-    {
-      "gameName": "cd_constit",
-      "realName": "Ciudad Constitución",
-      "country": "baja_cali_sur",
-      "x": "-81092.8",
-      "y": "52.4023",
-      "z": "73674.7"
+        "gameName": "cd_cuauh",
+        "realName": "Cuauhtémoc",
+        "country": "cd_cuauh",
+        "x": "-56051.3",
+        "y": "110.785",
+        "z": "56136.4"
     },
     {
-      "gameName": "cd_cuauh",
-      "realName": "Cuauhtémoc",
-      "country": "cd_cuauh",
-      "x": "-56051.3",
-      "y": "110.785",
-      "z": "56136.4"
+        "gameName": "cd_juárez",
+        "realName": "Ciudad Juárez",
+        "country": "cd_juárez",
+        "x": "-52133.5",
+        "y": "208.994",
+        "z": "40363.8"
     },
     {
-      "gameName": "cd_insurgen",
-      "realName": "Ciudad Insurgentes",
-      "country": "baja_cali_sur",
-      "x": "-85605.8",
-      "y": "52.168",
-      "z": "67951.1"
+        "gameName": "cd_mante",
+        "realName": "Ciudad Mante",
+        "country": "cd_mante",
+        "x": "-13385.63",
+        "y": "100",
+        "z": "93146.31"
     },
     {
-      "gameName": "cd_obregon",
-      "realName": "Ciudad Obregón",
-      "country": "cd_obregon",
-      "x": "-70636.1",
-      "y": "50.0313",
-      "z": "61058.9"
+        "gameName": "cd_obregon",
+        "realName": "Ciudad Obregón",
+        "country": "cd_obregon",
+        "x": "-70636.1",
+        "y": "50.0313",
+        "z": "61058.9"
     },
     {
-      "gameName": "cedral",
-      "realName": "Cedral",
-      "country": "matehuala",
-      "x": "-24881.9",
-      "y": "118.086",
-      "z": "86722.1"
+        "gameName": "chihuahua",
+        "realName": "Chihuahua",
+        "country": "chihuahua",
+        "x": "-52091.8",
+        "y": "100.114",
+        "z": "54247.2"
     },
     {
-      "gameName": "cerritos",
-      "realName": "Cerritos",
-      "country": "rioverde",
-      "x": "-21721.4",
-      "y": "112.969",
-      "z": "96150.3"
+        "gameName": "ciucoahuila",
+        "realName": "Ciudad Coahuila",
+        "country": "mexicali",
+        "x": "-88703.4",
+        "y": "50.2344",
+        "z": "31551"
     },
     {
-      "gameName": "charcas",
-      "realName": "Charcas",
-      "country": "sanluisp",
-      "x": "-27185.1",
-      "y": "124.508",
-      "z": "90552.2"
+        "gameName": "ciucoahuila",
+        "realName": "Ciudad Coahuila",
+        "country": "yuma",
+        "x": "-88703.4",
+        "y": "50.2344",
+        "z": "31551"
     },
     {
-      "gameName": "chihuahua",
-      "realName": "Chihuahua",
-      "country": "chihuahua",
-      "x": "-52091.8",
-      "y": "100.114",
-      "z": "54247.2"
+        "gameName": "colotlan",
+        "realName": "Colotlán",
+        "country": "colotlan",
+        "x": "-39521.7",
+        "y": "110",
+        "z": "95257.5"
     },
     {
-      "gameName": "ciro",
-      "realName": "San Ciro de Acosta",
-      "country": "rioverde",
-      "x": "-20907.8",
-      "y": "118.137",
-      "z": "100003"
+        "gameName": "conchaoro",
+        "realName": "Concepción del Oro",
+        "country": "conchaoro",
+        "x": "-28231.4",
+        "y": "153.504",
+        "z": "82038.7"
     },
     {
-      "gameName": "ciucoahuila",
-      "realName": "Ciudad Coahuila",
-      "country": "mexicali",
-      "x": "-88703.4",
-      "y": "50.2344",
-      "z": "31551"
+        "gameName": "cuatroc",
+        "realName": "Cuatro Cienegas",
+        "country": "cuatroc",
+        "x": "-33126.63",
+        "y": "68",
+        "z": "67535.46"
     },
     {
-      "gameName": "ciucoahuila",
-      "realName": "Ciudad Coahuila",
-      "country": "yuma",
-      "x": "-88703.4",
-      "y": "50.2344",
-      "z": "31551"
+        "gameName": "culiacan",
+        "realName": "Culiacán",
+        "country": "culiacan",
+        "x": "-58924.2",
+        "y": "34.1523",
+        "z": "76832"
     },
     {
-      "gameName": "colotlan",
-      "realName": "Colotlán",
-      "country": "colotlan",
-      "x": "-39521.7",
-      "y": "110",
-      "z": "95257.5"
-    },
-    {
-      "gameName": "compostela",
-      "realName": "Compostela",
-      "country": "tepic",
-      "x": "-47145.5",
-      "y": "140",
-      "z": "100437"
-    },
-    {
-      "gameName": "conchaoro",
-      "realName": "Concepción del Oro",
-      "country": "conchaoro",
-      "x": "-28231.4",
-      "y": "153.504",
-      "z": "82038.7"
-    },
-    // {
-    //   "gameName": "cosala",
-    //   "realName": "Cosalá",
-    //   "country": "cosala",
-    //   "x": "-55158",
-    //   "y": "108.027",
-    //   "z": "80503.4"
-    // },
-    // {
-    //   "gameName": "cuencame",
-    //   "realName": "Cuencamé",
-    //   "country": "cuencame",
-    //   "x": "-39048.1",
-    //   "y": "53.3906",
-    //   "z": "79064.4"
-    // },
-    {
-      "gameName": "culiacan",
-      "realName": "Culiacán",
-      "country": "culiacan",
-      "x": "-58924.2",
-      "y": "34.1523",
-      "z": "76832"
-    },
-    {
-      "gameName": "delicias",
-      "realName": "Delicias",
-      "country": "delicias",
-      "x": "-48038.5",
-      "y": "27.0508",
-      "z": "59106.5"
-    },
-    {
-      "gameName": "ebano",
-      "realName": "Ébano",
-      "country": "ebano",
-      "x": "-12719.3",
-      "y": "88.1094",
-      "z": "96517.6"
-    },
-    // {
-    //   "gameName": "el_rosario",
-    //   "realName": "El Rosario",
-    //   "country": "el_rosario",
-    //   "x": "-96007.1",
-    //   "y": "50.2383",
-    //   "z": "40800.4"
-    // },
-    {
-      "gameName": "el_salto",
-      "realName": "El Salto",
-      "country": "vdurango",
-      "x": "-49104.3",
-      "y": "182.605",
-      "z": "84737.7"
-    },
-    {
-      "gameName": "elnaranjo",
-      "realName": "El Naranjo",
-      "country": "elnaranjo",
-      "x": "-15972",
-      "y": "66.4219",
-      "z": "94750.5"
-    },
-    {
-      "gameName": "encar",
-      "realName": "Encarnación de Díaz",
-      "country": "aguasca",
-      "x": "-32417.2",
-      "y": "130.059",
-      "z": "100102"
+        "gameName": "delicias",
+        "realName": "Delicias",
+        "country": "delicias",
+        "x": "-48038.5",
+        "y": "27.0508",
+        "z": "59106.5"
     },
     {
         "gameName": "ensenada",
@@ -9251,733 +8151,517 @@ var cities_mexico = [
         "z": "32962.7"
     },
     {
-      "gameName": "fresnillo",
-      "realName": "Fresnillo",
-      "country": "fresnillo",
-      "x": "-36298.9",
-      "y": "132",
-      "z": "89484.7"
-    },
-    {
-      "gameName": "fresnillo",
-      "realName": "Fresnillo",
-      "country": "zacatecas",
-      "x": "-36298.9",
-      "y": "132",
-      "z": "89484.7"
-    },
-    {
-      "gameName": "gomez_p",
-      "realName": "Gómez Palacio",
-      "country": "torreon",
-      "x": "-38817.5",
-      "y": "82.9336",
-      "z": "75478.9"
-    },
-    // {
-    //   "gameName": "gpeical",
-    //   "realName": "Guadalupe y Calvo",
-    //   "country": "gpeical",
-    //   "x": "-55970.1",
-    //   "y": "137.301",
-    //   "z": "70551.4"
-    // },
-    {
-      "gameName": "gpevictoria",
-      "realName": "Guadalupe Victoria",
-      "country": "vdurango",
-      "x": "-42041",
-      "y": "52.8438",
-      "z": "81972.1"
-    },
-    {
-      "gameName": "guachoch",
-      "realName": "Guachochi",
-      "country": "guachoch",
-      "x": "-57713.7",
-      "y": "381.328",
-      "z": "66510.7"
-    },
-    {
-      "gameName": "guadalajara",
-      "realName": "Guadalajara",
-      "country": "guadalajara",
-      "x": "-41375.5",
-      "y": "208.662",
-      "z": "104074"
-    },
-    {
-      "gameName": "guamuchil",
-      "realName": "Guamúchil",
-      "country": "los_mochis",
-      "x": "-61624.6",
-      "y": "46.9258",
-      "z": "74681"
-    },
-    // {
-    //   "gameName": "guanacevi",
-    //   "realName": "Guanaceví",
-    //   "country": "guanacevi",
-    //   "x": "-52316",
-    //   "y": "130.902",
-    //   "z": "72506.4"
-    // },
-    {
-      "gameName": "guasave",
-      "realName": "Guasave",
-      "country": "guasave",
-      "x": "-64504.9",
-      "y": "52.6367",
-      "z": "72909.2"
-    },
-    {
-      "gameName": "guasave",
-      "realName": "Guasave",
-      "country": "los_mochis",
-      "x": "-64504.9",
-      "y": "52.6367",
-      "z": "72909.2"
-    },
-    // {
-    //   "gameName": "guaymas",
-    //   "realName": "Guaymas",
-    //   "country": "guaymas",
-    //   "x": "-75161.3",
-    //   "y": "57.918",
-    //   "z": "56623.3"
-    // },
-    {
-      "gameName": "guerrero_ne",
-      "realName": "Guerrero Negro",
-      "country": "baja_cali_sur",
-      "x": "-90866.2",
-      "y": "79.3672",
-      "z": "54339.1"
-    },
-    // {
-    //   "gameName": "huazamota",
-    //   "realName": "Huazamota",
-    //   "country": "huazamota",
-    //   "x": "-45749",
-    //   "y": "-16.3438",
-    //   "z": "91863.7"
-    // },
-    // {
-    //   "gameName": "huejuq",
-    //   "realName": "Huejuquilla",
-    //   "country": "huejuq",
-    //   "x": "-41910.4",
-    //   "y": "100",
-    //   "z": "91370.9"
-    // },
-    {
-      "gameName": "h_nogales",
-      "realName": "Heróica Nogales",
-      "country": "h_nogales",
-      "x": "-72031.8",
-      "y": "95.4336",
-      "z": "39032.1"
-    },
-    {
-      "gameName": "hermosillo",
-      "realName": "Hermosillo",
-      "country": "hermosillo",
-      "x": "-73603.3",
-      "y": "49.9297",
-      "z": "50492.1"
-    },
-    {
-      "gameName": "illescas",
-      "realName": "Illescas",
-      "country": "zacatecas",
-      "x": "-31647.1",
-      "y": "146.738",
-      "z": "89753"
-    },
-    {
-      "gameName": "ixtlan_rio",
-      "realName": "Ixtlán del Río",
-      "country": "tepic",
-      "x": "-44137",
-      "y": "159.965",
-      "z": "99933.2"
-    },
-    {
-      "gameName": "jalpa",
-      "realName": "Jalpa",
-      "country": "jalpa",
-      "x": "-38033.5",
-      "y": "85.5391",
-      "z": "99312.3"
-    },
-    {
-      "gameName": "jerez",
-      "realName": "Jerez de García Salinas",
-      "country": "zacatecas",
-      "x": "-37503.1",
-      "y": "124.91",
-      "z": "93193.4"
-    },
-    // {
-    //   "gameName": "jesusma",
-    //   "realName": "Jesús María",
-    //   "country": "jesusma",
-    //   "x": "-45786.7",
-    //   "y": "8.98438",
-    //   "z": "93429.3"
-    // },
-    {
-      "gameName": "jimenez",
-      "realName": "Ciudad Jiménez",
-      "country": "jimenez",
-      "x": "-45481.6",
-      "y": "50.6445",
-      "z": "65762.4"
-    },
-    {
-      "gameName": "la_paz",
-      "realName": "La Paz",
-      "country": "la_paz",
-      "x": "-74741.2",
-      "y": "65.7773",
-      "z": "79135.7"
-    },
-    {
-      "gameName": "lacruz",
-      "realName": "La Cruz",
-      "country": "mazatlan",
-      "x": "-56966.7",
-      "y": "50.7227",
-      "z": "83215.3"
-    },
-    {
-      "gameName": "laperla",
-      "realName": "La Perla",
-      "country": "delicias",
-      "x": "-42553",
-      "y": "76.7148",
-      "z": "58949.1"
-    },
-    {
-      "gameName": "loreto",
-      "realName": "Loreto",
-      "country": "loreto",
-      "x": "-78850.3",
-      "y": "50",
-      "z": "68185.9"
-    },
-    {
-      "gameName": "loreto",
-      "realName": "Loreto",
-      "country": "baja_cali_sur",
-      "x": "-78850.3",
-      "y": "50",
-      "z": "68185.9"
-    },
-    {
-      "gameName": "los_barriles",
-      "realName": "Los Barriles",
-      "country": "cabo_sanluc",
-      "x": "-72301.5",
-      "y": "64.6563",
-      "z": "81982.4"
-    },
-    {
-      "gameName": "los_mochis",
-      "realName": "Los Mochis",
-      "country": "los_mochis",
-      "x": "-67797",
-      "y": "82.9336",
-      "z": "69818.5"
-    },
-    {
-      "gameName": "magdalenak",
-      "realName": "Magdalena de Kino",
-      "country": "magdalenak",
-      "x": "-75137.9",
-      "y": "109.477",
-      "z": "43157.5"
-    },
-    {
-      "gameName": "magdalenak",
-      "realName": "Magdalena de Kino",
-      "country": "h_nogales",
-      "x": "-75137.9",
-      "y": "109.477",
-      "z": "43157.5"
-    },
-    {
-      "gameName": "maiz",
-      "realName": "Ciudad del Maíz",
-      "country": "rioverde",
-      "x": "-19190.1",
-      "y": "123",
-      "z": "95666.4"
-    },
-    // {
-    //   "gameName": "mapimi",
-    //   "realName": "Mapimí",
-    //   "country": "mapimi",
-    //   "x": "-41951.6",
-    //   "y": "70",
-    //   "z": "73071.1"
-    // },
-    {
-      "gameName": "matehuala",
-      "realName": "Matehuala",
-      "country": "matehuala",
-      "x": "-24749.5",
-      "y": "114.105",
-      "z": "87939.7"
-    },
-    {
-      "gameName": "mazatlan",
-      "realName": "Mazatlán",
-      "country": "mazatlan",
-      "x": "-54732.3",
-      "y": "52.3203",
-      "z": "87832.3"
-    },
-    {
-      "gameName": "mexicali",
-      "realName": "Mexicali",
-      "country": "mexicali",
-      "x": "-92383.1",
-      "y": "50.1211",
-      "z": "28113.3"
-    },
-    {
-      "gameName": "mezquital",
-      "realName": "Mezquital",
-      "country": "mezquital",
-      "x": "-43981.6",
-      "y": "-29.2656",
-      "z": "87915"
-    },
-    {
-      "gameName": "moctezuma",
-      "realName": "Moctezuma",
-      "country": "moctezuma",
-      "x": "-68328.5",
-      "y": "70.3047",
-      "z": "45879.5"
-    },
-    {
-      "gameName": "moctezumaslp",
-      "realName": "Moctezuma",
-      "country": "sanluisp",
-      "x": "-27109.6",
-      "y": "117.059",
-      "z": "92962.3"
-    },
-    {
-      "gameName": "nacozari",
-      "realName": "Nacozari",
-      "country": "nacozari",
-      "x": "-68180.9",
-      "y": "85.9336",
-      "z": "42257.1"
-    },
-    {
-      "gameName": "navojoa",
-      "realName": "Navojoa",
-      "country": "navojoa",
-      "x": "-68552.6",
-      "y": "50.0195",
-      "z": "64116.6"
-    },
-    {
-      "gameName": "navojoa",
-      "realName": "Navojoa",
-      "country": "cd_obregon",
-      "x": "-68552.6",
-      "y": "50.0195",
-      "z": "64116.6"
-    },
-    {
-      "gameName": "nvo_casas",
-      "realName": "Nuevo Casas Grandes",
-      "country": "nvo_casas",
-      "x": "-58325.3",
-      "y": "140",
-      "z": "44735.5"
-    },
-    {
-      "gameName": "nvo_vallarta",
-      "realName": "Nuevo Vallarta",
-      "country": "nvo_vallarta",
-      "x": "-49966.9",
-      "y": "86.7461",
-      "z": "102900"
-    },
-    {
-      "gameName": "ojinaga",
-      "realName": "Ojinaga",
-      "country": "ojinaga",
-      "x": "-41514.9",
-      "y": "34.8047",
-      "z": "53936.1"
-    },
-    {
-      "gameName": "ojuelos",
-      "realName": "Ojuelos",
-      "country": "sanluisp",
-      "x": "-30366.1",
-      "y": "180",
-      "z": "97724.8"
-    },
-    {
-      "gameName": "parral",
-      "realName": "Parral",
-      "country": "parral",
-      "x": "-49800.4",
-      "y": "110",
-      "z": "66558.9"
-    },
-    {
-      "gameName": "parras",
-      "realName": "Parras",
-      "country": "parras",
-      "x": "-31525.8",
-      "y": "50",
-      "z": "78100.5"
-    },
-    {
-      "gameName": "pinos",
-      "realName": "Pinos",
-      "country": "sanluisp",
-      "x": "-29029.3",
-      "y": "144.211",
-      "z": "94768.1"
-    },
-    {
-      "gameName": "puerto_pena",
-      "realName": "Puerto Peñasco",
-      "country": "puerto_pena",
-      "x": "-84643.3",
-      "y": "78.4609",
-      "z": "34661.3"
-    },
-    {
-      "gameName": "puerto_sanc",
-      "realName": "Puerto San Carlos",
-      "country": "baja_cali_sur",
-      "x": "-84728.6",
-      "y": "50.875",
-      "z": "75038"
-    },
-    {
-      "gameName": "punta_abreo",
-      "realName": "Punta Abreojos",
-      "country": "baja_cali_sur",
-      "x": "-89163.6",
-      "y": "54.3359",
-      "z": "61505.1"
-    },
-    {
-      "gameName": "punta_prie",
-      "realName": "Punta Prieta",
-      "country": "punta_prie",
-      "x": "-89711.4",
-      "y": "47.3906",
-      "z": "48742"
-    },
-    {
-      "gameName": "ramosar",
-      "realName": "Ramos Arizpe",
-      "country": "saltillo",
-      "x": "-26670.7",
-      "y": "56.8164",
-      "z": "74430"
-    },
-    // {
-    //   "gameName": "rcatorce",
-    //   "realName": "Real de Catorce",
-    //   "country": "rcatorce",
-    //   "x": "-26718.7",
-    //   "y": "159.316",
-    //   "z": "87304"
-    // },
-    {
-      "gameName": "riogrande",
-      "realName": "Río Grande",
-      "country": "riogrande",
-      "x": "-36954.9",
-      "y": "86.3477",
-      "z": "84909.9"
-    },
-    {
-      "gameName": "rioverde",
-      "realName": "Río Verde",
-      "country": "rioverde",
-      "x": "-21672.4",
-      "y": "94.5195",
-      "z": "98529.3"
-    },
-    {
-      "gameName": "saltillo",
-      "realName": "Saltillo",
-      "country": "saltillo",
-      "x": "-26367.2",
-      "y": "30",
-      "z": "77681.2"
-    },
-    {
-      "gameName": "sanblas",
-      "realName": "San Blas",
-      "country": "sanblas",
-      "x": "-50755.9",
-      "y": "49.543",
-      "z": "97179.3"
-    },
-    {
-      "gameName": "sanluisp",
-      "realName": "San Luis Potosí",
-      "country": "sanluisp",
-      "x": "-27379.3",
-      "y": "98.7383",
-      "z": "96228.5"
-    },
-    {
-      "gameName": "sanluisrc",
-      "realName": "San Luis Río Colorado",
-      "country": "sanluisrc",
-      "x": "-85822",
-      "y": "50.1211",
-      "z": "30702.9"
-    },
-    {
-      "gameName": "sanluisrc",
-      "realName": "San Luis Río Colorado",
-      "country": "mexicali",
-      "x": "-85822",
-      "y": "50.1211",
-      "z": "30702.9"
-    },
-    {
-      "gameName": "sanluisrc",
-      "realName": "San Luis Río Colorado",
-      "country": "yuma",
-      "x": "-85822",
-      "y": "50.1211",
-      "z": "30702.9"
-    },
-    {
-      "gameName": "santa_ana",
-      "realName": "Santa Ana",
-      "country": "cd_obregon",
-      "x": "-77887.8",
-      "y": "91.8164",
-      "z": "41657.6"
-    },
-    {
-      "gameName": "santa_rosa",
-      "realName": "Santa Rosalía",
-      "country": "baja_cali_sur",
-      "x": "-81985",
-      "y": "55.4961",
-      "z": "59817"
-    },
-    {
-      "gameName": "santiagopap",
-      "realName": "Santiago Papasquiaro",
-      "country": "santiagopap",
-      "x": "-49233.5",
-      "y": "55.8047",
-      "z": "77940.5"
-    },
-    // {
-    //   "gameName": "san_felipe",
-    //   "realName": "San Felípe",
-    //   "country": "san_felipe",
-    //   "x": "-90542.5",
-    //   "y": "50.4297",
-    //   "z": "36321.8"
-    // },
-    {
-      "gameName": "sombre",
-      "realName": "Sombrerete",
-      "country": "sombre",
-      "x": "-39808.1",
-      "y": "53.6172",
-      "z": "86782.2"
-    },
-    {
-      "gameName": "sonoyta",
-      "realName": "Sonoyta",
-      "country": "sonoyta",
-      "x": "-81177.1",
-      "y": "95.7148",
-      "z": "32482.3"
-    },
-    // {
-    //   "gameName": "stamaoro",
-    //   "realName": "Santa María del Oro",
-    //   "country": "stamaoro",
-    //   "x": "-47788",
-    //   "y": "130",
-    //   "z": "71899.9"
-    // },
-    {
-      "gameName": "stamariar",
-      "realName": "Santa María del Rio",
-      "country": "sanluisp",
-      "x": "-25493.9",
-      "y": "103.008",
-      "z": "99220.6"
-    },
-    {
-      "gameName": "tamazula",
-      "realName": "Tamazula",
-      "country": "culiacan",
-      "x": "-55266.3",
-      "y": "46.8047",
-      "z": "78948.5"
-    },
-    {
-      "gameName": "tamazunchale",
-      "realName": "Tamazunchale",
-      "country": "tamazunchale",
-      "x": "-15649.9",
-      "y": "129.145",
-      "z": "100829"
-    },
-    {
-      "gameName": "tecuala",
-      "realName": "Tecuala",
-      "country": "acaponeta",
-      "x": "-51019.6",
-      "y": "61.0508",
-      "z": "93164.7"
-    },
-    {
-      "gameName": "tepic",
-      "realName": "Tepic",
-      "country": "tepic",
-      "x": "-46889.3",
-      "y": "145",
-      "z": "98193.3"
-    },
-    {
-      "gameName": "tijuana",
-      "realName": "San Diego/Tijuana",
-      "country": "san_diego",
-      "x": "-99184.2",
-      "y": "49.7773",
-      "z": "27196.8"
-    },
-    {
-      "gameName": "tlalte",
-      "realName": "Tlaltenango",
-      "country": "tlalte",
-      "x": "-39775.4",
-      "y": "84.0586",
-      "z": "97674.3"
-    },
-    {
-      "gameName": "torreon",
-      "realName": "Torreón",
-      "country": "torreon",
-      "x": "-36404.1",
-      "y": "41.9922",
-      "z": "75795.1"
-    },
-    {
-      "gameName": "v_ahumada",
-      "realName": "Villa Ahumada",
-      "country": "el_paso",
-      "x": "-51593.6",
-      "y": "139.609",
-      "z": "43591.8"
-    },
-    // {
-    //   "gameName": "urique",
-    //   "realName": "Urique",
-    //   "country": "urique",
-    //   "x": "-62632.4",
-    //   "y": "-549.055",
-    //   "z": "62993.2"
-    // },
-    {
-      "gameName": "valles",
-      "realName": "Ciudad Valles",
-      "country": "valles",
-      "x": "-15868.6",
-      "y": "95.6523",
-      "z": "97722.6"
-    },
-    {
-      "gameName": "vdurango",
-      "realName": "Durango",
-      "country": "vdurango",
-      "x": "-45394.6",
-      "y": "40",
-      "z": "84324.4"
-    },
-    {
-      "gameName": "venegas",
-      "realName": "Vanegas",
-      "country": "matehuala",
-      "x": "-26572.9",
-      "y": "119.891",
-      "z": "85806.8"
-    },
-    {
-      "gameName": "villa_g",
-      "realName": "Villa de Guadalupe",
-      "country": "matehuala",
-      "x": "-25183",
-      "y": "100.305",
-      "z": "89954.2"
-    },
-    {
-      "gameName": "villanueva",
-      "realName": "Villanueva",
-      "country": "zacatecas",
-      "x": "-36782.9",
-      "y": "151.527",
-      "z": "95035"
-    },
-    {
-      "gameName": "vzaragoza",
-      "realName": "Villa Zaragoza",
-      "country": "sanluisp",
-      "x": "-25323.1",
-      "y": "117.215",
-      "z": "97196.6"
-    },
-    {
-      "gameName": "yecora",
-      "realName": "Yécora",
-      "country": "yecora",
-      "x": "-65075.4",
-      "y": "238.879",
-      "z": "57626.5"
-    },
-    {
-      "gameName": "zacatecas",
-      "realName": "Zacatecas",
-      "country": "zacatecas",
-      "x": "-33904.4",
-      "y": "150",
-      "z": "92182.5"
-    },
-    {
-      "gameName": "zacatecas",
-      "realName": "Zacatecas",
-      "country": "fresnillo",
-      "x": "-33904.4",
-      "y": "150",
-      "z": "92182.5"
+        "gameName": "fresnillo",
+        "realName": "Fresnillo",
+        "country": "fresnillo",
+        "x": "-36298.9",
+        "y": "132",
+        "z": "89484.7"
+    },
+    {
+        "gameName": "fresnillo",
+        "realName": "Fresnillo",
+        "country": "fresnillo",
+        "x": "-36298.9",
+        "y": "132",
+        "z": "89484.7"
+    },
+    {
+        "gameName": "guachoch",
+        "realName": "Guachochi",
+        "country": "guachoch",
+        "x": "-57713.7",
+        "y": "381.328",
+        "z": "66510.7"
+    },
+    {
+        "gameName": "guadalajara",
+        "realName": "Guadalajara",
+        "country": "guadalajara",
+        "x": "-40732.56",
+        "y": "195",
+        "z": "104415.5"
+    },
+    {
+        "gameName": "guasave",
+        "realName": "Guasave",
+        "country": "guasave",
+        "x": "-64504.9",
+        "y": "52.6367",
+        "z": "72909.2"
+    },
+    {
+        "gameName": "guasave",
+        "realName": "Guasave",
+        "country": "guasave",
+        "x": "-64504.9",
+        "y": "52.6367",
+        "z": "72909.2"
+    },
+    {
+        "gameName": "guaymas",
+        "realName": "Guaymas",
+        "country": "guaymas",
+        "x": "-75161.3",
+        "y": "57.918",
+        "z": "56623.3"
+    },
+    {
+        "gameName": "h_nogales",
+        "realName": "Heróica Nogales",
+        "country": "h_nogales",
+        "x": "-72031.8",
+        "y": "95.4336",
+        "z": "39032.1"
+    },
+    {
+        "gameName": "hermosillo",
+        "realName": "Hermosillo",
+        "country": "hermosillo",
+        "x": "-73603.3",
+        "y": "49.9297",
+        "z": "50492.1"
+    },
+    {
+        "gameName": "jalpa",
+        "realName": "Jalpa",
+        "country": "jalpa",
+        "x": "-38033.5",
+        "y": "85.5391",
+        "z": "99312.3"
+    },
+    {
+        "gameName": "jesusma",
+        "realName": "Jesús María",
+        "country": "jesusma",
+        "x": "-45786.7",
+        "y": "8.98438",
+        "z": "93429.3"
+    },
+    {
+        "gameName": "jimenez",
+        "realName": "Ciudad Jiménez",
+        "country": "jimenez",
+        "x": "-45481.6",
+        "y": "50.6445",
+        "z": "65762.4"
+    },
+    {
+        "gameName": "la_paz",
+        "realName": "La Paz",
+        "country": "la_paz",
+        "x": "-74741.2",
+        "y": "65.7773",
+        "z": "79135.7"
     },
+    {
+        "gameName": "loreto",
+        "realName": "Loreto",
+        "country": "loreto",
+        "x": "-78850.3",
+        "y": "50",
+        "z": "68185.9"
+    },
+    {
+        "gameName": "loreto",
+        "realName": "Loreto",
+        "country": "loreto",
+        "x": "-78850.3",
+        "y": "50",
+        "z": "68185.9"
+    },
+    {
+        "gameName": "los_mochis",
+        "realName": "Los Mochis",
+        "country": "los_mochis",
+        "x": "-67797",
+        "y": "82.9336",
+        "z": "69818.5"
+    },
+    {
+        "gameName": "magdalenak",
+        "realName": "Magdalena de Kino",
+        "country": "magdalenak",
+        "x": "-75137.9",
+        "y": "109.477",
+        "z": "43157.5"
+    },
+    {
+        "gameName": "magdalenak",
+        "realName": "Magdalena de Kino",
+        "country": "magdalenak",
+        "x": "-75137.9",
+        "y": "109.477",
+        "z": "43157.5"
+    },
+    {
+        "gameName": "matehuala",
+        "realName": "Matehuala",
+        "country": "matehuala",
+        "x": "-24749.5",
+        "y": "114.105",
+        "z": "87939.7"
+    },
+    {
+        "gameName": "mazatlan",
+        "realName": "Mazatlán",
+        "country": "mazatlan",
+        "x": "-54732.3",
+        "y": "52.3203",
+        "z": "87832.3"
+    },
+    {
+        "gameName": "mexicali",
+        "realName": "Mexicali",
+        "country": "mexicali",
+        "x": "-92383.1",
+        "y": "50.1211",
+        "z": "28113.3"
+    },
+    {
+        "gameName": "moctezuma",
+        "realName": "Moctezuma",
+        "country": "moctezuma",
+        "x": "-68328.5",
+        "y": "70.3047",
+        "z": "45879.5"
+    },
+    {
+        "gameName": "monclova",
+        "realName": "Monclova",
+        "country": "monclova",
+        "x": "-26449",
+        "y": "56",
+        "z": "66858.89"
+    },
+    {
+        "gameName": "monterrey",
+        "realName": "Monterrey",
+        "country": "monterrey",
+        "x": "-18466.18",
+        "y": "15.89063",
+        "z": "77109.21"
+    },
+    {
+        "gameName": "nacozari",
+        "realName": "Nacozari",
+        "country": "nacozari",
+        "x": "-68180.9",
+        "y": "85.9336",
+        "z": "42257.1"
+    },
+    {
+        "gameName": "navojoa",
+        "realName": "Navojoa",
+        "country": "navojoa",
+        "x": "-68552.6",
+        "y": "50.0195",
+        "z": "64116.6"
+    },
+    {
+        "gameName": "navojoa",
+        "realName": "Navojoa",
+        "country": "navojoa",
+        "x": "-68552.6",
+        "y": "50.0195",
+        "z": "64116.6"
+    },
+    {
+        "gameName": "nvo_casas",
+        "realName": "Nuevo Casas Grandes",
+        "country": "nvo_casas",
+        "x": "-58325.3",
+        "y": "140",
+        "z": "44735.5"
+    },
+    {
+        "gameName": "nvo_laredo",
+        "realName": "Nuevo Laredo",
+        "country": "nvo_laredo",
+        "x": "-19849.3",
+        "y": "65.9697",
+        "z": "66162.1"
+    },
+    {
+        "gameName": "nvo_vallarta",
+        "realName": "Nuevo Vallarta",
+        "country": "nvo_vallarta",
+        "x": "-49966.9",
+        "y": "86.7461",
+        "z": "102900"
+    },
+    {
+        "gameName": "ojinaga",
+        "realName": "Ojinaga",
+        "country": "ojinaga",
+        "x": "-41514.9",
+        "y": "34.8047",
+        "z": "53936.1"
+    },
+    {
+        "gameName": "parral",
+        "realName": "Parral",
+        "country": "parral",
+        "x": "-49800.4",
+        "y": "110",
+        "z": "66558.9"
+    },
+    {
+        "gameName": "parras",
+        "realName": "Parras",
+        "country": "parras",
+        "x": "-31525.8",
+        "y": "50",
+        "z": "78100.5"
+    },
+    {
+        "gameName": "piedras_negras",
+        "realName": "Piedras Negras",
+        "country": "piedras_negras",
+        "x": "-24913",
+        "y": "68",
+        "z": "58186.4"
+    },
+    {
+        "gameName": "puerto_pena",
+        "realName": "Puerto Peñasco",
+        "country": "puerto_pena",
+        "x": "-84643.3",
+        "y": "78.4609",
+        "z": "34661.3"
+    },
+    {
+        "gameName": "punta_prie",
+        "realName": "Punta Prieta",
+        "country": "punta_prie",
+        "x": "-89711.4",
+        "y": "47.3906",
+        "z": "48742"
+    },
+    {
+        "gameName": "riogrande",
+        "realName": "Río Grande",
+        "country": "riogrande",
+        "x": "-36954.9",
+        "y": "86.3477",
+        "z": "84909.9"
+    },
+    {
+        "gameName": "rioverde",
+        "realName": "Río Verde",
+        "country": "rioverde",
+        "x": "-21672.4",
+        "y": "94.5195",
+        "z": "98529.3"
+    },
+    {
+        "gameName": "ruiz",
+        "realName": "Ruiz",
+        "country": "ruiz",
+        "x": "-49714.808",
+        "y": "0",
+        "z": "94651.277"
+    },
+    {
+        "gameName": "sabinas",
+        "realName": "Sabinas",
+        "country": "sabinas",
+        "x": "-26117.21",
+        "y": "68",
+        "z": "62978.79"
+    },
+    {
+        "gameName": "sabinhgo",
+        "realName": "Sabinas Hidalgo",
+        "country": "sabinhgo",
+        "x": "-21319.01",
+        "y": "-71.03125",
+        "z": "69954.36"
+    },
+    {
+        "gameName": "saltillo",
+        "realName": "Saltillo",
+        "country": "saltillo",
+        "x": "-26367.2",
+        "y": "30",
+        "z": "77681.2"
+    },
+    {
+        "gameName": "san_quintin",
+        "realName": "San Quintín",
+        "country": "san_quintin",
+        "x": "-96915.93",
+        "y": "0",
+        "z": "36852.173"
+    },
+    {
+        "gameName": "sanblas",
+        "realName": "San Blas",
+        "country": "sanblas",
+        "x": "-50755.9",
+        "y": "49.543",
+        "z": "97179.3"
+    },
+    {
+        "gameName": "sanluisp",
+        "realName": "San Luis Potosí",
+        "country": "sanluisp",
+        "x": "-27379.3",
+        "y": "98.7383",
+        "z": "96228.5"
+    },
+    {
+        "gameName": "sanluisrc",
+        "realName": "San Luis Río Colorado",
+        "country": "sanluisrc",
+        "x": "-85822",
+        "y": "50.1211",
+        "z": "30702.9"
+    },
+    {
+        "gameName": "sanluisrc",
+        "realName": "San Luis Río Colorado",
+        "country": "sanluisrc",
+        "x": "-85822",
+        "y": "50.1211",
+        "z": "30702.9"
+    },
+    {
+        "gameName": "sanluisrc",
+        "realName": "San Luis Río Colorado",
+        "country": "sanluisrc",
+        "x": "-85822",
+        "y": "50.1211",
+        "z": "30702.9"
+    },
+    {
+        "gameName": "santiagopap",
+        "realName": "Santiago Papasquiaro",
+        "country": "santiagopap",
+        "x": "-49233.5",
+        "y": "55.8047",
+        "z": "77940.5"
+    },
+    {
+        "gameName": "sombre",
+        "realName": "Sombrerete",
+        "country": "sombre",
+        "x": "-39808.1",
+        "y": "53.6172",
+        "z": "86782.2"
+    },
+    {
+        "gameName": "sonoyta",
+        "realName": "Sonoyta",
+        "country": "sonoyta",
+        "x": "-81177.1",
+        "y": "95.7148",
+        "z": "32482.3"
+    },
+    {
+        "gameName": "tamazunchale",
+        "realName": "Tamazunchale",
+        "country": "tamazunchale",
+        "x": "-15649.9",
+        "y": "129.145",
+        "z": "100829"
+    },
+    {
+        "gameName": "tampico",
+        "realName": "Tampico",
+        "country": "tampico",
+        "x": "-7194.797",
+        "y": "58.45313",
+        "z": "95645.83"
+    },
+    {
+        "gameName": "tepic",
+        "realName": "Tepic",
+        "country": "tepic",
+        "x": "-46889.3",
+        "y": "145",
+        "z": "98193.3"
+    },
+    {
+        "gameName": "tijuana",
+        "realName": "Tijuana",
+        "country": "tijuana",
+        "x": "-97822.7",
+        "y": "108.911",
+        "z": "26809.4"
+    },
+    {
+        "gameName": "tlalte",
+        "realName": "Tlaltenango",
+        "country": "tlalte",
+        "x": "-39775.4",
+        "y": "84.0586",
+        "z": "97674.3"
+    },
+    {
+        "gameName": "torreon",
+        "realName": "Torreón",
+        "country": "torreon",
+        "x": "-36404.1",
+        "y": "41.9922",
+        "z": "75795.1"
+    },
+    {
+        "gameName": "urique",
+        "realName": "Urique",
+        "country": "urique",
+        "x": "-60709.1",
+        "y": "0",
+        "z": "62697.865"
+    },
+    {
+        "gameName": "valles",
+        "realName": "Ciudad Valles",
+        "country": "valles",
+        "x": "-15868.6",
+        "y": "95.6523",
+        "z": "97722.6"
+    },
+    {
+        "gameName": "vdurango",
+        "realName": "Durango",
+        "country": "vdurango",
+        "x": "-45394.6",
+        "y": "40",
+        "z": "84324.4"
+    },
+    {
+        "gameName": "yecora",
+        "realName": "Yécora",
+        "country": "yecora",
+        "x": "-65075.4",
+        "y": "238.879",
+        "z": "57626.5"
+    },
+    {
+        "gameName": "zacatecas",
+        "realName": "Zacatecas",
+        "country": "zacatecas",
+        "x": "-33904.4",
+        "y": "150",
+        "z": "92182.5"
+    },
+    {
+        "gameName": "zacatecas",
+        "realName": "Zacatecas",
+        "country": "zacatecas",
+        "x": "-33904.4",
+        "y": "150",
+        "z": "92182.5"
+    }
 ];
 
 var country_properties_c2c = {
-    "alabama": {
-        name: "alabama",
-        name_english: "alabama",
-        code: "us-al",
-        relative_radius: 0.9
+    "akron_oh": {
+        name: "Akron",
+        name_english: "Akron",
+        code: "us-oh",
+        relative_radius: 0.7
     },
     "albany": {
         name: "albany",
@@ -10117,6 +8801,12 @@ var country_properties_c2c = {
         code: "us-nd",
         relative_radius: 0.5
     },
+    "brunswick_ga": {
+        name: "Brunswick",
+        name_english: "Brunswick",
+        code: "us-ga",
+        relative_radius: 0.65
+    },
     "buffalo_ny": {
         name: "buffalo_ny",
         name_english: "buffalo_ny",
@@ -10201,12 +8891,6 @@ var country_properties_c2c = {
         code: "us-oh",
         relative_radius: 0.7
     },
-    "connecticut": {
-        name: "connecticut",
-        name_english: "connecticut",
-        code: "us-ct",
-        relative_radius: 1.0
-    },
     "cookeville_tn": {
         name: "cookeville_tn",
         name_english: "cookeville_tn",
@@ -10230,12 +8914,6 @@ var country_properties_c2c = {
         name_english: "Daytona Beach",
         code: "us-fl",
         relative_radius: 0.7
-    },
-    "delaware": {
-        name: "delaware",
-        name_english: "delaware",
-        code: "us-de",
-        relative_radius: 1.2
     },
     "detroit": {
         name: "detroit",
@@ -10333,12 +9011,6 @@ var country_properties_c2c = {
         code: "us-sc",
         relative_radius: 0.7
     },
-    "florida": {
-        name: "florida",
-        name_english: "florida",
-        code: "us-fl",
-        relative_radius: 0.9
-    },
     "fort_myers_fl": {
         name: "Fort Myers",
         name_english: "Fort Myers",
@@ -10363,17 +9035,11 @@ var country_properties_c2c = {
         code: "us-fl",
         relative_radius: 0.8
     },
-    "georgetown_sc": {
-        name: "Georgetown",
-        name_english: "Georgetown",
-        code: "us-sc",
-        relative_radius: 0.6
-    },
-    "georgia": {
-        name: "georgia",
-        name_english: "georgia",
-        code: "us-ga",
-        relative_radius: 0.9
+    "galax_va": {
+        name: "Galax",
+        name_english: "Galax",
+        code: "us-va",
+        relative_radius: 0.65
     },
     "grand_forks": {
         name: "grand_forks",
@@ -10410,6 +9076,12 @@ var country_properties_c2c = {
         name_english: "Greenville",
         code: "us-sc",
         relative_radius: 0.8
+    },
+    "greenwood_ms": {
+        name: "Greenwood",
+        name_english: "Greenwood",
+        code: "us-ms",
+        relative_radius: 0.65
     },
     "grenada_ms": {
         name: "Grenada",
@@ -10507,6 +9179,12 @@ var country_properties_c2c = {
         code: "us-ms",
         relative_radius: 0.5
     },
+    "international_falls": {
+        name: "International Falls",
+        name_english: "International Falls",
+        code: "us-mn",
+        relative_radius: 0.65
+    },
     "ironwood": {
         name: "Ironwood",
         name_english: "Ironwood",
@@ -10554,12 +9232,6 @@ var country_properties_c2c = {
         name_english: "johnstown",
         code: "us-pa",
         relative_radius: 0.7
-    },
-    "kentucky": {
-        name: "kentucky",
-        name_english: "kentucky",
-        code: "us-ky",
-        relative_radius: 0.9
     },
     "key_west": {
         name: "key_west",
@@ -10663,12 +9335,6 @@ var country_properties_c2c = {
         code: "us-wi",
         relative_radius: 0.5
     },
-    "maine": {
-        name: "maine",
-        name_english: "maine",
-        code: "us-me",
-        relative_radius: 1.0
-    },
     "manchester_nh": {
         name: "manchester_nh",
         name_english: "manchester_nh",
@@ -10692,6 +9358,12 @@ var country_properties_c2c = {
         name_english: "Marshall",
         code: "us-mn",
         relative_radius: 0.5
+    },
+    "massena": {
+        name: "Massena",
+        name_english: "Massena",
+        code: "us-ny",
+        relative_radius: 0.65
     },
     "mccomb_ms": {
         name: "McComb",
@@ -10723,12 +9395,6 @@ var country_properties_c2c = {
         code: "us-fl",
         relative_radius: 1.0
     },
-    "michigan": {
-        name: "michigan",
-        name_english: "michigan",
-        code: "us-mi",
-        relative_radius: 1.0
-    },
     "milwaukee": {
         name: "milwaukee",
         name_english: "milwaukee",
@@ -10741,12 +9407,6 @@ var country_properties_c2c = {
         code: "us-mn",
         relative_radius: 0.8
     },
-    "minnesota": {
-        name: "minnesota",
-        name_english: "minnesota",
-        code: "us-mn",
-        relative_radius: 1.0
-    },
     "minocqua": {
         name: "Minocqua",
         name_english: "Minocqua",
@@ -10758,12 +9418,6 @@ var country_properties_c2c = {
         name_english: "Minot",
         code: "us-nd",
         relative_radius: 0.8
-    },
-    "mississippi": {
-        name: "mississippi",
-        name_english: "mississippi",
-        code: "us-ms",
-        relative_radius: 0.9
     },
     "mobile": {
         name: "mobile",
@@ -10795,11 +9449,11 @@ var country_properties_c2c = {
         code: "us-tn",
         relative_radius: 0.8
     },
-    "new_hampshire": {
-        name: "new_hampshire",
-        name_english: "new_hampshire",
-        code: "us-nh",
-        relative_radius: 0.9
+    "new_bedford": {
+        name: "New Bedford",
+        name_english: "New Bedford",
+        code: "us-ma",
+        relative_radius: 0.65
     },
     "new_haven": {
         name: "new_haven",
@@ -10807,41 +9461,23 @@ var country_properties_c2c = {
         code: "us-ct",
         relative_radius: 0.5
     },
-    "new_jersey": {
-        name: "new_jersey",
-        name_english: "new_jersey",
-        code: "us-nj",
-        relative_radius: 0.8
-    },
     "newyork": {
         name: "newyork",
         name_english: "newyork",
         code: "us-ny",
         relative_radius: 0.5
     },
-    "norfolk": {
-        name: "norfolk",
-        name_english: "norfolk",
+    "norfolk_va": {
+        name: "Norfolk",
+        name_english: "Norfolk",
         code: "us-va",
-        relative_radius: 0.8
+        relative_radius: 0.7
     },
-    "north_carolina": {
-        name: "north_carolina",
-        name_english: "north_carolina",
-        code: "us-nc",
-        relative_radius: 0.9
-    },
-    "north_dakota": {
-        name: "north_dakota",
-        name_english: "north_dakota",
-        code: "us-nd",
-        relative_radius: 1.0
-    },
-    "ohio": {
-        name: "ohio",
-        name_english: "ohio",
-        code: "us-oh",
-        relative_radius: 0.8
+    "ogdensburg": {
+        name: "Ogdensburg",
+        name_english: "Ogdensburg",
+        code: "us-ny",
+        relative_radius: 0.65
     },
     "olean_ny": {
         name: "Olean",
@@ -10878,12 +9514,6 @@ var country_properties_c2c = {
         name_english: "parkersburg_wv",
         code: "us-wv",
         relative_radius: 0.7
-    },
-    "pennsylvania": {
-        name: "pennsylvania",
-        name_english: "pennsylvania",
-        code: "us-pa",
-        relative_radius: 1.0
     },
     "pensacola": {
         name: "pensacola",
@@ -11041,12 +9671,6 @@ var country_properties_c2c = {
         code: "us-fl",
         relative_radius: 0.8
     },
-    "tennessee": {
-        name: "tennessee",
-        name_english: "tennessee",
-        code: "us-tn",
-        relative_radius: 0.8
-    },
     "terre_haute": {
         name: "terre_haute",
         name_english: "terre_haute",
@@ -11107,17 +9731,17 @@ var country_properties_c2c = {
         code: "us-ga",
         relative_radius: 0.7
     },
-    "virginia": {
-        name: "virginia",
-        name_english: "virginia",
-        code: "us-va",
-        relative_radius: 0.9
-    },
     "washington_dc": {
         name: "washington_dc",
         name_english: "washington_dc",
         code: "us-md",
         relative_radius: 0.7
+    },
+    "watertown_ny": {
+        name: "Watertown",
+        name_english: "Watertown",
+        code: "us-ny",
+        relative_radius: 0.65
     },
     "wausau_wi": {
         name: "Wausau",
@@ -11131,11 +9755,11 @@ var country_properties_c2c = {
         code: "us-ga",
         relative_radius: 0.6
     },
-    "west_virginia": {
-        name: "west_virginia",
-        name_english: "west_virginia",
-        code: "us-wv",
-        relative_radius: 0.8
+    "west_palm_beach": {
+        name: "West Palm Beach",
+        name_english: "West Palm Beach",
+        code: "us-fl",
+        relative_radius: 0.75
     },
     "williamsport_pa": {
         name: "Williamsport",
@@ -11154,12 +9778,6 @@ var country_properties_c2c = {
         name_english: "Willmar",
         code: "us-mn",
         relative_radius: 0.6
-    },
-    "wilmington_de": {
-        name: "Wilmington",
-        name_english: "Wilmington",
-        code: "us-de",
-        relative_radius: 0.5
     },
     "wilmington_nc": {
         name: "wilmington_nc",
@@ -11190,10 +9808,13 @@ var country_properties_c2c = {
         name_english: "youngstown",
         code: "us-oh",
         relative_radius: 0.8
-    },
+    }
 };
 
 var city_properties_c2c = {
+    "akron_oh": {
+        relative_whitenoise: 0.85
+    },
     "albany": {
         relative_whitenoise: 0.85
     },
@@ -11201,7 +9822,6 @@ var city_properties_c2c = {
         relative_whitenoise: 0.85
     },
     "albert_lea": {
-        relative_radius: 0.5,
         relative_whitenoise: 0.95
     },
     "allentown": {
@@ -11263,6 +9883,9 @@ var city_properties_c2c = {
         relative_whitenoise: 0.85
     },
     "bowman": {
+        relative_whitenoise: 0.85
+    },
+    "brunswick_ga": {
         relative_whitenoise: 0.85
     },
     "buffalo_ny": {
@@ -11381,9 +10004,8 @@ var city_properties_c2c = {
     "gainesville": {
         relative_whitenoise: 0.85
     },
-    "georgetown_sc": {
-		relative_radius: 0.6,
-        relative_whitenoise: 0.95
+    "galax_va": {
+        relative_whitenoise: 0.85
     },
     "grand_forks": {
         relative_whitenoise: 0.85
@@ -11402,6 +10024,9 @@ var city_properties_c2c = {
     },
     "greenville_sc": {
         relative_whitenoise: 0.95
+    },
+    "greenwood_ms": {
+        relative_whitenoise: 0.85
     },
     "grenada_ms": {
         relative_whitenoise: 0.95
@@ -11451,6 +10076,9 @@ var city_properties_c2c = {
     },
     "indianola_ms": {
         relative_whitenoise: 0.95
+    },
+    "international_falls": {
+        relative_whitenoise: 0.85
     },
     "ironwood": {
         relative_whitenoise: 0.85
@@ -11540,6 +10168,9 @@ var city_properties_c2c = {
     "marshall_mn": {
         relative_whitenoise: 0.85
     },
+    "massena": {
+        relative_whitenoise: 0.85
+    },
     "mccomb_ms": {
         relative_whitenoise: 0.85
     },
@@ -11583,18 +10214,20 @@ var city_properties_c2c = {
     "nashville": {
         relative_whitenoise: 0.85
     },
-    "new_haven": {
+    "new_bedford": {
         relative_whitenoise: 0.85
     },
-    "newark": {
-        relative_radius: 0.7,
-        relative_whitenoise: 0.9
+    "new_haven": {
+        relative_whitenoise: 0.85
     },
     "newyork": {
         relative_whitenoise: 0.85
     },
-    "norfolk": {
-        relative_whitenoise: 0.95
+    "norfolk_va": {
+        relative_whitenoise: 0.9
+    },
+    "ogdensburg": {
+        relative_whitenoise: 0.85
     },
     "olean_ny": {
         relative_whitenoise: 0.85
@@ -11655,7 +10288,6 @@ var city_properties_c2c = {
         relative_whitenoise: 0.95
     },
     "rochester_mn": {
-        relative_radius: 0.7,
         relative_whitenoise: 0.85
     },
     "rochester_ny": {
@@ -11699,7 +10331,6 @@ var city_properties_c2c = {
         relative_whitenoise: 0.85
     },
     "thief_river": {
-        relative_radius: 0.85,
         relative_whitenoise: 0.85
     },
     "toledo": {
@@ -11731,11 +10362,17 @@ var city_properties_c2c = {
 		relative_radius: 0.7,
         relative_whitenoise: 0.85
     },
+    "watertown_ny": {
+        relative_whitenoise: 0.85
+    },
     "wausau_wi": {
         relative_whitenoise: 0.85
     },
     "waycross": {
         relative_whitenoise: 0.95
+    },
+    "west_palm_beach": {
+        relative_whitenoise: 0.85
     },
     "williamsport_pa": {
         relative_whitenoise: 0.85
@@ -11744,10 +10381,6 @@ var city_properties_c2c = {
         relative_whitenoise: 0.85
     },
     "willmar": {
-        relative_whitenoise: 0.85
-    },
-    "wilmington_de": {
-        relative_radius: 0.7,
         relative_whitenoise: 0.85
     },
     "wilmington_nc": {
@@ -11764,10 +10397,18 @@ var city_properties_c2c = {
     },
     "youngstown": {
         relative_whitenoise: 0.85
-    },
+    }
 };
 
 var cities_c2c = [
+    {
+        "gameName": "akron_oh",
+        "realName": "Akron",
+        "country": "akron_oh",
+        "x": "61207.166",
+        "y": "0",
+        "z": "-16563.567"
+    },
     {
         "gameName": "albany",
         "realName": "Albany",
@@ -11783,14 +10424,6 @@ var cities_c2c = [
         "x": "59300.6",
         "y": "124.933",
         "z": "36924.4"
-    },
-    {
-        "gameName": "albert_lea",
-        "realName": "Albert Lea",
-        "country": "albert_lea",
-        "x": "10904.6",
-        "y": "83.034",
-        "z": "-26538.6"
     },
     {
         "gameName": "albert_lea",
@@ -11891,7 +10524,7 @@ var cities_c2c = [
     {
         "gameName": "baltimore",
         "realName": "Baltimore",
-        "country": "washington_dc",
+        "country": "baltimore",
         "x": "83921.1",
         "y": "109.738",
         "z": "-10999.3"
@@ -11969,6 +10602,14 @@ var cities_c2c = [
         "z": "-42021.7"
     },
     {
+        "gameName": "brunswick_ga",
+        "realName": "Brunswick",
+        "country": "brunswick_ga",
+        "x": "70371.349",
+        "y": "0",
+        "z": "38682.425"
+    },
+    {
         "gameName": "buffalo_ny",
         "realName": "Buffalo",
         "country": "buffalo_ny",
@@ -12011,7 +10652,7 @@ var cities_c2c = [
     {
         "gameName": "charleston_wv",
         "realName": "Charleston",
-        "country": "huntington_wv",
+        "country": "charleston_wv",
         "x": "65115.5",
         "y": "190.7539",
         "z": "170.621"
@@ -12123,7 +10764,7 @@ var cities_c2c = [
     {
         "gameName": "daytona_beach",
         "realName": "Daytona Beach",
-        "country": "orlando",
+        "country": "daytona_beach",
         "x": "74529",
         "y": "66.9414",
         "z": "48411.4"
@@ -12289,25 +10930,17 @@ var cities_c2c = [
         "z": "48829"
     },
     {
-        "gameName": "georgetown_sc",
-        "realName": "Georgetown",
-        "country": "myrtlebeach_sc",
-        "x": "78769.9",
-        "y": "91.043",
-        "z": "24070.8"
+        "gameName": "galax_va",
+        "realName": "Galax",
+        "country": "galax_va",
+        "x": "67857.729",
+        "y": "0",
+        "z": "7482.217"
     },
     {
         "gameName": "grand_forks",
         "realName": "Grand Forks",
         "country": "grand_forks",
-        "x": "-3210.07",
-        "y": "201.867",
-        "z": "-51147.3"
-    },
-    {
-        "gameName": "grand_forks",
-        "realName": "Grand Forks",
-        "country": "thief_river",
         "x": "-3210.07",
         "y": "201.867",
         "z": "-51147.3"
@@ -12353,6 +10986,14 @@ var cities_c2c = [
         "z": "21010.3"
     },
     {
+        "gameName": "greenwood_ms",
+        "realName": "Greenwood",
+        "country": "greenwood_ms",
+        "x": "27331.378",
+        "y": "0",
+        "z": "29999.956"
+    },
+    {
         "gameName": "grenada_ms",
         "realName": "Grenada",
         "country": "grenada_ms",
@@ -12387,7 +11028,7 @@ var cities_c2c = [
     {
         "gameName": "harrisburg_pa",
         "realName": "Harrisburg",
-        "country": "lancaster_pa",
+        "country": "harrisburg_pa",
         "x": "81389.3",
         "y": "39.4747",
         "z": "-15847.9"
@@ -12467,7 +11108,7 @@ var cities_c2c = [
     {
         "gameName": "huntington_wv",
         "realName": "Huntington",
-        "country": "charleston_wv",
+        "country": "huntington_wv",
         "x": "58499.1",
         "y": "12.0144",
         "z": "-745.599"
@@ -12495,6 +11136,14 @@ var cities_c2c = [
         "x": "22595.6",
         "y": "84.7766",
         "z": "29521.2"
+    },
+    {
+        "gameName": "international_falls",
+        "realName": "International Falls",
+        "country": "international_falls",
+        "x": "9791.407",
+        "y": "0",
+        "z": "-54239.063"
     },
     {
         "gameName": "ironwood",
@@ -12627,7 +11276,7 @@ var cities_c2c = [
     {
         "gameName": "lancaster_pa",
         "realName": "Lancaster",
-        "country": "harrisburg_pa",
+        "country": "lancaster_pa",
         "x": "85055.5",
         "y": "38.9515",
         "z": "-15908.2"
@@ -12737,6 +11386,14 @@ var cities_c2c = [
         "z": "-31008.85"
     },
     {
+        "gameName": "massena",
+        "realName": "Massena",
+        "country": "massena",
+        "x": "83804.613",
+        "y": "0",
+        "z": "-43115.883"
+    },
+    {
         "gameName": "mccomb_ms",
         "realName": "McComb",
         "country": "mccomb_ms",
@@ -12819,7 +11476,7 @@ var cities_c2c = [
     {
         "gameName": "mobile",
         "realName": "Mobile",
-        "country": "pensacola",
+        "country": "mobile",
         "x": "39248",
         "y": "130.223",
         "z": "45610.4"
@@ -12857,20 +11514,20 @@ var cities_c2c = [
         "z": "13211.2"
     },
     {
+        "gameName": "new_bedford",
+        "realName": "New Bedford",
+        "country": "new_bedford",
+        "x": "104163.281",
+        "y": "0",
+        "z": "-29377.29"
+    },
+    {
         "gameName": "new_haven",
         "realName": "New Haven",
         "country": "new_haven",
         "x": "96746.5",
         "y": "14.3767",
         "z": "-25291.5"
-    },
-    {
-        "gameName": "newark",
-        "realName": "Newark",
-        "country": "newyork",
-        "x": "92101.53",
-        "y": "86.48438",
-        "z": "-21078.79"
     },
     {
         "gameName": "newyork",
@@ -12881,12 +11538,20 @@ var cities_c2c = [
         "z": "-21379.9"
     },
     {
-        "gameName": "norfolk",
+        "gameName": "norfolk_va",
         "realName": "Norfolk",
-        "country": "norfolk",
-        "x": "87689.6",
-        "y": "57.3125",
-        "z": "2326.24"
+        "country": "norfolk_va",
+        "x": "88257.889",
+        "y": "0",
+        "z": "2058.072"
+    },
+    {
+        "gameName": "ogdensburg",
+        "realName": "Ogdensburg",
+        "country": "ogdensburg",
+        "x": "81871.363",
+        "y": "0",
+        "z": "-41437.443"
     },
     {
         "gameName": "olean_ny",
@@ -12947,7 +11612,7 @@ var cities_c2c = [
     {
         "gameName": "pensacola",
         "realName": "Pensacola",
-        "country": "mobile",
+        "country": "pensacola",
         "x": "44251.7",
         "y": "43.8531",
         "z": "45536.2"
@@ -12974,7 +11639,7 @@ var cities_c2c = [
         "country": "port_saint_lucie",
         "x": "79975.3",
         "y": "33.2713",
-        "z": "60176.5",
+        "z": "60176.5"
     },
     {
         "gameName": "portland_me",
@@ -13057,14 +11722,6 @@ var cities_c2c = [
         "z": "-28327"
     },
     {
-        "gameName": "rochester_mn",
-        "realName": "Rochester",
-        "country": "rochester_mn",
-        "x": "15607.5",
-        "y": "93.4564",
-        "z": "-28327"
-    },
-    {
         "gameName": "rochester_ny",
         "realName": "Rochester",
         "country": "rochester_ny",
@@ -13091,7 +11748,7 @@ var cities_c2c = [
     {
         "gameName": "sarasota_fl",
         "realName": "Sarasota",
-        "country": "tampa",
+        "country": "sarasota_fl",
         "x": "69058.5",
         "y": "34.2867",
         "z": "61218.6"
@@ -13185,14 +11842,6 @@ var cities_c2c = [
         "z": "-52463.34"
     },
     {
-        "gameName": "thief_river",
-        "realName": "Thief River Falls",
-        "country": "grand_forks",
-        "x": "-11.85938",
-        "y": "140",
-        "z": "-52463.34"
-    },
-    {
         "gameName": "toledo",
         "realName": "Toledo",
         "country": "toledo",
@@ -13227,7 +11876,7 @@ var cities_c2c = [
     {
         "gameName": "trenton",
         "realName": "Trenton",
-        "country": "philadelphia",
+        "country": "trenton",
         "x": "90566.84",
         "y": "94.36328",
         "z": "-18042.81"
@@ -13275,10 +11924,18 @@ var cities_c2c = [
     {
         "gameName": "washington_dc",
         "realName": "Washington, DC",
-        "country": "baltimore",
+        "country": "washington_dc",
         "x": "82526",
         "y": "130.223",
         "z": "-8588.73"
+    },
+    {
+        "gameName": "watertown_ny",
+        "realName": "Watertown",
+        "country": "watertown_ny",
+        "x": "81019.009",
+        "y": "0",
+        "z": "-36940.88"
     },
     {
         "gameName": "wausau_wi",
@@ -13295,6 +11952,14 @@ var cities_c2c = [
         "x": "65835.8",
         "y": "58.0068",
         "z": "36748"
+    },
+    {
+        "gameName": "west_palm_beach",
+        "realName": "West Palm Beach",
+        "country": "west_palm_beach",
+        "x": "81157.249",
+        "y": "0",
+        "z": "62262.293"
     },
     {
         "gameName": "williamsport_pa",
@@ -13319,14 +11984,6 @@ var cities_c2c = [
         "x": "4040.172",
         "y": "131.918",
         "z": "-34746.53"
-    },
-    {
-        "gameName": "wilmington_de",
-        "realName": "Wilmington",
-        "country": "philadelphia",
-        "x": "87783.61",
-        "y": "100.6758",
-        "z": "-14371.89"
     },
     {
         "gameName": "wilmington_nc",
@@ -13367,10 +12024,22 @@ var cities_c2c = [
         "x": "64949.2",
         "y": "28.8862",
         "z": "-18030.3"
-    },
+    }
 ];
 
 var country_properties_canada = {
+    "abbotsford": {
+        name: "Abbotsford",
+        name_english: "Abbotsford",
+        code: "ca-bc",
+        relative_radius: 0.7
+    },
+    "amqui": {
+        name: "Amqui",
+        name_english: "Amqui",
+        code: "ca-qc",
+        relative_radius: 0.65
+    },
     "baiecomeau": {
         name: "Baie-Comeau",
         name_english: "Baie-Comeau",
@@ -13383,17 +12052,41 @@ var country_properties_canada = {
         code: "ca-on",
         relative_radius: 0.5
     },
+    "barrie": {
+        name: "Barrie",
+        name_english: "Barrie",
+        code: "ca-on",
+        relative_radius: 0.65
+    },
     "belleville": {
         name: "Belleville",
         name_english: "Belleville",
         code: "ca-on",
         relative_radius: 0.6
     },
+    "bonnyville": {
+        name: "Bonnyville",
+        name_english: "Bonnyville",
+        code: "ca-ab",
+        relative_radius: 0.65
+    },
     "bralorne": {
         name: "Bralorne",
         name_english: "Bralorne",
         code: "ca-bc",
         relative_radius: 0.3
+    },
+    "brandon_mb": {
+        name: "Brandon",
+        name_english: "Brandon",
+        code: "ca-mb",
+        relative_radius: 0.65
+    },
+    "brockville": {
+        name: "Brockville",
+        name_english: "Brockville",
+        code: "ca-on",
+        relative_radius: 0.65
     },
     "calgary": {
         name: "Calgary",
@@ -13437,6 +12130,18 @@ var country_properties_canada = {
         code: "ca-qc",
         relative_radius: 1.0
     },
+    "chilliwack": {
+        name: "Chilliwack",
+        name_english: "Chilliwack",
+        code: "ca-bc",
+        relative_radius: 0.7
+    },
+    "cold_lake": {
+        name: "Cold Lake",
+        name_english: "Cold Lake",
+        code: "ca-ab",
+        relative_radius: 0.65
+    },
     "coral_harbour": {
         name: "Coral Harbour",
         name_english: "Coral Harbour",
@@ -13449,11 +12154,23 @@ var country_properties_canada = {
         code: "ca-on",
         relative_radius: 0.6
     },
+    "courtenay": {
+        name: "Courtenay",
+        name_english: "Courtenay",
+        code: "ca-bc",
+        relative_radius: 0.7
+    },
     "cranbrook": {
         name: "Cranbrook",
         name_english: "Cranbrook",
         code: "ca-bc",
         relative_radius: 0.7
+    },
+    "dauphin": {
+        name: "Dauphin",
+        name_english: "Dauphin",
+        code: "ca-mb",
+        relative_radius: 1.2
     },
     "dawsoncreek": {
         name: "Dawson Creek",
@@ -13467,23 +12184,29 @@ var country_properties_canada = {
         code: "ca-bc",
         relative_radius: 1.2
     },
-    "deux-rivieres": {
-        name: "Deux-Rivieres",
-        name_english: "Deux-Rivieres",
-        code: "ca-on",
-        relative_radius: 0.7
-    },
     "dryden": {
         name: "Dryden",
         name_english: "Dryden",
         code: "ca-on",
         relative_radius: 1.2
     },
+    "duncan_bc": {
+        name: "Duncan",
+        name_english: "Duncan",
+        code: "ca-bc",
+        relative_radius: 0.7
+    },
     "edmonton": {
         name: "Edmonton",
         name_english: "Edmonton",
         code: "ca-ab",
         relative_radius: 1.2
+    },
+    "fort_st_john": {
+        name: "Fort St. John",
+        name_english: "Fort St. John",
+        code: "ca-bc",
+        relative_radius: 0.7
     },
     "fortfrances": {
         name: "Fort Frances",
@@ -13533,11 +12256,29 @@ var country_properties_canada = {
         code: "ca-bc",
         relative_radius: 0.8
     },
+    "good_hope_lake": {
+        name: "Good Hope Lake",
+        name_english: "Good Hope Lake",
+        code: "ca-bc",
+        relative_radius: 0.5
+    },
+    "grand_falls_windsor": {
+        name: "Grand Falls-Windsor",
+        name_english: "Grand Falls-Windsor",
+        code: "ca-nl",
+        relative_radius: 0.65
+    },
     "grand_forks_bc": {
         name: "Grand Forks",
         name_english: "Grand Forks",
         code: "ca-bc",
         relative_radius: 0.5
+    },
+    "grande_prairie": {
+        name: "Grande Prairie",
+        name_english: "Grande Prairie",
+        code: "ca-ab",
+        relative_radius: 0.7
     },
     "grandfalls": {
         name: "Grand Falls",
@@ -13575,23 +12316,17 @@ var country_properties_canada = {
         code: "ca-ab",
         relative_radius: 1.35
     },
-    "hope": {
-        name: "Hope",
-        name_english: "Hope",
-        code: "ca-bc",
-        relative_radius: 0.5
-    },
     "houstoncan": {
         name: "Houston",
         name_english: "Houston",
         code: "ca-bc",
         relative_radius: 1.2
     },
-    "iroquoisfall": {
-        name: "Iroquois Falls",
-        name_english: "Iroquois Falls",
-        code: "ca-on",
-        relative_radius: 0.8
+    "invermere": {
+        name: "Invermere",
+        name_english: "Invermere",
+        code: "ca-bc",
+        relative_radius: 0.7
     },
     "iskut": {
         name: "Iskut",
@@ -13622,6 +12357,12 @@ var country_properties_canada = {
         name_english: "Kenora",
         code: "ca-on",
         relative_radius: 0.6
+    },
+    "keremeos": {
+        name: "Keremeos",
+        name_english: "Keremeos",
+        code: "ca-bc",
+        relative_radius: 0.7
     },
     "kindersley": {
         name: "Kindersley",
@@ -13677,6 +12418,12 @@ var country_properties_canada = {
         code: "ca-qc",
         relative_radius: 1.0
     },
+    "lytton": {
+        name: "Lytton",
+        name_english: "Lytton",
+        code: "ca-bc",
+        relative_radius: 0.5
+    },
     "maniwaki": {
         name: "Maniwaki",
         name_english: "Maniwaki",
@@ -13698,7 +12445,7 @@ var country_properties_canada = {
     "medicinehat": {
         name: "Medicine Hat",
         name_english: "Medicine Hat",
-        code: "ca-sk",
+        code: "ca-ab",
         relative_radius: 1.1
     },
     "merrit": {
@@ -13719,17 +12466,17 @@ var country_properties_canada = {
         code: "ca-qc",
         relative_radius: 1.0
     },
+    "moose_jaw": {
+        name: "Moose Jaw",
+        name_english: "Moose Jaw",
+        code: "ca-sk",
+        relative_radius: 1.2
+    },
     "nakina": {
         name: "Nakina",
         name_english: "Nakina",
         code: "ca-on",
         relative_radius: 1.2
-    },
-    "nanaimo": {
-        name: "Nanaimo",
-        name_english: "Nanaimo",
-        code: "ca-bc",
-        relative_radius: 0.6
     },
     "naujaat": {
         name: "Naujaat",
@@ -13747,6 +12494,12 @@ var country_properties_canada = {
         name: "North Bay",
         name_english: "North Bay",
         code: "ca-on",
+        relative_radius: 0.7
+    },
+    "oliver_bc": {
+        name: "Oliver",
+        name_english: "Oliver",
+        code: "ca-bc",
         relative_radius: 0.7
     },
     "orillia": {
@@ -13791,11 +12544,29 @@ var country_properties_canada = {
         code: "ca-on",
         relative_radius: 0.5
     },
+    "penticton": {
+        name: "Penticton",
+        name_english: "Penticton",
+        code: "ca-bc",
+        relative_radius: 0.7
+    },
+    "peterborough": {
+        name: "Peterborough",
+        name_english: "Peterborough",
+        code: "ca-on",
+        relative_radius: 0.7
+    },
     "port_hardy": {
         name: "Port Hardy",
         name_english: "Port Hardy",
         code: "ca-bc",
         relative_radius: 0.8
+    },
+    "powell_river": {
+        name: "Powell River",
+        name_english: "Powell River",
+        code: "ca-bc",
+        relative_radius: 0.7
     },
     "princegeorge": {
         name: "Prince George",
@@ -13851,23 +12622,29 @@ var country_properties_canada = {
         code: "ca-bc",
         relative_radius: 0.9
     },
+    "rimouski": {
+        name: "Rimouski",
+        name_english: "Rimouski",
+        code: "ca-qc",
+        relative_radius: 0.65
+    },
     "rouynnoranda": {
         name: "Rouyn-Noranda",
         name_english: "Rouyn-Noranda",
         code: "ca-qc",
         relative_radius: 1.0
     },
-    "russel": {
-        name: "Russel",
-        name_english: "Russel",
-        code: "ca-mb",
-        relative_radius: 1.2
-    },
     "saguenay": {
         name: "Saguenay",
         name_english: "Saguenay",
         code: "ca-qc",
         relative_radius: 1.2
+    },
+    "salmon_arm": {
+        name: "Salmon Arm",
+        name_english: "Salmon Arm",
+        code: "ca-bc",
+        relative_radius: 0.7
     },
     "saskatoon": {
         name: "Saskatoon",
@@ -13947,6 +12724,12 @@ var country_properties_canada = {
         code: "ca-on",
         relative_radius: 0.8
     },
+    "trail_bc": {
+        name: "Trail",
+        name_english: "Trail",
+        code: "ca-bc",
+        relative_radius: 0.7
+    },
     "truro": {
         name: "Truro",
         name_english: "Truro",
@@ -13965,13 +12748,13 @@ var country_properties_canada = {
         code: "ca-bc",
         relative_radius: 0.6
     },
-    "vancouver_west_bc": {
-        name: "Vancouver",
-        name_english: "Vancouver",
+    "vernon_bc": {
+        name: "Vernon",
+        name_english: "Vernon",
         code: "ca-bc",
-        relative_radius: 0.6
+        relative_radius: 0.7
     },
-	"victoria_bc": {
+    "victoria_bc": {
         name: "Victoria",
         name_english: "Victoria",
         code: "ca-bc",
@@ -14048,20 +12831,44 @@ var country_properties_canada = {
         name_english: "Yellowknife",
         code: "ca-nt",
         relative_radius: 1.5
+    },
+    "yorkton": {
+        name: "Yorkton",
+        name_english: "Yorkton",
+        code: "ca-sk",
+        relative_radius: 1.2
     }
 };
 
 var city_properties_canada = {
+    "abbotsford": {
+        relative_whitenoise: 0.85
+    },
+    "amqui": {
+        relative_whitenoise: 0.85
+    },
     "baiecomeau": {
         relative_whitenoise: 0.95
     },
     "bancroft": {
         relative_whitenoise: 0.95
     },
+    "barrie": {
+        relative_whitenoise: 0.85
+    },
     "belleville": {
         relative_whitenoise: 0.85
     },
+    "bonnyville": {
+        relative_whitenoise: 0.85
+    },
     "bralorne": {
+        relative_whitenoise: 0.85
+    },
+    "brandon_mb": {
+        relative_whitenoise: 0.85
+    },
+    "brockville": {
         relative_whitenoise: 0.85
     },
     "calgary": {
@@ -14079,14 +12886,32 @@ var city_properties_canada = {
     "charlottetown": {
         relative_whitenoise: 0.95
     },
+    "chesterfield_inlet": {
+        relative_whitenoise: 1
+    },
     "chibougamau": {
         relative_whitenoise: 0.95
+    },
+    "chilliwack": {
+        relative_whitenoise: 0.85
+    },
+    "cold_lake": {
+        relative_whitenoise: 0.85
+    },
+    "coral_harbour": {
+        relative_whitenoise: 1
     },
     "cornwall": {
         relative_whitenoise: 0.95
     },
+    "courtenay": {
+        relative_whitenoise: 0.85
+    },
     "cranbrook": {
         relative_whitenoise: 0.95
+    },
+    "dauphin": {
+        relative_whitenoise: 0.85
     },
     "dawsoncreek": {
         relative_whitenoise: 0.95
@@ -14094,15 +12919,17 @@ var city_properties_canada = {
     "deaselake": {
         relative_whitenoise: 0.95
     },
-    "deux-rivieres": {
-		relative_radius: 0.7,
-        relative_whitenoise: 0.95
-    },
     "dryden": {
         relative_whitenoise: 0.95
     },
+    "duncan_bc": {
+        relative_whitenoise: 0.85
+    },
     "edmonton": {
         relative_whitenoise: 0.95
+    },
+    "fort_st_john": {
+        relative_whitenoise: 0.85
     },
     "fortfrances": {
         relative_whitenoise: 0.95
@@ -14122,14 +12949,23 @@ var city_properties_canada = {
     "gaspe": {
         relative_whitenoise: 0.95
     },
-    "gitanyow_bc": {
+    "gitanyow": {
         relative_whitenoise: 0.95
     },
     "golden": {
         relative_whitenoise: 0.95
     },
+    "good_hope_lake": {
+        relative_whitenoise: 0.85
+    },
+    "grand_falls_windsor": {
+        relative_whitenoise: 0.85
+    },
     "grand_forks_bc": {
         relative_whitenoise: 0.95
+    },
+    "grande_prairie": {
+        relative_whitenoise: 0.85
     },
     "grandfalls": {
         relative_whitenoise: 0.95
@@ -14140,7 +12976,7 @@ var city_properties_canada = {
     "hayriver": {
         relative_whitenoise: 0.95
     },
-    "hazelton_bc": {
+    "hazelton": {
         relative_whitenoise: 0.95
     },
     "hearst": {
@@ -14149,14 +12985,11 @@ var city_properties_canada = {
     "highlevel": {
         relative_whitenoise: 0.95
     },
-    "hope": {
-        relative_whitenoise: 0.80
-    },
     "houstoncan": {
         relative_whitenoise: 0.95
     },
-    "iroquoisfall": {
-        relative_whitenoise: 0.95
+    "invermere": {
+        relative_whitenoise: 0.85
     },
     "iskut": {
         relative_whitenoise: 0.95
@@ -14172,6 +13005,9 @@ var city_properties_canada = {
     },
     "kenora": {
         relative_whitenoise: 0.95
+    },
+    "keremeos": {
+        relative_whitenoise: 0.85
     },
     "kindersley": {
         relative_whitenoise: 0.95
@@ -14201,6 +13037,9 @@ var city_properties_canada = {
     "lsquevill": {
         relative_whitenoise: 0.95
     },
+    "lytton": {
+        relative_whitenoise: 0.85
+    },
     "maniwaki": {
         relative_whitenoise: 0.85
     },
@@ -14222,17 +13061,22 @@ var city_properties_canada = {
     "montreal": {
         relative_whitenoise: 0.95
     },
+    "moose_jaw": {
+        relative_whitenoise: 0.85
+    },
     "nakina": {
         relative_whitenoise: 0.95
     },
-    "nanaimo": {
-		relative_radius: 0.6,
-        relative_whitenoise: 0.8
+    "naujaat": {
+        relative_whitenoise: 1
     },
     "new_liskeard": {
         relative_whitenoise: 0.95
     },
     "north_bay": {
+        relative_whitenoise: 0.85
+    },
+    "oliver_bc": {
         relative_whitenoise: 0.85
     },
     "orillia": {
@@ -14256,11 +13100,17 @@ var city_properties_canada = {
     "pembroke": {
         relative_whitenoise: 0.85
     },
+    "penticton": {
+        relative_whitenoise: 0.85
+    },
+    "peterborough": {
+        relative_whitenoise: 0.85
+    },
     "port_hardy": {
         relative_whitenoise: 0.95
     },
-    "prerupert_bc": {
-        relative_whitenoise: 0.95
+    "powell_river": {
+        relative_whitenoise: 0.85
     },
     "princegeorge": {
         relative_whitenoise: 0.95
@@ -14277,20 +13127,8 @@ var city_properties_canada = {
     "radiumhs": {
         relative_whitenoise: 0.95
     },
-    "rc_chester": {
-        relative_whitenoise: 0.85
-    },
-    "rc_coral": {
-        relative_whitenoise: 0.85
-    },
-    "rc_naujaat": {
-        relative_whitenoise: 0.85
-    },
-    "rc_rankin": {
-        relative_whitenoise: 0.85
-    },
-    "rc_whale": {
-        relative_whitenoise: 0.85
+    "rankin_inlet": {
+        relative_whitenoise: 1
     },
     "rdl": {
         relative_whitenoise: 0.95
@@ -14301,14 +13139,17 @@ var city_properties_canada = {
     "revelstoke": {
         relative_whitenoise: 0.95
     },
-    "rouynnoranda": {
-        relative_whitenoise: 0.95
+    "rimouski": {
+        relative_whitenoise: 0.85
     },
-    "russel": {
+    "rouynnoranda": {
         relative_whitenoise: 0.95
     },
     "saguenay": {
         relative_whitenoise: 0.95
+    },
+    "salmon_arm": {
+        relative_whitenoise: 0.85
     },
     "saskatoon": {
         relative_whitenoise: 0.95
@@ -14337,7 +13178,7 @@ var city_properties_canada = {
     "swift": {
         relative_whitenoise: 0.9
     },
-    "terrace_bc": {
+    "terrace": {
         relative_whitenoise: 0.95
     },
     "thunderbay": {
@@ -14349,6 +13190,9 @@ var city_properties_canada = {
     "toronto": {
         relative_whitenoise: 0.75
     },
+    "trail_bc": {
+        relative_whitenoise: 0.85
+    },
     "truro": {
         relative_whitenoise: 0.95
     },
@@ -14358,9 +13202,8 @@ var city_properties_canada = {
     "vancouver_bc": {
         relative_whitenoise: 0.70
     },
-    "vancouver_west_bc": {
-        relative_radius: 1.1,
-        relative_whitenoise: 0.75
+    "vernon_bc": {
+        relative_whitenoise: 0.85
     },
     "victoria_bc": {
         relative_whitenoise: 0.95
@@ -14373,6 +13216,9 @@ var city_properties_canada = {
     },
     "weyburn": {
         relative_whitenoise: 0.85
+    },
+    "whale_cove": {
+        relative_whitenoise: 1
     },
     "whistler": {
         relative_whitenoise: 0.85
@@ -14398,9 +13244,28 @@ var city_properties_canada = {
     "yellowknife": {
         relative_whitenoise: 0.95
     },
+    "yorkton": {
+        relative_whitenoise: 0.85
+    }
 };
 
 var cities_canada = [
+    {
+        "gameName": "abbotsford",
+        "realName": "Abbotsford",
+        "country": "abbotsford",
+        "x": "-97032.493",
+        "y": "0",
+        "z": "-70873.495"
+    },
+    {
+        "gameName": "amqui",
+        "realName": "Amqui",
+        "country": "amqui",
+        "x": "106370.954",
+        "y": "0",
+        "z": "-70224.907"
+    },
     {
         "gameName": "baiecomeau",
         "realName": "Baie-Comeau",
@@ -14418,6 +13283,14 @@ var cities_canada = [
         "z": "-41660.5"
     },
     {
+        "gameName": "barrie",
+        "realName": "Barrie",
+        "country": "barrie",
+        "x": "65621.96",
+        "y": "0",
+        "z": "-36275.642"
+    },
+    {
         "gameName": "belleville",
         "realName": "Belleville",
         "country": "belleville",
@@ -14426,12 +13299,36 @@ var cities_canada = [
         "z": "-36945.2"
     },
     {
+        "gameName": "bonnyville",
+        "realName": "Bonnyville",
+        "country": "bonnyville",
+        "x": "-50125.745",
+        "y": "0",
+        "z": "-90895.22"
+    },
+    {
         "gameName": "bralorne",
         "realName": "Bralorne",
         "country": "bralorne",
         "x": "-96425.97",
         "y": "148.2773",
         "z": "-81006.75"
+    },
+    {
+        "gameName": "brandon_mb",
+        "realName": "Brandon",
+        "country": "brandon_mb",
+        "x": "-14615.014",
+        "y": "0",
+        "z": "-61615.744"
+    },
+    {
+        "gameName": "brockville",
+        "realName": "Brockville",
+        "country": "brockville",
+        "x": "81128.977",
+        "y": "0",
+        "z": "-40539.66"
     },
     {
         "gameName": "calgary",
@@ -14482,6 +13379,22 @@ var cities_canada = [
         "z": "-71345.08"
     },
     {
+        "gameName": "chilliwack",
+        "realName": "Chilliwack",
+        "country": "chilliwack",
+        "x": "-95779.455",
+        "y": "0",
+        "z": "-71149.374"
+    },
+    {
+        "gameName": "cold_lake",
+        "realName": "Cold Lake",
+        "country": "cold_lake",
+        "x": "-48077.916",
+        "y": "0",
+        "z": "-91741.13"
+    },
+    {
         "gameName": "cornwall",
         "realName": "Cornwall",
         "country": "cornwall",
@@ -14490,12 +13403,28 @@ var cities_canada = [
         "z": "-44349.36"
     },
     {
+        "gameName": "courtenay",
+        "realName": "Courtenay",
+        "country": "courtenay",
+        "x": "-105705.725",
+        "y": "0",
+        "z": "-77352.108"
+    },
+    {
         "gameName": "cranbrook",
         "realName": "Cranbrook",
         "country": "cranbrook",
         "x": "-73281.1",
         "y": "87",
         "z": "-67331.9"
+    },
+    {
+        "gameName": "dauphin",
+        "realName": "Dauphin",
+        "country": "dauphin",
+        "x": "-14640.385",
+        "y": "0",
+        "z": "-69096.996"
     },
     {
         "gameName": "dawsoncreek",
@@ -14514,14 +13443,6 @@ var cities_canada = [
         "z": "-129369"
     },
     {
-        "gameName": "deux-rivieres",
-        "realName": "Deux-Rivieres",
-        "country": "north_bay",
-        "x": "68679",
-        "y": "16.1",
-        "z": "-47707.5"
-    },
-    {
         "gameName": "dryden",
         "realName": "Dryden",
         "country": "dryden",
@@ -14530,12 +13451,28 @@ var cities_canada = [
         "z": "-60448.3"
     },
     {
+        "gameName": "duncan_bc",
+        "realName": "Duncan",
+        "country": "duncan_bc",
+        "x": "-102701.646",
+        "y": "0",
+        "z": "-70963.152"
+    },
+    {
         "gameName": "edmonton",
         "realName": "Edmonton",
         "country": "edmonton",
         "x": "-58262",
         "y": "160.844",
         "z": "-89326.9"
+    },
+    {
+        "gameName": "fort_st_john",
+        "realName": "Fort St. John",
+        "country": "fort_st_john",
+        "x": "-80710.547",
+        "y": "0",
+        "z": "-109556.539"
     },
     {
         "gameName": "fortfrances",
@@ -14586,7 +13523,7 @@ var cities_canada = [
         "z": "-74955.3"
     },
     {
-        "gameName": "gitanyow_bc",
+        "gameName": "gitanyow",
         "realName": "Gitanyow",
         "country": "gitanyow",
         "x": "-106230.4",
@@ -14602,12 +13539,36 @@ var cities_canada = [
         "z": "-78575.4"
     },
     {
+        "gameName": "good_hope_lake",
+        "realName": "Good Hope Lake",
+        "country": "good_hope_lake",
+        "x": "-100579.73",
+        "y": "0",
+        "z": "-135168.085"
+    },
+    {
+        "gameName": "grand_falls_windsor",
+        "realName": "Grand Falls-Windsor",
+        "country": "grand_falls_windsor",
+        "x": "146568.372",
+        "y": "0",
+        "z": "-89079.527"
+    },
+    {
         "gameName": "grand_forks_bc",
         "realName": "Grand Forks",
         "country": "grand_forks_bc",
         "x": "-82726.8",
         "y": "58.6627",
         "z": "-67486.2"
+    },
+    {
+        "gameName": "grande_prairie",
+        "realName": "Grande Prairie",
+        "country": "grande_prairie",
+        "x": "-75785.891",
+        "y": "0",
+        "z": "-101635.763"
     },
     {
         "gameName": "grandfalls",
@@ -14634,7 +13595,7 @@ var cities_canada = [
         "z": "-131289"
     },
     {
-        "gameName": "hazelton_bc",
+        "gameName": "hazelton",
         "realName": "Hazelton",
         "country": "hazelton",
         "x": "-103973.9",
@@ -14658,14 +13619,6 @@ var cities_canada = [
         "z": "-120900"
     },
     {
-        "gameName": "hope",
-        "realName": "Hope",
-        "country": "hope",
-        "x": "-94110.7",
-        "y": "56.58",
-        "z": "-71841.2"
-    },
-    {
         "gameName": "houstoncan",
         "realName": "Houston",
         "country": "houstoncan",
@@ -14674,12 +13627,12 @@ var cities_canada = [
         "z": "-104145"
     },
     {
-        "gameName": "iroquoisfall",
-        "realName": "Iroquois Falls",
-        "country": "timmins",
-        "x": "57355.1",
-        "y": "104.055",
-        "z": "-60873.2"
+        "gameName": "invermere",
+        "realName": "Invermere",
+        "country": "invermere",
+        "x": "-72657.107",
+        "y": "0",
+        "z": "-73161.291"
     },
     {
         "gameName": "iskut",
@@ -14722,6 +13675,14 @@ var cities_canada = [
         "z": "-61309.7"
     },
     {
+        "gameName": "keremeos",
+        "realName": "Keremeos",
+        "country": "keremeos",
+        "x": "-88105.765",
+        "y": "0",
+        "z": "-69195.534"
+    },
+    {
         "gameName": "kindersley",
         "realName": "Kindersley",
         "country": "kindersley",
@@ -14740,7 +13701,7 @@ var cities_canada = [
     {
         "gameName": "kingston_on",
         "realName": "Kingston",
-        "country": "belleville",
+        "country": "kingston_on",
         "x": "78648.3",
         "y": "71.6845",
         "z": "-39027.5"
@@ -14802,6 +13763,14 @@ var cities_canada = [
         "z": "-62342.05"
     },
     {
+        "gameName": "lytton",
+        "realName": "Lytton",
+        "country": "lytton",
+        "x": "-92750.757",
+        "y": "0",
+        "z": "-76612.566"
+    },
+    {
         "gameName": "maniwaki",
         "realName": "Maniwaki",
         "country": "maniwaki",
@@ -14858,20 +13827,20 @@ var cities_canada = [
         "z": "-49154.3"
     },
     {
+        "gameName": "moose_jaw",
+        "realName": "Moose Jaw",
+        "country": "moose_jaw",
+        "x": "-34864.095",
+        "y": "0",
+        "z": "-66294.157"
+    },
+    {
         "gameName": "nakina",
         "realName": "Nakina",
         "country": "nakina",
         "x": "34124.8",
         "y": "104.055",
         "z": "-66400.7"
-    },
-    {
-        "gameName": "nanaimo",
-        "realName": "Nanaimo",
-        "country": "vancouver_bc",
-        "x": "-106219",
-        "y": "21.0945",
-        "z": "-76782.2"
     },
     {
         "gameName": "new_liskeard",
@@ -14888,6 +13857,14 @@ var cities_canada = [
         "x": "63927.5",
         "y": "35.4557",
         "z": "-47243.8"
+    },
+    {
+        "gameName": "oliver_bc",
+        "realName": "Oliver",
+        "country": "oliver_bc",
+        "x": "-87106.754",
+        "y": "0",
+        "z": "-68830.922"
     },
     {
         "gameName": "orillia",
@@ -14946,6 +13923,22 @@ var cities_canada = [
         "z": "-46389.3"
     },
     {
+        "gameName": "penticton",
+        "realName": "Penticton",
+        "country": "penticton",
+        "x": "-86790.467",
+        "y": "0",
+        "z": "-70505.917"
+    },
+    {
+        "gameName": "peterborough",
+        "realName": "Peterborough",
+        "country": "peterborough",
+        "x": "71089.475",
+        "y": "0",
+        "z": "-36734.824"
+    },
+    {
         "gameName": "port_hardy",
         "realName": "Port Hardy",
         "country": "port_hardy",
@@ -14954,12 +13947,12 @@ var cities_canada = [
         "z": "-85382.9"
     },
     {
-        "gameName": "prerupert_bc", // ProMods Canada def
-        "realName": "Prince Rupert",
-        "country": "princerupert",
-        "x": "-114110",
-        "y": "50",
-        "z": "-110289.5"
+        "gameName": "powell_river",
+        "realName": "Powell River",
+        "country": "powell_river",
+        "x": "-103790.78",
+        "y": "0",
+        "z": "-77606.592"
     },
     {
         "gameName": "princegeorge",
@@ -14969,15 +13962,14 @@ var cities_canada = [
         "y": "85.8359",
         "z": "-99375.6"
     },
-/*
     {
-        "gameName": "princerupert", // CanaMania def
-        "realName": "Prince Rupert",
+        "gameName": "princerupert",
+        "realName": "Prince Ruper",
         "country": "princerupert",
-        "x": "-108895",
-        "y": "88",
-        "z": "-107909"
-    },*/
+        "x": "-114110",
+        "y": "50",
+        "z": "-110289.5"
+    },
     {
         "gameName": "princeton",
         "realName": "Princeton",
@@ -15001,46 +13993,6 @@ var cities_canada = [
         "x": "-73140.25",
         "y": "98.95313",
         "z": "-73894.77"
-    },
-    {
-        "gameName": "rc_chester",
-        "realName": "Chesterfield Inlet",
-        "country": "chesterfield_inlet",
-        "x": "23988.06",
-        "y": "50",
-        "z": "-154841.3"
-    },
-    {
-        "gameName": "rc_coral",
-        "realName": "Coral Harbour",
-        "country": "coral_harbour",
-        "x": "35250.12",
-        "y": "-83.71484",
-        "z": "-149721.2"
-    },
-    {
-        "gameName": "rc_naujaat",
-        "realName": "Naujaat",
-        "country": "naujaat",
-        "x": "25272.45",
-        "y": "53.69922",
-        "z": "-164003.7"
-    },
-    {
-        "gameName": "rc_rankin",
-        "realName": "Rankin Inlet",
-        "country": "rankin_inlet",
-        "x": "12257.04",
-        "y": "62.09375",
-        "z": "-144449.4"
-    },
-    {
-        "gameName": "rc_whale",
-        "realName": "Whale Cove",
-        "country": "whale_cove",
-        "x": "10386.95",
-        "y": "62.09375",
-        "z": "-138879.8"
     },
     {
         "gameName": "rdl",
@@ -15067,6 +14019,14 @@ var cities_canada = [
         "z": "-77594.7"
     },
     {
+        "gameName": "rimouski",
+        "realName": "Rimouski",
+        "country": "rimouski",
+        "x": "102455.615",
+        "y": "0",
+        "z": "-68890.579"
+    },
+    {
         "gameName": "rouynnoranda",
         "realName": "Rouyn-Noranda",
         "country": "rouynnoranda",
@@ -15075,20 +14035,20 @@ var cities_canada = [
         "z": "-59556.8"
     },
     {
-        "gameName": "russel",
-        "realName": "Russel",
-        "country": "russel",
-        "x": "-18438.4",
-        "y": "103",
-        "z": "-68912.5"
-    },
-    {
         "gameName": "saguenay",
         "realName": "Saguenay",
         "country": "saguenay",
         "x": "91106.6",
         "y": "105.066",
         "z": "-66192.5"
+    },
+    {
+        "gameName": "salmon_arm",
+        "realName": "Salmon Arm",
+        "country": "salmon_arm",
+        "x": "-83878.052",
+        "y": "0",
+        "z": "-76962.43"
     },
     {
         "gameName": "saskatoon",
@@ -15130,17 +14090,8 @@ var cities_canada = [
         "y": "71.5388",
         "z": "-78990.2"
     },
-/*
     {
-        "gameName": "stewart", // CanaMania def
-        "realName": "Stewart",
-        "country": "stewart",
-        "x": "-102241",
-        "y": "98.5313",
-        "z": "-115701"
-    },*/
-    {
-        "gameName": "stewart_bc", // ProMods Canada def
+        "gameName": "stewart",
         "realName": "Stewart",
         "country": "stewart",
         "x": "-109157.9",
@@ -15172,7 +14123,7 @@ var cities_canada = [
         "z": "-66245.86"
     },
     {
-        "gameName": "terrace_bc",
+        "gameName": "terrace",
         "realName": "Terrace",
         "country": "terrace",
         "x": "-109193.9",
@@ -15204,6 +14155,14 @@ var cities_canada = [
         "z": "-33489.6"
     },
     {
+        "gameName": "trail_bc",
+        "realName": "Trail",
+        "country": "trail_bc",
+        "x": "-80512.983",
+        "y": "0",
+        "z": "-66667.613"
+    },
+    {
         "gameName": "truro",
         "realName": "Truro",
         "country": "truro",
@@ -15228,12 +14187,12 @@ var cities_canada = [
         "z": "-72646.3"
     },
     {
-        "gameName": "vancouver_west_bc",
-        "realName": "Vancouver",
-        "country": "vancouver_bc",
-        "x": "-103466.8",
-        "y": "75.6241",
-        "z": "-73246.3"
+        "gameName": "vernon_bc",
+        "realName": "Vernon",
+        "country": "vernon_bc",
+        "x": "-84523.077",
+        "y": "0",
+        "z": "-74565.986"
     },
     {
         "gameName": "victoria_bc",
@@ -15330,16 +14289,18 @@ var cities_canada = [
         "x": "-46836.9",
         "y": "88",
         "z": "-140606"
+    },
+    {
+        "gameName": "yorkton",
+        "realName": "Yorkton",
+        "country": "yorkton",
+        "x": "-23339.098",
+        "y": "0",
+        "z": "-69987.617"
     }
 ];
 
 var country_properties_beyond = {
-    "adicora": {
-        name: "Adicora",
-        name_english: "Adicora",
-        code: "ve",
-        relative_radius: 0.4
-    },
     "charlotte_amalie": {
         name: "Charlotte Amalie",
         name_english: "Charlotte Amalie",
@@ -15448,32 +14409,20 @@ var country_properties_beyond = {
         code: "sx",
         relative_radius: 0.4
     },
-    "south_andros": {
-        name: "South Andros",
-        name_english: "South Andros",
-        code: "bs",
-        relative_radius: 0.4
-    },
     "treasure_cay": {
         name: "Treasure Cay",
         name_english: "Treasure Cay",
         code: "bs",
         relative_radius: 0.65
-    },
+    }
 };
 
 var city_properties_beyond = {
-    "adicora": {
-        relative_whitenoise: 0.85
+    "charlotte_amalie": {
+        relative_whitenoise: 1
     },
-    "charlama": {
-        relative_whitenoise: 0.85
-    },
-    "christian": {
-        relative_whitenoise: 0.85
-    },
-    "congotown": {
-        relative_whitenoise: 0.85
+    "christiansted": {
+        relative_whitenoise: 1
     },
     "coro": {
         relative_whitenoise: 0.85
@@ -15481,8 +14430,8 @@ var city_properties_beyond = {
     "freeport": {
         relative_whitenoise: 0.85
     },
-    "george2": {
-        relative_whitenoise: 0.85
+    "george_town": {
+        relative_whitenoise: 1
     },
     "guantanamo_bay": {
         relative_whitenoise: 0.85
@@ -15491,9 +14440,6 @@ var city_properties_beyond = {
         relative_whitenoise: 0.85
     },
     "kingston": {
-        relative_whitenoise: 0.85
-    },
-    "marigot": {
         relative_whitenoise: 0.85
     },
     "mayagüez": {
@@ -15508,8 +14454,8 @@ var city_properties_beyond = {
     "oranjestad": {
         relative_whitenoise: 0.85
     },
-    "philipsburg": {
-        relative_whitenoise: 0.85
+    "palau": {
+        relative_whitenoise: 1
     },
     "ponce": {
         relative_whitenoise: 0.85
@@ -15517,63 +14463,21 @@ var city_properties_beyond = {
     "puntofijo": {
         relative_whitenoise: 0.85
     },
+    "saint_martin": {
+        relative_whitenoise: 1
+    },
     "sanjuan": {
         relative_whitenoise: 0.85
     },
+    "sint_maarten": {
+        relative_whitenoise: 1
+    },
     "treasure_cay": {
         relative_whitenoise: 0.85
-    },
+    }
 };
 
 var cities_beyond = [
-    {
-        "gameName": "adicora",
-        "realName": "Adicora",
-        "country": "adicora",
-        "x": "157727",
-        "y": "112.589",
-        "z": "136283"
-    },
-    {
-        "gameName": "aimeliik",
-        "realName": "Aimeliik",
-        "country": "palau",
-        "x": "-647471.1",
-        "y": "63.86328",
-        "z": "-265215.3"
-    },
-    {
-        "gameName": "airai",
-        "realName": "Airai",
-        "country": "palau",
-        "x": "-648148.1",
-        "y": "57.12891",
-        "z": "-264342.3"
-    },
-    {
-        "gameName": "charlama",
-        "realName": "Charlotte Amalie",
-        "country": "charlotte_amalie",
-        "x": "172696.9",
-        "y": "159.5898",
-        "z": "88770.67"
-    },
-    {
-        "gameName": "christian",
-        "realName": "Christiansted",
-        "country": "christiansted",
-        "x": "175433.5",
-        "y": "159.5898",
-        "z": "91853.34"
-    },
-    {
-        "gameName": "congotown",
-        "realName": "Congo Town",
-        "country": "south_andros",
-        "x": "96870.64",
-        "y": "60",
-        "z": "75223.31"
-    },
     {
         "gameName": "coro",
         "realName": "Coro",
@@ -15589,14 +14493,6 @@ var cities_beyond = [
         "x": "88350.9",
         "y": "23.4512",
         "z": "62912.5"
-    },
-    {
-        "gameName": "george2",
-        "realName": "George Town",
-        "country": "george_town",
-        "x": "81615.08",
-        "y": "62",
-        "z": "107831.9"
     },
     {
         "gameName": "guantanamo_bay",
@@ -15615,14 +14511,6 @@ var cities_beyond = [
         "z": "85783.6"
     },
     {
-        "gameName": "kayangel",
-        "realName": "Kayangel",
-        "country": "palau",
-        "x": "-639026.9",
-        "y": "55",
-        "z": "-265412"
-    },
-    {
         "gameName": "kingston",
         "realName": "Kingston",
         "country": "kingston",
@@ -15631,36 +14519,12 @@ var cities_beyond = [
         "z": "110186"
     },
     {
-        "gameName": "koror",
-        "realName": "Koror",
-        "country": "palau",
-        "x": "-651582.4",
-        "y": "50.99219",
-        "z": "-264441.2"
-    },
-    {
-        "gameName": "marigot",
-        "realName": "Marigot",
-        "country": "saint_martin",
-        "x": "183856.3",
-        "y": "65",
-        "z": "86249.63"
-    },
-    {
         "gameName": "mayagüez",
         "realName": "Mayagüez",
         "country": "mayagüez",
         "x": "161247",
         "y": "184.977",
         "z": "94517.4"
-    },
-    {
-        "gameName": "meyuns",
-        "realName": "Meyuns",
-        "country": "palau",
-        "x": "-649923.8",
-        "y": "53",
-        "z": "-265234.2"
     },
     {
         "gameName": "montegobay",
@@ -15679,36 +14543,12 @@ var cities_beyond = [
         "z": "69835.9"
     },
     {
-        "gameName": "ngarchelong",
-        "realName": "Ngarchelong",
-        "country": "palau",
-        "x": "-644335.4",
-        "y": "53",
-        "z": "-264456.5"
-    },
-    {
-        "gameName": "ngerulmud",
-        "realName": "Ngerulmud",
-        "country": "palau",
-        "x": "-646515.8",
-        "y": "53",
-        "z": "-264382.3"
-    },
-    {
         "gameName": "oranjestad",
         "realName": "Oranjestad",
         "country": "oranjestad",
         "x": "155584",
         "y": "65",
         "z": "133214"
-    },
-    {
-        "gameName": "philipsburg",
-        "realName": "Philipsburg",
-        "country": "sint_maarten",
-        "x": "184253.4",
-        "y": "49.69922",
-        "z": "87338.49"
     },
     {
         "gameName": "ponce",
@@ -15741,45 +14581,21 @@ var cities_beyond = [
         "x": "96667.7",
         "y": "38.3665",
         "z": "61340.7"
-    },
+    }
 ];
 
 var country_properties_alaska = {
-    "alcan": {
-        name: "Anchorage",
-        name_english: "Alcan Border",
-        code: "us-ak",
-        relative_radius: 1.5
-    },
     "anchorage": {
         name: "Anchorage",
         name_english: "Anchorage",
         code: "us-ak",
         relative_radius: 0.8
     },
-    "cantwell": {
-        name: "Cantwell",
-        name_english: "Cantwell",
-        code: "us-ak",
-        relative_radius: 0.6
-    },
     "clam_gulch": {
         name: "Clam Gulch",
         name_english: "Clam Gulch",
         code: "us-ak",
         relative_radius: 0.6
-    },
-    "coldfoot": {
-        name: "Coldfoot",
-        name_english: "Coldfoot",
-        code: "us-ak",
-        relative_radius: 2.5
-    },
-    "cooper": {
-        name: "Cooper Landing",
-        name_english: "Cooper Landing",
-        code: "us-ak",
-        relative_radius: 0.5
     },
     "delta_juncti": {
         name: "Delta Junction",
@@ -15793,23 +14609,11 @@ var country_properties_alaska = {
         code: "us-ak",
         relative_radius: 1.5
     },
-    "fox_river": {
-        name: "Fox River",
-        name_english: "Fox River",
-        code: "us-ak",
-        relative_radius: 0.3
-    },
     "glennallen": {
         name: "Glennallen",
         name_english: "Glennallen",
         code: "us-ak",
         relative_radius: 1.0
-    },
-    "homer": {
-        name: "Homer",
-        name_english: "Homer",
-        code: "us-ak",
-        relative_radius: 0.6
     },
     "nenana": {
         name: "Nenana",
@@ -15823,45 +14627,20 @@ var country_properties_alaska = {
         code: "us-ak",
         relative_radius: 1.5
     },
-    "tok": {
-        name: "Tok",
-        name_english: "Tok",
-        code: "us-ak",
-        relative_radius: 1.0
-    },
     "valdez": {
         name: "Valdez",
         name_english: "Valdez",
         code: "us-ak",
         relative_radius: 1.4
-    },
-    "wasilla": {
-        name: "Wasilla",
-        name_english: "Wasilla",
-        code: "us-ak",
-        relative_radius: 0.8
-    },
+    }
 };
 
 var city_properties_alaska = {
-    "alcan": {
-        relative_whitenoise: 0.80
-    },
     "anchorage": {
-        relative_whitenoise: 0.95
-    },
-    "cantwell": {
         relative_whitenoise: 0.95
     },
     "clam_gulch": {
         relative_whitenoise: 0.85
-    },
-    "coldfoot": {
-        relative_whitenoise: 0.85
-    },
-    "cooper": {
-		relative_radius: 0.7,
-        relative_whitenoise: 0.95
     },
     "delta_juncti": {
         relative_radius: 0.6,
@@ -15870,14 +14649,7 @@ var city_properties_alaska = {
     "fairbanks": {
         relative_whitenoise: 0.95
     },
-    "fox_river": {
-        relative_whitenoise: 0.95
-    },
     "glennallen": {
-        relative_whitenoise: 0.95
-    },
-    "homer": {
-		relative_radius: 0.4,
         relative_whitenoise: 0.95
     },
     "nenana": {
@@ -15887,167 +14659,92 @@ var city_properties_alaska = {
     "prudhoebay": {
         relative_whitenoise: 0.95
     },
-    "soldotna": {
-        relative_whitenoise: 0.9
-    },
-    "tok": {
-		relative_radius: 0.5,
-        relative_whitenoise: 0.95
-    },
     "valdez": {
 		relative_radius: 0.5,
         relative_whitenoise: 0.95
-    },
-    "wasilla": {
-        relative_radius: 0.8,
-        relative_whitenoise: 0.95
-    },
+    }
 };
 
 var cities_alaska = [
-    // {
-    //   "gameName": "alcan",
-    //   "realName": "Alcan",
-    //   "country": "alcan",
-    //   "x": "-123196",
-    //   "y": "23.3242",
-    //   "z": "-165269"
-    // },
     {
-      "gameName": "anchorage",
-      "realName": "Anchorage",
-      "country": "anchorage",
-      "x": "-150691",
-      "y": "134.223",
-      "z": "-172013"
-    },
-    // {
-    //   "gameName": "cantwell",
-    //   "realName": "Cantwell",
-    //   "country": "cantwell",
-    //   "x": "-139272",
-    //   "y": "141.266",
-    //   "z": "-182233"
-    // },
-    {
-      "gameName": "clam_gulch",
-      "realName": "Clam Gulch",
-      "country": "clam_gulch",
-      "x": "-156602",
-      "y": "98.9219",
-      "z": "-170927"
-    },
-    // {
-    //   "gameName": "coldfoot",
-    //   "realName": "Coldfoot",
-    //   "country": "coldfoot",
-    //   "x": "-126644",
-    //   "y": "153.715",
-    //   "z": "-207671"
-    // },
-    {
-      "gameName": "cooper",
-      "realName": "Cooper Landing",
-      "country": "clam_gulch",
-      "x": "-151741",
-      "y": "177.785",
-      "z": "-167777"
+        "gameName": "anchorage",
+        "realName": "Anchorage",
+        "country": "anchorage",
+        "x": "-150691",
+        "y": "134.223",
+        "z": "-172013"
     },
     {
-      "gameName": "delta_juncti",
-      "realName": "Delta Junction",
-      "country": "delta_juncti",
-      "x": "-130113",
-      "y": "59.6367",
-      "z": "-181524"
+        "gameName": "clam_gulch",
+        "realName": "Clam Gulch",
+        "country": "clam_gulch",
+        "x": "-156602",
+        "y": "98.9219",
+        "z": "-170927"
     },
     {
-      "gameName": "delta_juncti",
-      "realName": "Delta Junction",
-      "country": "fairbanks",
-      "x": "-130113",
-      "y": "59.6367",
-      "z": "-181524"
+        "gameName": "delta_juncti",
+        "realName": "Delta Junction",
+        "country": "delta_juncti",
+        "x": "-130113",
+        "y": "59.6367",
+        "z": "-181524"
     },
     {
-      "gameName": "fairbanks",
-      "realName": "Fairbanks",
-      "country": "fairbanks",
-      "x": "-131672",
-      "y": "146.902",
-      "z": "-188155"
-    },
-    // {
-    //   "gameName": "fox_river",
-    //   "realName": "Fox River",
-    //   "country": "fox_river",
-    //   "x": "-156705",
-    //   "y": "60.5352",
-    //   "z": "-166057"
-    // },
-    {
-      "gameName": "glennallen",
-      "realName": "Glennallen",
-      "country": "glennallen",
-      "x": "-135275",
-      "y": "56.3203",
-      "z": "-169538"
+        "gameName": "delta_juncti",
+        "realName": "Delta Junction",
+        "country": "delta_juncti",
+        "x": "-130113",
+        "y": "59.6367",
+        "z": "-181524"
     },
     {
-      "gameName": "homer",
-      "realName": "Homer",
-      "country": "clam_gulch",
-      "x": "-158708",
-      "y": "68.4492",
-      "z": "-166242"
+        "gameName": "fairbanks",
+        "realName": "Fairbanks",
+        "country": "fairbanks",
+        "x": "-131672",
+        "y": "146.902",
+        "z": "-188155"
     },
     {
-      "gameName": "nenana",
-      "realName": "Nenana",
-      "country": "nenana",
-      "x": "-136269",
-      "y": "131.277",
-      "z": "-188015"
+        "gameName": "glennallen",
+        "realName": "Glennallen",
+        "country": "glennallen",
+        "x": "-135275",
+        "y": "56.3203",
+        "z": "-169538"
     },
     {
-      "gameName": "nenana",
-      "realName": "Nenana",
-      "country": "fairbanks",
-      "x": "-136269",
-      "y": "131.277",
-      "z": "-188015"
+        "gameName": "nenana",
+        "realName": "Nenana",
+        "country": "nenana",
+        "x": "-136269",
+        "y": "131.277",
+        "z": "-188015"
     },
     {
-      "gameName": "prudhoebay",
-      "realName": "Prudhoe Bay",
-      "country": "prudhoebay",
-      "x": "-111145",
-      "y": "153.656",
-      "z": "-224276"
-    },
-    // {
-    //   "gameName": "tok",
-    //   "realName": "Tok",
-    //   "country": "alcan",
-    //   "x": "-125423",
-    //   "y": "57.6289",
-    //   "z": "-172368"
-    // },
-    {
-      "gameName": "valdez",
-      "realName": "Valdez",
-      "country": "valdez",
-      "x": "-143310",
-      "y": "53.125",
-      "z": "-166205"
+        "gameName": "nenana",
+        "realName": "Nenana",
+        "country": "nenana",
+        "x": "-136269",
+        "y": "131.277",
+        "z": "-188015"
     },
     {
-      "gameName": "wasilla",
-      "realName": "Wasilla",
-      "country": "anchorage",
-      "x": "-147411",
-      "y": "120.172",
-      "z": "-172804"
+        "gameName": "prudhoebay",
+        "realName": "Prudhoe Bay",
+        "country": "prudhoebay",
+        "x": "-111145",
+        "y": "153.656",
+        "z": "-224276"
+    },
+    {
+        "gameName": "valdez",
+        "realName": "Valdez",
+        "country": "valdez",
+        "x": "-143310",
+        "y": "53.125",
+        "z": "-166205"
     }
 ];
 

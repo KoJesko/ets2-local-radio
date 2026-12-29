@@ -1,0 +1,12 @@
+[Unit]
+Description=Now-playing bridge for CoachNowPlaying / EtsNowPlaying (MPRIS / ETS2 Local Radio -> ETS2/ATS under Proton)
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/env python3 @BRIDGE@
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target
