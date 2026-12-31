@@ -49,6 +49,7 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
+import wave
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 IS_WINDOWS = sys.platform == "win32"
@@ -739,7 +740,6 @@ class LocalRadioSong:
 
     def speech(self, wav):
         try:
-            import wave
             import numpy as np
             import yamnet_cls
             with wave.open(wav, "rb") as w:
@@ -758,15 +758,95 @@ def rec_ready():
     return bool(shutil.which("songrec") and shutil.which("pw-record"))
 
 
+class Recorder:
+    """One pw-record on the browser's stream, kept open at zero volume (-inf dB) between song checks. Starting one per
+    check made desktops blink their microphone notice."""
+    NAME = "coach-mpris-bridge"
+    RATE = 16000  # 16 kHz mono: what Shazam fingerprints use internally and what YAMNet expects
+
+    def __init__(self):
+        self.proc = self.target = self.index = None
+        self.clip = None  # bytearray while a clip is wanted, else None: the audio is thrown away
+        self.cv = threading.Condition()
+
+    def open(self, target):
+        if self.proc and self.proc.poll() is None and self.target == target:
+            return
+        self.close()
+        # dont-reconnect/dont-fallback: never move to another source (the microphone!) when the browser's stream ends.
+        props = json.dumps({"node.name": self.NAME, "application.name": self.NAME, "media.name": "Song recognition",
+                            "node.dont-reconnect": True, "node.dont-fallback": True, "state.restore-props": False})
+        self.proc = subprocess.Popen(["pw-record", "--target", str(target), "--rate", str(self.RATE), "--channels", "1",
+                                      "--format", "s16", "--raw", "-P", props, "-"],
+                                     stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+        self.target = target
+        threading.Thread(target=self.drain, args=(self.proc,), daemon=True).start()
+        for _ in range(20):
+            self.index = self.find()
+            if self.index is not None:
+                return
+            time.sleep(0.1)
+        self.close()
+        raise OSError("the recording stream did not appear")
+
+    def close(self):
+        if self.proc:
+            self.proc.kill()
+            self.proc.wait()
+        self.proc = self.target = self.index = None
+
+    def drain(self, proc):
+        """Always read, or the pipe fills up; keep the audio only while a clip is wanted."""
+        with proc.stdout:
+            while data := proc.stdout.read1(65536):
+                with self.cv:
+                    if self.clip is not None and proc is self.proc:
+                        self.clip += data
+                        self.cv.notify_all()
+
+    def find(self):
+        out = subprocess.run(["pactl", "-f", "json", "list", "source-outputs"], capture_output=True, text=True, timeout=5)
+        for s in json.loads(out.stdout or "[]"):
+            if (s.get("properties") or {}).get("node.name") == self.NAME:
+                return s.get("index")
+        return None
+
+    def volume(self, percent):
+        subprocess.run(["pactl", "set-source-output-volume", str(self.index), f"{percent}%"], check=True,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=5)
+
+    def record(self, target, wav, seconds):
+        self.open(target)
+        size = seconds * self.RATE * 2
+        try:
+            self.volume(100)
+            time.sleep(0.3)  # what is still on its way was recorded at zero volume
+            with self.cv:
+                self.clip = bytearray()
+                self.cv.wait_for(lambda: len(self.clip) >= size, timeout=seconds + 3)
+                data, self.clip = bytes(self.clip[:size]), None
+        finally:
+            self.clip = None
+            try:
+                self.volume(0)
+            except (subprocess.SubprocessError, OSError):
+                self.close()  # stream gone, or it can't be silenced: don't leave it listening
+        with wave.open(wav, "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(self.RATE)
+            w.writeframes(data)
+
+
+recorder = Recorder()
+
+
 def record_clip(pid, wav, seconds):
     """Record the browser's audio into `wav`. False if there's no browser stream to record."""
     target = browser_stream(pid)
     if not target:
         return False
-    # 16 kHz mono: what Shazam fingerprints use internally and what YAMNet expects.
-    subprocess.run(["timeout", str(seconds), "pw-record", "--target", str(target),
-                    "--rate", "16000", "--channels", "1", "--format", "s16", wav],
-                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=seconds + 5)
+    recorder.record(target, wav, seconds)
     return True
 
 
