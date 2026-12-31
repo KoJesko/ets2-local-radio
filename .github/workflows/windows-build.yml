@@ -14,7 +14,7 @@ jobs:
   build:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Build solution (Release|x86)
         shell: pwsh
@@ -44,7 +44,7 @@ jobs:
           Get-ChildItem out -Recurse -Filter "EasyHook*Svc.exe" | Remove-Item
           Get-FileHash (Get-ChildItem out -Recurse -File).FullName -Algorithm SHA256 | Format-Table -AutoSize | Out-String -Width 200 | Tee-Object out\SHA256.txt
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: ets2-local-radio-server-windows
           path: out/
