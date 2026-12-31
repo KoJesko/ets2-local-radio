@@ -617,6 +617,14 @@ class LocalRadioSong:
 
     def run(self):
         while True:
+            try:
+                self.work()
+            except Exception as e:  # one odd station must not stop song recognition for good
+                log(f"song recognition: {e!r}, trying again")
+                time.sleep(5)
+
+    def work(self):
+        while True:
             with self.cv:
                 self.cv.wait(timeout=1)
                 if time.monotonic() > self.active_until or not self.url:
@@ -687,6 +695,8 @@ class LocalRadioSong:
         """(stream title, cover_url or None). Some stations (e.g. P11 Dance) put the song's artwork in StreamUrl,
         either as JSON ({"imageUrl": ...}) or as a bare image address."""
         try:
+            # Some station addresses contain spaces or accents, which http.client refuses.
+            url = urllib.parse.quote(url, safe="%/:=&?~#+!$,;'@()*[]")
             req = urllib.request.Request(url, headers={"Icy-MetaData": "1", "User-Agent": "VLC/3.0.20 LibVLC/3.0.20"})
             # The address comes from the player's metadata, which a web page can set: public hosts only (checked on
             # connect and on every redirect), except Local Radio's own server.
@@ -700,7 +710,7 @@ class LocalRadioSong:
                 r.read(metaint)
                 n = r.read(1)
                 raw = r.read(n[0] * 16) if n else b""
-        except (OSError, ValueError):
+        except (OSError, ValueError, http.client.HTTPException):
             return "", None
         for enc in ("utf-8", "latin-1"):
             try:
